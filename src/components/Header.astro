@@ -1,36 +1,72 @@
 ---
 import Wordmark from './Wordmark.astro';
-import { primaryNav } from '../config/navigation';
+import CategoryNavIcon from './CategoryNavIcon.astro';
 import SearchBar from './SearchBar.astro';
+import { categoryNav, utilityNav } from '../config/navigation';
+import { ARTICLE_CATEGORIES } from '../config/categories';
 ---
 
-<header class="border-b border-border bg-surface-raised">
-  <div class="container-site flex items-center justify-between gap-4 py-4">
-    <Wordmark />
-
-    <nav class="hidden items-center gap-6 md:flex" aria-label="Primary">
-      {
-        primaryNav.map((item) => (
-          <a href={item.href} class="text-sm font-medium text-ink-muted no-underline hover:text-brand hover:underline">
-            {item.label}
-          </a>
-        ))
-      }
-    </nav>
-
-    <div class="flex items-center gap-2">
+<header class="border-b border-border bg-surface">
+  {/* Slim mulberry utility bar */}
+  <div class="bg-brand text-white">
+    <div class="container-site flex items-center justify-between gap-4 py-2.5">
+      <nav class="hidden items-center gap-5 sm:flex" aria-label="Utility">
+        {
+          utilityNav.map((item) => (
+            <a
+              href={item.href}
+              class="text-sm font-medium tracking-wide text-white/95 no-underline hover:text-white hover:underline"
+            >
+              {item.label}
+            </a>
+          ))
+        }
+      </nav>
+      <p class="text-sm font-medium tracking-wide text-white/90 sm:hidden">Mom&rsquo;s Next Dollar</p>
       <button
         type="button"
-        class="btn-secondary hidden sm:inline-flex"
+        class="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-sm font-medium text-white hover:bg-brand-dark"
         data-search-toggle
         aria-expanded="false"
         aria-controls="header-search"
       >
-        Search
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.75"></circle>
+          <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"></path>
+        </svg>
+        <span>Search</span>
       </button>
+    </div>
+  </div>
+
+  {/* Primary brand + illustrated categories */}
+  <div class="bg-surface">
+    <div class="container-site flex items-center justify-between gap-8 py-5 lg:py-6">
+      <Wordmark />
+
+      <nav class="hidden min-w-0 flex-1 items-start justify-end gap-1 translate-x-8 xl:gap-2 xl:translate-x-10 lg:flex" aria-label="Primary categories">
+        {
+          ARTICLE_CATEGORIES.map((slug, index) => {
+            const item = categoryNav[index];
+            if (!item) return null;
+            return (
+              <a
+                href={item.href}
+                class="flex w-[8.75rem] flex-col items-center gap-2 px-0.5 py-1 text-center no-underline hover:no-underline xl:w-[9.5rem]"
+              >
+                <CategoryNavIcon category={slug} class="h-12 w-12 shrink-0" />
+                <span class="whitespace-nowrap font-display text-[0.68rem] font-semibold uppercase leading-none tracking-wide text-ink">
+                  {item.label}
+                </span>
+              </a>
+            );
+          })
+        }
+      </nav>
+
       <button
         type="button"
-        class="btn-secondary md:hidden"
+        class="btn-secondary lg:hidden"
         data-nav-toggle
         aria-expanded="false"
         aria-controls="mobile-nav"
@@ -46,16 +82,33 @@ import SearchBar from './SearchBar.astro';
     </div>
   </div>
 
-  <div id="mobile-nav" class="hidden border-t border-border md:hidden" hidden>
-    <nav class="container-site flex flex-col gap-3 py-4" aria-label="Mobile">
+  <div id="mobile-nav" class="hidden border-t border-border bg-surface lg:hidden" hidden>
+    <nav class="container-site flex flex-col gap-1 py-4" aria-label="Mobile">
+      <p class="mb-2 text-xs font-semibold uppercase tracking-wide text-ink-subtle">Topics</p>
       {
-        primaryNav.map((item) => (
-          <a href={item.href} class="text-base font-medium text-ink no-underline hover:text-brand">
+        ARTICLE_CATEGORIES.map((slug, index) => {
+          const item = categoryNav[index];
+          if (!item) return null;
+          return (
+            <a
+              href={item.href}
+              class="flex items-center gap-3 py-2.5 text-base font-medium text-ink no-underline hover:text-brand"
+            >
+              <CategoryNavIcon category={slug} class="h-10 w-10 shrink-0" />
+              {item.label}
+            </a>
+          );
+        })
+      }
+      <hr class="editorial-rule my-3" />
+      {
+        utilityNav.map((item) => (
+          <a href={item.href} class="py-2 text-base font-medium text-ink no-underline hover:text-brand">
             {item.label}
           </a>
         ))
       }
-      <a href="/search" class="text-base font-medium text-ink no-underline hover:text-brand">Search</a>
+      <a href="/search" class="py-2 text-base font-medium text-ink no-underline hover:text-brand">Search</a>
     </nav>
   </div>
 </header>

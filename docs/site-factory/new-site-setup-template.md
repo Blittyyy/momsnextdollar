@@ -1,6 +1,6 @@
 # New Site Setup Template
 
-Fill-in-the-blank brief for the next niche site. Complete before scaffolding.
+Filled brief for **Mom's Next Dollar**.
 
 ---
 
@@ -8,10 +8,10 @@ Fill-in-the-blank brief for the next niche site. Complete before scaffolding.
 
 | Field | Value |
 |-------|-------|
-| Site name `[SITE_NAME]` | |
-| Domain `[DOMAIN]` | |
-| Tagline | |
-| One-sentence positioning | |
+| Site name `[SITE_NAME]` | Mom's Next Dollar |
+| Domain `[DOMAIN]` | https://momsnextdollar.com |
+| Tagline | Real ways for moms to earn extra income. |
+| One-sentence positioning | Researched, practical guidance for moms seeking legitimate, flexible ways to earn extra income. |
 
 ---
 
@@ -19,33 +19,31 @@ Fill-in-the-blank brief for the next niche site. Complete before scaffolding.
 
 | Field | Value |
 |-------|-------|
-| Niche `[NICHE]` | |
-| Primary audience | |
-| Secondary audience | |
-| Jobs-to-be-done | |
-| Geographic / regulatory scope | |
+| Niche `[NICHE]` | Side hustles and extra income for moms |
+| Primary audience | Mothers seeking legitimate, flexible additional income |
+| Secondary audience | Stay-at-home moms, working moms, single moms |
+| Jobs-to-be-done | Evaluate opportunities; understand costs/time; start selling, freelancing, or a small home business safely |
+| Geographic / regulatory scope | Primarily U.S.-relevant guidance; flag jurisdiction limits; no personalized tax/legal advice |
 
 ---
 
 ## Problem categories
 
-List the major problem spaces the site will own (these often become hubs):
-
-1.
-2.
-3.
-4.
-5.
+1. Finding flexible side hustles that fit family life
+2. Earning online through skills, freelance, and remote tasks
+3. Selling products from home
+4. Starting and running a small home-based business
+5. Choosing and using earning apps/platforms wisely
 
 ---
 
 ## Excluded topics
 
-Topics we will **not** cover (legal, unsafe, thin, off-brand):
-
--
--
--
+- Get-rich-quick and guaranteed passive-income schemes
+- MLM / network-marketing promotion as a default recommendation
+- Invented earnings, testimonials, or credentials
+- Personalized tax, legal, or financial advice
+- Thin duplicate listicles for the same search intent
 
 ---
 
@@ -53,14 +51,14 @@ Topics we will **not** cover (legal, unsafe, thin, off-brand):
 
 | Source class | Allowed? | Notes |
 |--------------|----------|-------|
-| Official manufacturer docs | | |
-| Government / standards bodies | | |
-| Peer-reviewed / professional associations | | |
-| Retailer / affiliate copy | No / limited | |
+| Official manufacturer docs | N/A / platform docs | Prefer official platform help centers, fee pages, terms |
+| Government / standards bodies | Yes | Tax, consumer protection, business registration overviews |
+| Peer-reviewed / professional associations | Yes when scoped | |
+| Retailer / affiliate copy | No as facts | Disclose affiliates; do not cite as proof of earnings |
 | Forums / social | No as facts | |
 | Competitor SEO pages | Structure only | |
 
-Minimum sources per technical article: ___
+Minimum sources per technical / earnings-bearing article: at least one scoped primary source for core claims; more when citing pay figures.
 
 ---
 
@@ -68,18 +66,18 @@ Minimum sources per technical article: ___
 
 | Boundary | Rule |
 |----------|------|
-| DIY allowed | |
-| DIY forbidden | |
-| When to recommend professionals | |
-| Medical / financial / legal claims policy | |
-| Disclaimer needs | |
+| DIY allowed | Researching opportunities, applying to platforms, basic setup steps that are publicly documented |
+| DIY forbidden | Inventing legal/tax positions; instructing readers to misrepresent income or evade rules |
+| When to recommend professionals | Tax filing, entity formation, licensing, employment classification, contracts |
+| Medical / financial / legal claims policy | No personalized advice; use `professional` reviewLevel when relevant |
+| Disclaimer needs | Income variability; not tax/legal advice; affiliate disclosure when used |
 
-Draft `safetyLevel` enum values for this niche:
+Draft `reviewLevel` enum values for this niche:
 
--
--
--
--
+- none
+- general
+- caution
+- professional
 
 ---
 
@@ -87,11 +85,15 @@ Draft `safetyLevel` enum values for this niche:
 
 | Category slug | Label | Example subcategories |
 |---------------|-------|-----------------------|
-| | | |
-| | | |
-| | | |
+| side-hustles | Side Hustles | flexible-ideas, part-time, seasonal |
+| make-money-online | Make Money Online | freelancing, remote-work, digital-products, surveys |
+| sell-from-home | Sell From Home | handmade, resale, product-prep |
+| home-businesses | Home Businesses | startup, operations, customers |
+| platforms | Apps & Platforms | reviews, comparisons, getting-started |
 
-Special URL models needed? (e.g. brand/code pages): Yes / No — describe:
+Special URL models needed? (e.g. brand/code pages): No — standard `/[category]/[slug]` only.
+
+**Boundaries:** opportunity roundups → Side Hustles; platform reviews/comparisons → Apps & Platforms; detailed tutorials → the matching income/business category.
 
 ---
 
@@ -99,25 +101,27 @@ Special URL models needed? (e.g. brand/code pages): Yes / No — describe:
 
 | Tool idea | Useful? | Accurate method known? | Safe? | Sources? | Index? |
 |-----------|---------|------------------------|-------|----------|--------|
-| | | | | | |
+| (TBD — none shipped yet) | | | | | |
+
+Infrastructure retained at `/calculators` with empty registry (hub noindexes until a tool is available).
 
 ---
 
 ## Brand voice
 
-- Tone:
-- Reading level:
-- Phrases to avoid:
-- Direct-answer style? (recommended: yes)
+- Tone: Direct, practical, encouraging without hype
+- Reading level: Clear plain language
+- Phrases to avoid: “guaranteed,” “passive income with no work,” “get rich,” invented “I made $X”
+- Direct-answer style? Yes
 
 ---
 
 ## Visual direction
 
-- Palette concept (do **not** default to TubWise cream/teal):
-- Typography direction:
-- Photography style:
-- Light-only or dark support:
+- Palette concept: Neutral navy/stone starter tokens retained for Phase 1 (full redesign later)
+- Typography direction: System stack for Phase 1; expressive fonts in a later design pass
+- Photography style: TBD (real context; no fake lifestyle earnings screenshots)
+- Light-only or dark support: Light-only for now
 
 ---
 
@@ -125,10 +129,10 @@ Special URL models needed? (e.g. brand/code pages): Yes / No — describe:
 
 | Channel | Planned? | Disclosure needs |
 |---------|----------|------------------|
-| Affiliates | | |
-| Digitals / tools | | |
-| Lead gen | | |
-| Ads | | |
+| Affiliates | Possible later | On-page disclosure + `affiliateDisclosure` |
+| Digitals / tools | Possible calculators | Honest utility; no fake Offer schema |
+| Lead gen | TBD | |
+| Ads | TBD | Update Privacy before enabling |
 
 No fake ratings/reviews/offers in schema.
 
@@ -138,10 +142,10 @@ No fake ratings/reviews/offers in schema.
 
 | Field | Value |
 |-------|-------|
-| Default author byline | |
-| Expert review process | |
-| Update cadence for critical pages | |
-| Who can approve publish | |
+| Default author byline | Mom's Next Dollar Editorial Team |
+| Expert review process | Optional `reviewedBy` only when review actually happened |
+| Update cadence for critical pages | When platform fees/rules change materially |
+| Who can approve publish | Human approval required before publish-cluster |
 
 ---
 
@@ -149,10 +153,10 @@ No fake ratings/reviews/offers in schema.
 
 | Item | Value |
 |------|-------|
-| Cluster size | (TubWise default: 5) |
+| Cluster size | Default 5 (configurable) |
 | Draft tool | create-cluster / write-batch |
 | Publish tool | publish-cluster |
-| Target velocity | |
+| Target velocity | Quality-first; no vanity page counts |
 
 ---
 
@@ -160,17 +164,19 @@ No fake ratings/reviews/offers in schema.
 
 Confirm adoption of:
 
-- [ ] Overlap hard stop
-- [ ] Primary-source hard stop
-- [ ] Safety hard stop
-- [ ] Draft/noindex triple gate
-- [ ] No commit inside content commands
-- [ ] Calculator test requirement when tools ship
+- [x] Overlap hard stop
+- [x] Primary-source hard stop
+- [x] Safety hard stop
+- [x] Draft/noindex triple gate
+- [x] No commit inside content commands
+- [x] Calculator test requirement when tools ship
 
 Custom gates for this niche:
 
--
--
+- No invented earnings/testimonials/credentials
+- Distinguish potential vs verified earnings
+- No MLM promotion / get-rich-quick framing
+- Category boundary check (roundup vs platform vs tutorial)
 
 ---
 
@@ -178,16 +184,17 @@ Custom gates for this niche:
 
 | Field | Value |
 |-------|-------|
-| Target launch window | |
-| Minimum quality package (describe, not vanity count) | |
-| Must-have tools at launch | |
-| Analytics | |
-| Search Console owner | |
+| Target launch window | TBD |
+| Minimum quality package (describe, not vanity count) | Legal shells complete; brand config live; first researched cluster published; empty hubs honest |
+| Must-have tools at launch | None required |
+| Analytics | Vercel Analytics (wired in BaseLayout) |
+| Search Console owner | TBD |
 
 ---
 
 ## Notes / risks
 
--
--
--
+- Contact email still `[CONTACT_EMAIL_REQUIRES_REVIEW]`
+- Legal entity / jurisdiction / counsel-reviewed terms still open
+- No real articles yet (Phase 1 foundation only)
+- Visual redesign deferred

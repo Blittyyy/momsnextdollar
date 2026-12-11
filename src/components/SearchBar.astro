@@ -17,14 +17,14 @@ const { initialQuery = '', autofocus = false } = Astro.props;
       value={initialQuery}
       placeholder="Search articles…"
       autocomplete="off"
-      class="w-full rounded-lg border border-border bg-surface-raised px-3 py-2.5 text-ink"
+      class="w-full rounded-md border border-border bg-surface px-3 py-2.5 text-ink"
       data-search-input
       autofocus={autofocus ? true : undefined}
     />
     <button type="submit" class="btn-primary shrink-0">Search</button>
   </div>
   <ul
-    class="mt-2 hidden rounded-lg border border-border bg-surface-raised shadow-sm"
+    class="mt-2 hidden rounded-md border border-border bg-surface"
     data-suggest-list
     hidden
   >

@@ -1,31 +1,52 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
-import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from '../config/site';
+import { CONTACT_EMAIL, SITE_NAME, SITE_URL, isContactEmailConfigured } from '../config/site';
 ---
 
 <PageLayout
   title="Privacy"
-  description={`Privacy information for ${SITE_NAME}. Review and complete before launch.`}
+  description={`Privacy information for ${SITE_NAME}.`}
   path="/privacy"
 >
   <p>
-    This privacy page is a <strong>generic shell</strong> for the SEO site starter. It is not legal advice.
+    This privacy page describes how <strong>{SITE_NAME}</strong> handles information on {SITE_URL}. It is a site
+    policy summary, not legal advice.
   </p>
-  <h2 class="mt-8 font-display text-xl font-semibold text-ink">What this demo collects</h2>
+
+  <h2 class="mt-8 font-display text-xl font-semibold text-ink">What we collect</h2>
   <ul>
-    <li>Calculator inputs stay in your browser and are not sent to a server by this starter.</li>
-    <li>Internal search queries are not stored by this application.</li>
     <li>
-      If you enable Vercel Analytics, usage metrics may be collected as described by Vercel. Document the final
-      analytics setup here before launch.
+      <strong>Calculator inputs</strong> stay in your browser. This site does not send calculator values to a
+      server or store them in cookies.
+    </li>
+    <li>
+      <strong>Internal search queries</strong> are processed in your browser against a static search index. This
+      application does not store search queries.
+    </li>
+    <li>
+      <strong>Vercel Analytics</strong> is enabled sitewide. When the site is hosted on Vercel, Vercel Analytics may
+      collect aggregated usage metrics (such as page views) as described in Vercel’s documentation and privacy
+      materials. It is not used here to build advertising profiles from calculator or search inputs.
     </li>
   </ul>
-  <h2 class="mt-8 font-display text-xl font-semibold text-ink">Contact</h2>
+
+  <h2 class="mt-8 font-display text-xl font-semibold text-ink">Cookies and similar technologies</h2>
   <p>
-    Privacy contact placeholder: <strong>{CONTACT_EMAIL}</strong>
+    Beyond what Vercel Analytics may set or use in the hosting environment, this static site does not add its own
+    tracking pixels or marketing cookies. If additional analytics or ads are added later, this page must be updated
+    before launch of those features.
   </p>
-  <p class="rounded-xl border border-warning-border bg-warning-bg p-4 text-sm text-warning">
-    Requires review: jurisdiction, legal entity, data retention, cookies, and subprocessors are intentionally not invented.
-    Site URL currently set to {SITE_URL}.
-  </p>
+
+  <h2 class="mt-8 font-display text-xl font-semibold text-ink">Contact</h2>
+  {
+    isContactEmailConfigured ? (
+      <p>
+        Privacy contact: <strong>{CONTACT_EMAIL}</strong>
+      </p>
+    ) : (
+      <p>
+        For privacy questions, visit the <a href="/contact">Contact</a> page.
+      </p>
+    )
+  }
 </PageLayout>

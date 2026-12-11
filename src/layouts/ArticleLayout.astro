@@ -8,11 +8,15 @@ import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
 import ArticleSources from '../components/ArticleSources.astro';
 import ArticleFaq from '../components/ArticleFaq.astro';
 import RelatedArticles from '../components/RelatedArticles.astro';
+import ShareLinks from '../components/ShareLinks.astro';
+import ArticleSidebar from '../components/ArticleSidebar.astro';
 import {
   articleBreadcrumbs,
   articlePath,
   categoryMeta,
   formatArticleDate,
+  getFeaturedArticles,
+  getIndexableArticles,
   getRelatedArticles,
   getReviewCallout,
   getValidFaq,
@@ -28,6 +32,7 @@ interface Props {
 
 const { article, headings = [] } = Astro.props;
 const path = articlePath(article);
+const pageUrl = absoluteUrl(path);
 const crumbs = articleBreadcrumbs(article);
 const category = categoryMeta[article.data.category];
 const related = await getRelatedArticles(article);
@@ -37,6 +42,11 @@ const noindex = article.data.draft || article.data.noindex;
 const ogImage = article.data.featuredImage
   ? absoluteUrl(article.data.featuredImage)
   : undefined;
+
+const featured = (await getFeaturedArticles(4)).filter((entry) => entry.id !== article.id).slice(0, 3);
+const popular = (await getIndexableArticles())
+  .filter((entry) => entry.id !== article.id)
+  .slice(0, 5);
 ---
 
 <BaseLayout
@@ -48,91 +58,97 @@ const ogImage = article.data.featuredImage
   ogImage={ogImage}
   schema={[articleSchema(article), breadcrumbSchema(crumbs)]}
 >
-  <article class="container-site section-space">
-    <Breadcrumbs items={crumbs} />
+  <div class="container-site section-space">
+    <div class="lg:grid lg:grid-cols-[minmax(0,740px)_290px] lg:items-start lg:justify-between lg:gap-12 xl:gap-14">
+      <article class="min-w-0">
+        <Breadcrumbs items={crumbs} />
 
-    <header class="mt-6 max-w-[42rem]">
-      <p class="text-sm font-semibold uppercase tracking-wide text-ink-subtle">
-        <a href={category.href} class="text-ink-subtle hover:text-brand">{category.label}</a>
-        {
-          article.data.subcategory && (
-            <>
-              <span aria-hidden="true"> · </span>
-              <span>{article.data.subcategory.replace(/-/g, ' ')}</span>
-            </>
-          )
-        }
-      </p>
-      <h1 class="mt-3 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-        {article.data.title}
-      </h1>
-      {
-        article.data.summary && (
-          <p class="mt-4 rounded-xl border border-border bg-brand-soft/60 p-4 text-base text-ink">
-            {article.data.summary}
+        <header class="mt-6 text-center">
+          <p class="text-xs font-semibold uppercase tracking-wide text-brand">
+            <a href={category.href} class="text-brand no-underline hover:underline">
+              {category.label}
+            </a>
+            {
+              article.data.subcategory && (
+                <>
+                  <span aria-hidden="true"> · </span>
+                  <span class="text-ink-subtle">{article.data.subcategory.replace(/-/g, ' ')}</span>
+                </>
+              )
+            }
           </p>
-        )
-      }
-      <div class="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-subtle">
-        <span>By {article.data.author}</span>
-        <span>
-          Published{' '}
-          <time datetime={article.data.publishedDate.toISOString()}>
-            {formatArticleDate(article.data.publishedDate)}
-          </time>
-        </span>
-        {
-          article.data.updatedDate && (
+          <h1 class="mt-3 font-display text-[1.85rem] font-semibold leading-tight tracking-tight text-ink sm:text-[2.35rem]">
+            {article.data.title}
+          </h1>
+          <div class="mt-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm text-ink-muted">
             <span>
-              Updated{' '}
-              <time datetime={article.data.updatedDate.toISOString()}>
-                {formatArticleDate(article.data.updatedDate)}
-              </time>
+              Author: <span class="font-semibold text-brand">{article.data.author}</span>
             </span>
+            <span aria-hidden="true" class="text-border">|</span>
+            <time datetime={article.data.publishedDate.toISOString()} class="uppercase tracking-wide">
+              {formatArticleDate(article.data.publishedDate)}
+            </time>
+            {
+              article.data.updatedDate && (
+                <>
+                  <span aria-hidden="true" class="text-border">
+                    |
+                  </span>
+                  <span>
+                    Updated{' '}
+                    <time datetime={article.data.updatedDate.toISOString()}>
+                      {formatArticleDate(article.data.updatedDate)}
+                    </time>
+                  </span>
+                </>
+              )
+            }
+          </div>
+          <div class="mt-5">
+            <ShareLinks title={article.data.title} url={pageUrl} />
+          </div>
+        </header>
+
+        {
+          article.data.summary && (
+            <p class="mx-auto mt-8 max-w-[40rem] border-y border-border py-4 text-center font-body text-lg leading-relaxed text-ink">
+              {article.data.summary}
+            </p>
           )
         }
+
+        {
+          article.data.featuredImage && article.data.featuredImageAlt && (
+            <figure class="mt-8 overflow-hidden">
+              <OptimizedImage
+                src={article.data.featuredImage}
+                alt={article.data.featuredImageAlt}
+                width={1200}
+                height={800}
+                loading="eager"
+                class="aspect-[3/2] w-full object-cover"
+              />
+            </figure>
+          )
+        }
+
+        {review && <ReviewCallout title={review.title} body={review.body} />}
+        {article.data.affiliateDisclosure && <AffiliateDisclosure />}
+
+        <TableOfContents headings={headings} />
+
+        <div class="prose-article mt-8">
+          <slot />
+        </div>
+
+        <ArticleSources sources={article.data.sources} />
+        <ArticleFaq items={faq} />
+        <RelatedArticles articles={related} />
+      </article>
+
+      <div class="mt-14 border-t border-border pt-10 lg:mt-0 lg:border-t-0 lg:pt-2">
+        <ArticleSidebar featured={featured} popular={popular} />
       </div>
-      {
-        article.data.tags.length > 0 && (
-          <ul class="mt-4 flex flex-wrap gap-2" aria-label="Tags">
-            {article.data.tags.map((tag) => (
-              <li class="rounded-md bg-sand px-2 py-1 text-xs font-medium text-ink-muted">{tag}</li>
-            ))}
-          </ul>
-        )
-      }
-    </header>
-
-    {
-      article.data.featuredImage && article.data.featuredImageAlt && (
-        <figure class="mt-8 max-w-[42rem] overflow-hidden rounded-2xl border border-border">
-          <OptimizedImage
-            src={article.data.featuredImage}
-            alt={article.data.featuredImageAlt}
-            width={1200}
-            height={800}
-            loading="eager"
-            class="aspect-[3/2] w-full object-cover"
-          />
-        </figure>
-      )
-    }
-
-    {review && <div class="max-w-[42rem]"><ReviewCallout title={review.title} body={review.body} /></div>}
-    {article.data.affiliateDisclosure && <div class="max-w-[42rem]"><AffiliateDisclosure /></div>}
-
-    <div class="max-w-[42rem]">
-      <TableOfContents headings={headings} />
     </div>
-
-    <div class="prose-article mt-8">
-      <slot />
-    </div>
-
-    <div class="max-w-[42rem]">
-      <ArticleSources sources={article.data.sources} />
-      <ArticleFaq items={faq} />
-      <RelatedArticles articles={related} />
-    </div>
-  </article>
+  </div>
 </BaseLayout>

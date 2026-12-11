@@ -1,0 +1,83 @@
+---
+import type { ArticleEntry } from '../utils/articles';
+import { articlePath, categoryMeta } from '../utils/articles';
+import OptimizedImage from './OptimizedImage.astro';
+
+interface Props {
+  article?: ArticleEntry;
+  /** Visual size: featured (large), guide (compact landscape), thumb (16:9 landscape row). */
+  size?: 'featured' | 'guide' | 'thumb';
+}
+
+const { article, size = 'guide' } = Astro.props;
+const href = article ? articlePath(article) : undefined;
+const category = article ? categoryMeta[article.data.category] : null;
+const hasImage = Boolean(article?.data.featuredImage && article?.data.featuredImageAlt);
+
+const mediaClass =
+  size === 'featured'
+    ? 'aspect-[4/3] w-full'
+    : size === 'thumb'
+      ? 'aspect-video w-[7.5rem] shrink-0 sm:w-[9rem]'
+      : 'aspect-video w-full';
+---
+
+{
+  article && href ? (
+    <article class:list={[size === 'thumb' && 'flex gap-4']}>
+      <a href={href} class:list={['block overflow-hidden bg-blush no-underline', mediaClass]}>
+        {hasImage ? (
+          <OptimizedImage
+            src={article.data.featuredImage!}
+            alt={article.data.featuredImageAlt!}
+            width={size === 'thumb' ? 320 : size === 'guide' ? 640 : 800}
+            height={size === 'thumb' ? 180 : size === 'guide' ? 360 : 800}
+            class="h-full w-full object-cover"
+            loading={size === 'featured' ? 'eager' : 'lazy'}
+          />
+        ) : (
+          <span class="block h-full w-full bg-blush" aria-hidden="true" />
+        )}
+      </a>
+      <div
+        class:list={[
+          size === 'featured' && 'mt-4',
+          size === 'guide' && 'mt-2.5',
+          size === 'thumb' && 'min-w-0 flex-1 self-center',
+        ]}
+      >
+        {category && size === 'featured' && (
+          <p class="text-xs font-semibold uppercase tracking-wide text-accent">{category.label}</p>
+        )}
+        <h3
+          class:list={[
+            'font-body font-semibold leading-snug text-brand',
+            size === 'featured' && 'mt-1 text-2xl sm:text-[1.65rem]',
+            size === 'guide' && 'text-base sm:text-lg',
+            size === 'thumb' && 'text-base',
+          ]}
+        >
+          <a href={href} class="text-brand no-underline hover:text-brand-dark">
+            {article.data.title}
+          </a>
+        </h3>
+        {size === 'featured' && (
+          <p class="mt-2 font-body text-base leading-relaxed text-ink-muted line-clamp-3">
+            {article.data.summary ?? article.data.description}
+          </p>
+        )}
+      </div>
+    </article>
+  ) : (
+    /* Silent layout slot — blush media only, no fake titles */
+    <div class:list={[size === 'thumb' && 'flex gap-4']} aria-hidden="true">
+      <div class:list={['bg-blush', mediaClass]} />
+      {size === 'thumb' && <div class="min-w-0 flex-1" />}
+      {size === 'guide' && <div class="mt-2.5 h-5 w-3/4 max-w-[12rem] bg-blush/80" />}
+      {size === 'featured' && <div class="mt-4 space-y-2">
+        <div class="h-3 w-20 bg-blush/80" />
+        <div class="h-6 w-4/5 max-w-md bg-blush/80" />
+      </div>}
+    </div>
+  )
+}

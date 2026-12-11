@@ -56,6 +56,7 @@ Article count is **not** a vanity metric. Launch with as many high-quality, non-
 - [ ] Terms
 - [ ] Disclaimer appropriate to `[NICHE]`
 - [ ] Affiliate disclosure if monetization may include affiliates
+- [ ] Replace `CONTACT_EMAIL` in `src/config/site.ts` with a monitored inbox before launch (unresolved tokens stay hidden from public pages via `isContactEmailConfigured`)
 
 ---
 

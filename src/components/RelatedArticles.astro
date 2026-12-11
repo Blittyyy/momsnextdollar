@@ -16,13 +16,13 @@ const { articles, heading = 'Related articles' } = Astro.props;
       <h2 id="related-heading" class="font-display text-xl font-semibold text-ink">
         {heading}
       </h2>
-      <ul class="mt-4 space-y-3">
+      <ul class="mt-4 space-y-4">
         {articles.map((article) => (
           <li>
-            <a href={articlePath(article)} class="font-medium text-brand">
+            <a href={articlePath(article)} class="font-display font-semibold text-brand no-underline hover:underline">
               {article.data.title}
             </a>
-            <p class="text-sm text-ink-muted">{article.data.description}</p>
+            <p class="mt-1 font-body text-sm leading-relaxed text-ink-muted">{article.data.description}</p>
           </li>
         ))}
       </ul>

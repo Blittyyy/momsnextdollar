@@ -16,29 +16,12 @@ export interface ToolDefinition {
 export const CALCULATORS_HUB = {
   title: 'Calculators',
   description:
-    'Simple client-side calculators and planning tools. Demo hub for the SEO site starter.',
-  lede: 'Client-side tools that stay in the browser. Replace the demo calculator when your niche has accurate formulas.',
+    'Simple calculators to help moms estimate income, costs, and planning tradeoffs — no account required.',
+  lede: 'Practical calculators for income, costs, and goals. New tools appear here when formulas are accurate, sourced, and useful.',
 } as const;
 
-export const tools: ToolDefinition[] = [
-  {
-    slug: 'rectangle-area',
-    name: 'Rectangle Area Calculator',
-    description:
-      'Estimate the area of a rectangle from width, height, and unit. Harmless demo tool for the starter architecture.',
-    href: '/calculators/rectangle-area',
-    status: 'available',
-  },
-  {
-    slug: 'coming-soon-demo',
-    name: 'Coming Soon Demo Tool',
-    description:
-      'Placeholder card showing how future tools appear on the hub before they ship.',
-    // Not linked by ToolCard while status is coming-soon (safe non-route sentinel).
-    href: '#coming-soon',
-    status: 'coming-soon',
-  },
-];
+/** Empty until niche calculators ship. Hub self-marks noindex when nothing is available. */
+export const tools: ToolDefinition[] = [];
 
 export function getAvailableTools(): ToolDefinition[] {
   return tools.filter((tool) => tool.status === 'available');

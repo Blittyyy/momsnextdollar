@@ -1,0 +1,91 @@
+---
+import type { ArticleEntry } from '../utils/articles';
+import { articlePath } from '../utils/articles';
+import { getAvailableTools } from '../data/tools';
+import { CATEGORIES } from '../config/categories';
+
+interface Props {
+  featured?: ArticleEntry[];
+  popular?: ArticleEntry[];
+}
+
+const { featured = [], popular = [] } = Astro.props;
+const tools = getAvailableTools().slice(0, 3);
+const categoryList = Object.values(CATEGORIES);
+---
+
+<aside class="space-y-8" aria-label="Article sidebar">
+  {
+    featured.length > 0 && (
+      <section class="sidebar-block first:border-t-0 first:pt-0">
+        <h2 class="sidebar-block-title">Featured guides</h2>
+        <ul class="mt-3 space-y-3">
+          {featured.map((article) => (
+            <li>
+              <a href={articlePath(article)} class="font-display text-sm font-semibold text-ink no-underline hover:text-brand">
+                {article.data.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    popular.length > 0 && (
+      <section class="sidebar-block">
+        <h2 class="sidebar-block-title">Popular reads</h2>
+        <ul class="mt-3 space-y-3">
+          {popular.map((article) => (
+            <li>
+              <a href={articlePath(article)} class="font-display text-sm font-semibold text-ink no-underline hover:text-brand">
+                {article.data.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <section class="sidebar-block">
+    <h2 class="sidebar-block-title">Explore topics</h2>
+    <ul class="mt-3 space-y-2">
+      {
+        categoryList.map((category) => (
+          <li>
+            <a href={category.href} class="text-sm text-ink-muted no-underline hover:text-brand">
+              {category.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="sidebar-block">
+    <h2 class="sidebar-block-title">Calculators</h2>
+    {
+      tools.length > 0 ? (
+        <ul class="mt-3 space-y-2">
+          {tools.map((tool) => (
+            <li>
+              <a href={tool.href} class="text-sm text-ink-muted no-underline hover:text-brand">
+                {tool.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="mt-3 text-sm leading-relaxed text-ink-muted">
+          Planning tools will appear here as they ship.{' '}
+          <a href="/calculators" class="text-brand">Visit calculators</a>
+        </p>
+      )
+    }
+  </section>
+
+  {/* Quiet rail hook for future display ads — no empty ad units rendered. */}
+  <div class="sidebar-rail" data-rail="promo" hidden></div>
+</aside>

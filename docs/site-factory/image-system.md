@@ -51,7 +51,7 @@ Schema rule (`src/content.config.ts`): if `featuredImage` is set, `featuredImage
 
 - `ArticleLayout` passes absolute featured image URL into OG/Twitter via `SeoHead`
 - BlogPosting `image` set in `articleSchema` when featured image exists
-- Fallback: `DEFAULT_OG_IMAGE` from `src/utils/site.ts`
+- Fallback: `DEFAULT_OG_IMAGE` from `src/config/site.ts`
 
 ---
 

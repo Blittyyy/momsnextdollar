@@ -1,0 +1,70 @@
+---
+/**
+ * Editorial section heading with dusty-rose divider lines.
+ * - left: line extends from the right of the title to the container edge
+ * - center: lines on both sides
+ */
+export interface Props {
+  as?: 'h1' | 'h2' | 'h3';
+  align?: 'left' | 'center';
+  id?: string;
+  class?: string;
+}
+
+const {
+  as: Tag = 'h2',
+  align = 'left',
+  id,
+  class: className = '',
+} = Astro.props;
+---
+
+<div
+  class:list={[
+    'section-heading-rule',
+    align === 'center' ? 'section-heading-rule--center' : 'section-heading-rule--left',
+    className,
+  ]}
+>
+  <Tag id={id} class="section-heading-rule__title">
+    <slot />
+  </Tag>
+</div>
+
+<style>
+  .section-heading-rule {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 1.5rem; /* ~24px between text and lines */
+  }
+
+  .section-heading-rule__title {
+    margin: 0;
+    flex: 0 1 auto;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: clamp(1.65rem, 2.4vw, 2.05rem);
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--color-brand);
+  }
+
+  .section-heading-rule--left::after,
+  .section-heading-rule--center::before,
+  .section-heading-rule--center::after {
+    content: '';
+    flex: 1 1 auto;
+    height: 1px;
+    min-width: 1.5rem;
+    background-color: var(--color-accent);
+  }
+
+  .section-heading-rule--center {
+    justify-content: center;
+  }
+
+  .section-heading-rule--center .section-heading-rule__title {
+    text-align: center;
+  }
+</style>

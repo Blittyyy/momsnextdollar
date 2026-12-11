@@ -1,23 +1,34 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
-import { CONTACT_EMAIL, SITE_NAME } from '../config/site';
+import { CONTACT_EMAIL, SITE_NAME, isContactEmailConfigured } from '../config/site';
 ---
 
 <PageLayout
   title="Terms"
-  description={`Terms of use for ${SITE_NAME}. Review and complete before launch.`}
+  description={`Terms of use for ${SITE_NAME}.`}
   path="/terms"
 >
   <p>
-    These terms are a <strong>generic placeholder</strong> for the starter repository. They are not a substitute for counsel-reviewed terms.
+    These terms are a <strong>working shell</strong> for {SITE_NAME}. They are not a substitute for counsel-reviewed
+    terms of use.
   </p>
   <p>
-    Content on this demo site is provided for illustration of the publishing architecture only.
+    Content on this site is provided for general informational purposes about side hustles, online income, selling
+    from home, and small home businesses. It does not create a client, advisory, or employment relationship.
   </p>
   <p>
-    Contact placeholder: <strong>{CONTACT_EMAIL}</strong>
+    You are responsible for verifying platform rules, local regulations, tax obligations, and whether an opportunity
+    fits your situation before acting on any guidance.
   </p>
-  <p class="rounded-xl border border-warning-border bg-warning-bg p-4 text-sm text-warning">
-    Requires review: do not invent governing law, legal entity, liability caps, or dispute forums without counsel.
-  </p>
+  {
+    isContactEmailConfigured ? (
+      <p>
+        Contact: <strong>{CONTACT_EMAIL}</strong>
+      </p>
+    ) : (
+      <p>
+        Questions about these terms can be sent through the <a href="/contact">Contact</a> page.
+      </p>
+    )
+  }
 </PageLayout>

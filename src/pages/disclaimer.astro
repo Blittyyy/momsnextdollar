@@ -9,14 +9,16 @@ import { SITE_NAME } from '../config/site';
   path="/disclaimer"
 >
   <p>
-    Articles and tools on this demo site are <strong>sample starter content</strong> meant to prove the architecture.
-    They are not professional advice for any regulated niche.
+    Articles and tools on <strong>{SITE_NAME}</strong> are for general education. They are not personalized financial,
+    tax, legal, employment, or business advice.
   </p>
   <p>
-    When you launch a real site, rewrite this disclaimer for your domain (medical, financial, legal, DIY safety, etc.)
-    and align it with your review/risk taxonomy in <code>src/config/review.ts</code>.
+    Income results vary widely. Any figures discussed are illustrative or sourced with stated scope — not guarantees.
+    Platform fees, payout rules, eligibility, and laws change. Always confirm details with official sources and
+    qualified professionals when decisions have legal or tax consequences.
   </p>
-  <p class="rounded-xl border border-warning-border bg-warning-bg p-4 text-sm text-warning">
-    Requires review: do not invent affiliate status, certifications, or jurisdiction-specific warnings here.
+  <p>
+    {SITE_NAME} does not promote get-rich-quick schemes, guaranteed passive income, or multilevel marketing as a
+    default recommendation. Where affiliate relationships exist, they will be disclosed on the relevant pages.
   </p>
 </PageLayout>

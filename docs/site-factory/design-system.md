@@ -1,137 +1,109 @@
-# Design System
+# Design System — Mom's Next Dollar
 
-Reusable visual patterns from TubWise, with clear branding boundaries.
+Editorial publication visual language. Live source: `src/styles/global.css`, header/footer, article layout.
 
-**Important:** TubWise colors, fonts, and wordmark are **brand choices**, not required defaults for a future site. Copy the *structure* (tokens, self-hosted fonts, layout primitives), then redesign the identity for `[SITE_NAME]`.
+---
+
+## Brand feel
+
+Warm, practical, trustworthy lifestyle publication — not a SaaS landing page. White is the dominant background. Mulberry establishes identity; blush and dusty rose are accents only.
+
+---
+
+## Color palette
+
+| Token | Hex | Use |
+|-------|-----|-----|
+| `--color-brand` | `#763B59` | Mulberry — primary brand, utility bar, links |
+| `--color-accent` | `#B96C87` | Dusty rose — secondary accents, wordmark second line |
+| `--color-blush` / `--color-brand-soft` | `#F9EDF1` | Soft blush — selective section tints, affiliate strip |
+| `--color-sand` | `#FCF9F5` | Warm ivory — footer, soft section grounds |
+| `--color-ink` | `#302D2E` | Charcoal body text |
+| `--color-ink-muted` | `#5C5758` | Secondary text |
+| `--color-ink-subtle` | `#7A7476` | Meta / crumbs |
+| `--color-surface` | `#FFFFFF` | Main background |
+| `--color-border` | `#E8E0E3` | Hairline rules |
+
+No gradients. No glassmorphism.
 
 ---
 
 ## Typography
 
-**Current behavior (TubWise branding — change for new sites):**
+Self-hosted under `public/fonts/` (SIL Open Font License — see `OFL-NOTICE.txt`).
 
-| Role | Family | Token |
-|------|--------|-------|
-| Body / UI | Source Sans 3 | `--font-sans` |
-| Display headings | Fraunces 600 | `--font-display` |
+| Role | Family | CSS |
+|------|--------|-----|
+| Display / UI / headings | **Nunito Sans** (400/600/700) | `--font-display`, `--font-sans` |
+| Article & long-form body | **Lora** (400/400i/600) | `--font-body` via `.prose-article`, `.prose-site`, ledes |
 
-Weights self-hosted: 400, 400 italic, 500, 600, 700 for Source Sans 3; 600 for Fraunces.
+**Article body:** ~18–19px (`1.125rem` → `1.1875rem` on `sm+`), line-height ~1.8, left-aligned.
 
-**Reusable pattern:** expressive display + readable sans; avoid anonymous system-only stacks for branded marketing surfaces.
+**Headings:** Nunito Sans semibold — friendly and slightly rounded, not luxury-serif or ultra-bold startup display.
 
----
-
-## Local font loading
-
-**Current behavior:**
-
-- `@font-face` rules in `src/styles/global.css`
-- Files in `public/fonts/*.woff2` + OFL license text files
-- `font-display: swap`
-- Latin `unicode-range` subsetting
-- `BaseLayout.astro` preloads `/fonts/source-sans-3-latin-400-normal.woff2`
-
-**Do not** document or copy font binary contents into the starter docs. When extracting a starter, either re-license/self-host chosen fonts or swap families.
-
-**Lesson:** self-hosting removed render-blocking Google Fonts requests (performance win without visible redesign).
+Preload in `BaseLayout.astro`: Nunito Sans 600 + Lora 400.
 
 ---
 
-## CSS variables (`@theme` in `global.css`)
+## Layout primitives
 
-TubWise tokens (illustrative of structure only — **not a mandated palette**):
+| Class | Purpose |
+|-------|---------|
+| `.container-site` | Max width ~1120px |
+| `.section-space` | Vertical section rhythm |
+| `.section-heading` / `.section-lede` | Section intros |
+| `.prose-article` | Article column typography |
+| `.prose-site` | Legal / static page prose |
+| `.editorial-rule` | Hairline divider |
+| `.sidebar-block` / `.sidebar-block-title` | Flat sidebar sections |
 
-| Token group | Examples |
-|-------------|----------|
-| Ink | `--color-ink`, `--color-ink-muted`, `--color-ink-subtle` |
-| Surfaces | `--color-surface`, `--color-surface-raised`, `--color-sand` |
-| Brand | `--color-brand`, `--color-brand-dark`, `--color-brand-soft`, `--color-accent` |
-| Navy chrome | `--color-navy`, `--color-navy-soft` |
-| Borders / warning | `--color-border`, `--color-warning-*` |
-
-Forced light mode: `color-scheme: only light` with dark-preference overrides keeping light surfaces.
-
-**Recommendation:** redefine tokens per brand. Avoid defaulting every new site to cream + teal simply because TubWise uses it.
+Article desktop grid: main ~740px + sidebar ~290px with comfortable gap (`ArticleLayout.astro`). Mobile: article first, sidebar below.
 
 ---
 
-## Spacing and layout primitives
+## Header
 
-Utility classes in `global.css`:
+Two-level structure (`Header.astro`):
 
-- `.container-site` — max width ~1180px
-- `.section-space` — vertical section rhythm
-- `.section-heading` / `.section-lede` — section intro pattern
-- `.prose-site` / `.prose-article` — readable article prose
+1. **Utility bar** — mulberry background; About / Contact / Calculators + search
+2. **Primary bar** — white; typographic wordmark + illustrated category nav
 
-No shared `.card` / `.btn` CSS classes — components compose Tailwind utilities inline.
+Wordmark (`Wordmark.astro`): stacked “Mom’s Next” (mulberry) / “Dollar” (dusty rose) in Nunito Sans.
 
----
-
-## Cards and buttons
-
-**Pattern:**
-
-- Cards: `rounded-2xl`, raised surface, light ring/border
-- Primary CTA: brand background, white text, darker hover
-- Secondary: bordered / sand background
-
-Used in `ToolCard`, homepage sections, calculators, etc.
+Category icons (`CategoryNavIcon.astro`): original line illustrations, mulberry strokes, dusty rose accents.
 
 ---
 
-## Hubs and article layout
+## Components conventions
 
-- Hubs: `CategoryArchive` + optional grouped lists
-- Articles: summary box, safety callout, featured figure, prose, sources, FAQ, related
-- Breadcrumbs above content
-
-Preserve information hierarchy; restyle freely.
-
----
-
-## Calculator layout
-
-Bordered raised panel, segmented controls, inline errors, results block, educational prose below on the page.
+- Prefer hairline borders and spacing over boxed cards
+- Avoid excessive corner radius (default ~`rounded-md`)
+- No decorative badges/pills; no fake social proof
+- TOC, summary, FAQ, related: rules/spacing — not heavy boxes
+- Affiliate disclosure: blush-tinted strip when `affiliateDisclosure: true`
+- Share controls: simple labeled buttons, **no** fabricated counts (`ShareLinks.astro`)
+- Sidebar: flat sections for featured / popular / topics / calculators; `data-rail="promo"` hook reserved for future ads (hidden; no empty ad units)
 
 ---
 
-## Mobile navigation
+## Homepage
 
-`Header.astro`:
+Editorial magazine structure (`src/pages/index.astro`):
 
-- Desktop nav from `primaryNav`
-- Mobile hamburger panel
-- Search toggle panel with `SearchBar`
-- Escape closes search; ARIA on toggles
-
-Footer: brand blurb + categories + company + legal columns (`Footer.astro` + `navigation.ts`).
-
----
-
-## Accessibility patterns
-
-- Skip link to main content (`BaseLayout`)
-- `:focus-visible` outline using brand color
-- Button/menu `aria-expanded` patterns in header
-- Calculator `aria-live` regions
-- Images always have alt + dimensions
+- White page background; blush reserved for hero copy panel and calculators band
+- Hero as one composition (media + blush copy + soft curved join)
+- Phrase arc underline under key headline phrases
+- `SectionHeading.astro` — Lora/mulberry titles with left or centered divider rules (~24px gap)
+- Latest featured + 16:9 side thumbs with vertical divider; compact landscape guides
+- Calculators as a horizontal editorial banner (copy left, tool links right when available)
+- Browse by topic as five evenly spaced category tiles (responsive grid on small screens)
+- No empty article placeholders in production; no full-width alternating section chrome
 
 ---
 
-## Wordmark
+## What not to do
 
-`Wordmark.astro` splits the TubWise name with a brand-colored second half. **Fully niche branding** — replace for `[SITE_NAME]`.
-
----
-
-## What to change vs keep
-
-| Keep pattern | Change for new brand |
-|--------------|----------------------|
-| Tokenized Tailwind v4 `@theme` | Token values |
-| Self-hosted fonts + preload | Font families/files |
-| Container / section / prose classes | Copy tone inside |
-| Light-only lock **if** brand needs it | Or support dark mode intentionally |
-| Component-level Tailwind cards/buttons | Radii, colors, personality |
-| Data-driven nav chrome | Labels and destinations |
+- Gradients, glass, floating shapes, giant heroes
+- Generic three-column card grids as the default pattern
+- Empty image cards or fabricated articles/stats/testimonials
+- Unnecessary shadows or borders around every block

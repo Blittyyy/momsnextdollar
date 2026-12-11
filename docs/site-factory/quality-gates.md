@@ -39,10 +39,10 @@ Run gates with repository evidence (`npm run check`, `npm run build`, file inspe
 
 ## Safety
 
-- [ ] `safetyLevel` matches topic risk
+- [ ] `reviewLevel` matches topic risk
 - [ ] DIY vs professional boundaries are explicit
-- [ ] Forbidden procedures for the niche are absent
-- [ ] Safety callout renders correctly when required
+- [ ] Forbidden claims/procedures for the niche are absent
+- [ ] Review callout renders correctly when required
 
 **Hard stop:** cannot provide safe actionable guidance; or content instructs unsafe work.
 
@@ -72,6 +72,7 @@ Run gates with repository evidence (`npm run check`, `npm run build`, file inspe
 - [ ] Published articles: `draft: false`, `noindex: false`
 - [ ] Drafts: remain non-routable / non-indexed
 - [ ] No placeholder strings in indexable content
+- [ ] Unresolved `CONTACT_EMAIL` token never rendered on public pages (`isContactEmailConfigured`)
 - [ ] `/search` and `/404` stay noindex
 - [ ] Search query URLs discouraged (`robots.txt` Disallow `/*?q=`)
 
@@ -125,7 +126,7 @@ Run gates with repository evidence (`npm run check`, `npm run build`, file inspe
 
 ## Calculator tests
 
-- [ ] `npm run test:calculators` passes when tools changed
+- [ ] `npm run test:tools` passes when tools changed (wire new tests into `scripts/test-tools.mjs`)
 - [ ] Accuracy caveats present on pages
 - [ ] No unsupported Offer/rating schema
 
@@ -136,11 +137,24 @@ Run gates with repository evidence (`npm run check`, `npm run build`, file inspe
 ```bash
 npm run check
 npm run build
+npm run test
+npm run validate
 ```
+
+| Script | Purpose |
+|--------|---------|
+| `npm run check` | Astro/content type check |
+| `npm run build` | Static production build |
+| `npm run test` / `test:tools` | Calculator tests (no-op until tools ship) |
+| `npm run validate:content` | Slugs, titles, descriptions, categories, relatedArticles, images |
+| `npm run validate:links` | Built internal hrefs + draft leakage (`dist/` required) |
+| `npm run validate:seo` | Canonicals, robots, sitemap/search consistency (`dist/` required) |
+| `npm run validate` | content + links + seo |
 
 - [ ] Type/content schema clean
 - [ ] Build succeeds
-- [ ] Spot-check built HTML for one article, one hub, one calculator, search noindex
+- [ ] Validation gates pass
+- [ ] Spot-check built HTML for one article (when present), hubs, calculators hub, search noindex
 
 ---
 

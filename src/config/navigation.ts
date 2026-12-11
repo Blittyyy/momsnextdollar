@@ -4,20 +4,24 @@ import { FOOTER_BLURB } from './site';
 export type NavItem = { label: string; href: string };
 
 /**
- * Primary and footer navigation.
- * Category links are derived from `CATEGORIES` so a category reset does not require
- * editing slug-specific keys here — only optional non-category links below.
+ * Primary and footer navigation for Mom's Next Dollar.
+ * Category links power the illustrated primary nav.
+ * Utility links live in the slim mulberry top bar.
  */
-const categoryNav: NavItem[] = ARTICLE_CATEGORIES.map((slug) => ({
+export const categoryNav: NavItem[] = ARTICLE_CATEGORIES.map((slug) => ({
   label: CATEGORIES[slug].label,
   href: CATEGORIES[slug].href,
 }));
 
-export const primaryNav: NavItem[] = [
-  ...categoryNav,
+/** Slim top-bar links (desktop). Search is handled separately in the header. */
+export const utilityNav: NavItem[] = [
   { label: 'Calculators', href: '/calculators' },
   { label: 'About', href: '/about' },
+  { label: 'Contact', href: '/contact' },
 ];
+
+/** @deprecated Prefer categoryNav + utilityNav. Kept for any legacy imports. */
+export const primaryNav: NavItem[] = [...categoryNav, ...utilityNav];
 
 export const footerNav = {
   explore: [

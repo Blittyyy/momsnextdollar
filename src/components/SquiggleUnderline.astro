@@ -1,0 +1,46 @@
+---
+/**
+ * Hand-drawn dusty-rose squiggle for editorial emphasis.
+ * Filled tapered path (thick mid, thin ends) — decorative only.
+ */
+export interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+---
+
+<svg
+  class:list={['squiggle-underline', className]}
+  viewBox="0 0 240 20"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+>
+  {/* Organic tapered ribbon: thicker through the middle, pinches at both ends */}
+  <path
+    d="M6 11.5
+       C22 7.2, 38 15.8, 54 10.8
+       C70 5.8, 86 15.2, 102 10.2
+       C118 5.2, 134 14.6, 150 9.8
+       C166 5, 182 13.8, 198 9.2
+       C210 6.2, 222 10.4, 234 9
+       C232.5 10.1, 226 12.2, 218 11.6
+       C202 13.8, 186 7.4, 170 11.4
+       C154 15.4, 138 7.8, 122 12
+       C106 16.2, 90 8.2, 74 12.4
+       C58 16.6, 42 8.6, 26 12.8
+       C18 14.4, 10 12.2, 6 11.5 Z"
+    fill="#B96C87"
+  />
+</svg>
+
+<style>
+  .squiggle-underline {
+    display: block;
+    width: min(100%, 15rem);
+    height: auto;
+    margin-top: 0.35rem;
+  }
+</style>

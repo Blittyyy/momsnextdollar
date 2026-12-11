@@ -12,11 +12,11 @@ const { items } = Astro.props;
       <h2 id="faq-heading" class="font-display text-xl font-semibold text-ink">
         FAQ
       </h2>
-      <div class="mt-4 space-y-4">
+      <div class="mt-4 space-y-5">
         {items.map((item) => (
           <div>
-            <h3 class="font-semibold text-ink">{item.question}</h3>
-            <p class="mt-1 text-ink-muted">{item.answer}</p>
+            <h3 class="font-display font-semibold text-ink">{item.question}</h3>
+            <p class="mt-1.5 font-body leading-relaxed text-ink-muted">{item.answer}</p>
           </div>
         ))}
       </div>

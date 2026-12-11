@@ -1,29 +1,87 @@
 @import 'tailwindcss';
 
-/*
-  Neutral starter design tokens.
-  Replace these when branding a real niche — intentionally plain.
-*/
-@theme {
-  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
-    Arial, 'Noto Sans', sans-serif;
-  --font-display: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
-    Arial, 'Noto Sans', sans-serif;
+/* Mom's Next Dollar — editorial publication tokens */
 
-  --color-ink: #1c1917;
-  --color-ink-muted: #44403c;
-  --color-ink-subtle: #78716c;
-  --color-surface: #fafaf9;
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/nunito-sans-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/nunito-sans-latin-600-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/nunito-sans-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/lora-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/lora-latin-400-italic.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/lora-latin-600-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --font-sans: 'Nunito Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Nunito Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Lora', ui-serif, Georgia, 'Times New Roman', serif;
+
+  --color-ink: #302d2e;
+  --color-ink-muted: #5c5758;
+  --color-ink-subtle: #7a7476;
+  --color-surface: #ffffff;
   --color-surface-raised: #ffffff;
-  --color-sand: #f5f5f4;
-  --color-brand: #1e3a5f;
-  --color-brand-dark: #142844;
-  --color-brand-soft: #e8eef5;
-  --color-accent: #0f766e;
-  --color-border: #d6d3d1;
-  --color-warning: #92400e;
-  --color-warning-bg: #fffbeb;
-  --color-warning-border: #f59e0b;
+  --color-sand: #fcf9f5;
+  --color-blush: #f9edf1;
+  --color-brand: #763b59;
+  --color-brand-dark: #5c2e45;
+  --color-brand-soft: #f9edf1;
+  --color-accent: #b96c87;
+  --color-border: #e8e0e3;
+  --color-warning: #7a4a1e;
+  --color-warning-bg: #fcf9f5;
+  --color-warning-border: #d4b896;
 }
 
 @layer base {
@@ -51,43 +109,60 @@
 
 @layer components {
   .container-site {
-    @apply mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-8;
+    @apply mx-auto w-full max-w-[1120px] px-4 sm:px-6 lg:px-8;
   }
 
   .section-space {
-    @apply py-12 sm:py-16;
+    @apply py-14 sm:py-20;
   }
 
   .section-heading {
-    @apply font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl;
+    @apply font-body text-[1.75rem] font-semibold tracking-tight text-brand sm:text-[2rem];
   }
 
   .section-lede {
-    @apply mt-3 max-w-2xl text-lg text-ink-muted;
+    @apply mt-3 max-w-2xl font-body text-lg leading-relaxed text-ink-muted;
   }
 
   .prose-site {
-    @apply max-w-3xl text-base leading-7 text-ink-muted;
+    @apply max-w-3xl font-body text-base leading-relaxed text-ink-muted;
   }
 
-  .prose-article {
-    @apply max-w-[42rem] text-base leading-7 text-ink-muted;
-  }
-
-  .prose-article :where(h2) {
-    @apply mt-10 scroll-mt-24 font-display text-2xl font-semibold text-ink;
-  }
-
-  .prose-article :where(h3) {
-    @apply mt-8 scroll-mt-24 font-display text-xl font-semibold text-ink;
-  }
-
-  .prose-article :where(p) {
+  .prose-site :where(p) {
     @apply mt-4;
   }
 
-  .prose-article :where(ul, ol) {
+  .prose-site :where(ul, ol) {
     @apply mt-4 list-outside space-y-2 pl-5;
+  }
+
+  .prose-site :where(ul) {
+    @apply list-disc;
+  }
+
+  .prose-site :where(ol) {
+    @apply list-decimal;
+  }
+
+  /* Article body: ~18–19px, generous leading, ~740px column */
+  .prose-article {
+    @apply max-w-none font-body text-[1.125rem] leading-[1.8] text-ink sm:text-[1.1875rem];
+  }
+
+  .prose-article :where(h2) {
+    @apply mt-12 scroll-mt-28 font-display text-[1.5rem] font-semibold tracking-tight text-ink;
+  }
+
+  .prose-article :where(h3) {
+    @apply mt-8 scroll-mt-28 font-display text-[1.25rem] font-semibold text-ink;
+  }
+
+  .prose-article :where(p) {
+    @apply mt-5;
+  }
+
+  .prose-article :where(ul, ol) {
+    @apply mt-5 list-outside space-y-2.5 pl-5;
   }
 
   .prose-article :where(ul) {
@@ -99,27 +174,47 @@
   }
 
   .prose-article :where(a) {
-    @apply font-medium text-brand;
+    @apply font-medium text-brand underline decoration-accent/40 underline-offset-2;
   }
 
   .prose-article :where(strong) {
     @apply font-semibold text-ink;
   }
 
+  .prose-article :where(blockquote) {
+    @apply mt-6 border-l-2 border-accent pl-4 font-body italic text-ink-muted;
+  }
+
+  .prose-article :where(hr) {
+    @apply my-10 border-0 border-t border-border;
+  }
+
+  .prose-article :where(img) {
+    @apply my-8 h-auto w-full;
+  }
+
   .btn {
-    @apply inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-semibold transition;
+    @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-semibold transition;
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-semibold transition bg-brand text-white no-underline hover:bg-brand-dark hover:no-underline;
+    @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-semibold transition bg-brand text-white no-underline hover:bg-brand-dark hover:no-underline;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-semibold transition border border-border bg-surface-raised text-ink no-underline hover:bg-sand hover:no-underline;
+    @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-semibold transition border border-border bg-surface text-ink no-underline hover:bg-sand hover:no-underline;
   }
 
-  .card-surface {
-    @apply rounded-2xl border border-border bg-surface-raised p-5 shadow-sm;
+  .editorial-rule {
+    @apply border-0 border-t border-border;
+  }
+
+  .sidebar-block {
+    @apply border-t border-border pt-5;
+  }
+
+  .sidebar-block-title {
+    @apply font-display text-sm font-semibold uppercase tracking-wide text-brand;
   }
 }
 
@@ -128,7 +223,7 @@
   left: 1rem;
   top: -100px;
   z-index: 100;
-  border-radius: 0.5rem;
+  border-radius: 0.375rem;
   background: var(--color-brand);
   color: white;
   padding: 0.5rem 1rem;
@@ -137,4 +232,16 @@
 
 .skip-link:focus {
   top: 1rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
 }

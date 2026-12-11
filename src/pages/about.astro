@@ -1,27 +1,37 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
-import { CONTACT_EMAIL, SITE_AUTHOR, SITE_NAME, SITE_TAGLINE } from '../config/site';
+import { CONTACT_EMAIL, SITE_AUTHOR, SITE_NAME, SITE_TAGLINE, isContactEmailConfigured } from '../config/site';
 ---
 
 <PageLayout
   title="About"
-  description={`About ${SITE_NAME} — editorial purpose and how this demo starter is meant to be customized.`}
+  description={`About ${SITE_NAME} — researched guidance for moms seeking legitimate ways to earn extra income.`}
   path="/about"
 >
   <p slot="lede" class="section-lede">{SITE_TAGLINE}</p>
 
   <p>
-    <strong>{SITE_NAME}</strong> is the default brand for this reusable SEO site starter. Replace the name,
-    positioning, and author model before launching a real niche site.
+    <strong>{SITE_NAME}</strong> helps mothers discover legitimate, flexible ways to earn additional income —
+    including stay-at-home moms, working moms, and single moms.
   </p>
   <p>
-    Editorial byline currently uses <strong>{SITE_AUTHOR}</strong>. Update that string in
-    <code>src/config/site.ts</code> and on individual articles.
+    We publish researched, practical guidance about side hustles, online income, freelancing, selling products,
+    and starting small home-based businesses. Our goal is actionable clarity: what something involves, what it
+    may cost, how time-consuming it can be, and where to verify details — not hype or invented success stories.
   </p>
   <p>
-    Contact placeholder: <strong>{CONTACT_EMAIL}</strong> — marked for review; do not invent a real inbox or legal entity here.
+    Editorial byline: <strong>{SITE_AUTHOR}</strong>. Individual articles may list a reviewer when a qualified
+    review has actually occurred.
   </p>
-  <p class="rounded-xl border border-warning-border bg-warning-bg p-4 text-sm text-warning">
-    Values marked for review on legal pages are intentionally incomplete until a human completes the niche setup template.
-  </p>
+  {
+    isContactEmailConfigured ? (
+      <p>
+        Contact: <strong>{CONTACT_EMAIL}</strong>
+      </p>
+    ) : (
+      <p>
+        Prefer to reach us? Visit the <a href="/contact">Contact</a> page.
+      </p>
+    )
+  }
 </PageLayout>

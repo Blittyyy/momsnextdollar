@@ -1,20 +1,25 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
-import { CONTACT_EMAIL, SITE_NAME } from '../config/site';
+import { CONTACT_EMAIL, SITE_NAME, isContactEmailConfigured } from '../config/site';
 ---
 
 <PageLayout
   title="Contact"
-  description={`Contact ${SITE_NAME}. Replace the email placeholder before launch.`}
+  description={`Contact ${SITE_NAME} with questions, corrections, or partnership inquiries.`}
   path="/contact"
 >
   <p>
-    For questions about this demo site, use the contact address below after you replace the placeholder with a real monitored inbox.
+    Questions about {SITE_NAME}, corrections, or partnership inquiries are welcome.
   </p>
-  <p>
-    Email: <strong>{CONTACT_EMAIL}</strong>
-  </p>
-  <p class="rounded-xl border border-warning-border bg-warning-bg p-4 text-sm text-warning">
-    Requires review: do not invent a physical address, phone number, or legal entity name on this page.
-  </p>
+  {
+    isContactEmailConfigured ? (
+      <p>
+        Email: <strong>{CONTACT_EMAIL}</strong>
+      </p>
+    ) : (
+      <p>
+        A monitored contact email will be listed here before public launch. Until then, please check back soon.
+      </p>
+    )
+  }
 </PageLayout>

@@ -121,6 +121,31 @@ for (const route of indexableArticleRoutes) {
   }
 }
 
+// Empty hubs (noindex) must stay out of the sitemap until they have eligible content.
+const categoriesFile = fs.readFileSync(path.join(root, 'src', 'config', 'categories.ts'), 'utf8');
+const categoryHrefs = [...categoriesFile.matchAll(/href:\s*'(\/[^']+)'/g)].map((m) => m[1]);
+const indexableCategories = new Set(
+  indexableArticleRoutes.map((route) => `/${route.split('/').filter(Boolean)[0]}`),
+);
+for (const href of categoryHrefs) {
+  if (!indexableCategories.has(href) && sitemapPaths.has(href)) {
+    errors.push(`Empty category hub should be excluded from sitemap: ${href}`);
+  }
+  if (indexableCategories.has(href) && !sitemapPaths.has(href)) {
+    errors.push(`Populated category hub missing from sitemap: ${href}`);
+  }
+}
+
+const toolsFile = fs.readFileSync(path.join(root, 'src', 'data', 'tools.ts'), 'utf8');
+const hasAvailableTool =
+  /status:\s*'available'/.test(toolsFile) || /status:\s*"available"/.test(toolsFile);
+if (!hasAvailableTool && sitemapPaths.has('/calculators')) {
+  errors.push('Empty calculators hub should be excluded from sitemap: /calculators');
+}
+if (hasAvailableTool && !sitemapPaths.has('/calculators')) {
+  errors.push('Calculators hub with available tools missing from sitemap');
+}
+
 const searchIndexPath = path.join(dist, 'search-index.json');
 let searchHrefs = new Set();
 if (!fs.existsSync(searchIndexPath)) {

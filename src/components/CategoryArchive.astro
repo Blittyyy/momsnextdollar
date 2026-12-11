@@ -2,6 +2,7 @@
 import type { ArticleEntry } from '../utils/articles';
 import { groupBySubcategory } from '../utils/articles';
 import ArticleCard from './ArticleCard.astro';
+import CategoryNavIcon from './CategoryNavIcon.astro';
 import { categoryHubSchema } from '../utils/schema';
 import type { ArticleCategory } from '../config/categories';
 import { categoryMeta } from '../config/categories';
@@ -19,25 +20,32 @@ const { category, articles, queryNoindex = false } = Astro.props;
 const meta = categoryMeta[category];
 const groups = groupBySubcategory(articles);
 const schema = categoryHubSchema(category, meta.href);
+/** Thin empty hubs stay out of the index until they have published articles. */
+const noindex = queryNoindex || articles.length === 0;
 ---
 
 <BaseLayout
   title={meta.label}
   description={meta.description}
   path={meta.href}
-  noindex={queryNoindex}
+  noindex={noindex}
   schema={[schema]}
 >
   <div class="container-site section-space">
     <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: meta.label }]} />
     <header class="mt-6 max-w-3xl">
-      <h1 class="section-heading">{meta.label}</h1>
+      <div class="flex items-center gap-3">
+        <CategoryNavIcon category={category} class="h-12 w-12" />
+        <h1 class="section-heading">{meta.label}</h1>
+      </div>
       <p class="section-lede">{meta.description}</p>
     </header>
 
     {
       articles.length === 0 ? (
-        <p class="mt-10 text-ink-muted">No published articles in this category yet.</p>
+        <p class="mt-10 font-body text-lg leading-relaxed text-ink-muted">
+          No published articles in this category yet. Check back as the first guides go live.
+        </p>
       ) : (
         <div class="mt-10 space-y-12">
           {groups.map((group) => (
@@ -45,7 +53,7 @@ const schema = categoryHubSchema(category, meta.href);
               <h2 id={`sub-${group.key}`} class="font-display text-2xl font-semibold text-ink">
                 {group.label}
               </h2>
-              <div class="mt-5 grid gap-4 sm:grid-cols-2">
+              <div class="mt-5 grid gap-8 sm:grid-cols-2">
                 {group.articles.map((article) => (
                   <ArticleCard article={article} />
                 ))}

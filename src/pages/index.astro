@@ -1,17 +1,48 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ArticleCard from '../components/ArticleCard.astro';
-import ToolCard from '../components/ToolCard.astro';
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE } from '../config/site';
-import { CATEGORIES } from '../config/categories';
-import { getFeaturedArticles } from '../utils/articles';
+import ArticleSquare from '../components/ArticleSquare.astro';
+import CategoryNavIcon from '../components/CategoryNavIcon.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import { SITE_DESCRIPTION, SITE_NAME } from '../config/site';
+import { ARTICLE_CATEGORIES, CATEGORIES } from '../config/categories';
+import { getFeaturedArticles, getIndexableArticles } from '../utils/articles';
 import { organizationSchema, websiteSchema } from '../utils/schema';
-import { getAvailableTools, tools } from '../data/tools';
+import { getAvailableTools } from '../data/tools';
 
-const featured = await getFeaturedArticles(3);
+const allArticles = await getIndexableArticles();
+const featuredPool = await getFeaturedArticles(1);
+const featuredStory = featuredPool[0] ?? allArticles[0];
+const sideList = allArticles
+  .filter((article) => !featuredStory || article.id !== featuredStory.id)
+  .slice(0, 3);
+const guideCards = allArticles.slice(0, 3);
 const availableTools = getAvailableTools();
-const categoryList = Object.values(CATEGORIES);
-const primaryCategory = categoryList[0];
+const primaryCategory = CATEGORIES['side-hustles'];
+
+const hasLatest = Boolean(featuredStory) || sideList.length > 0;
+const hasGuides = guideCards.length > 0;
+
+/** Homepage calculator strip — matches mockup; links to live tools when available. */
+const calculatorStrip = [
+  {
+    name: 'Income Calculator',
+    description: 'Estimate what a hustle could add each month.',
+    href: availableTools.find((t) => /income/i.test(t.slug) && !/goal|profit/i.test(t.slug))?.href ?? '/calculators',
+    icon: 'calculator' as const,
+  },
+  {
+    name: 'Income Goal Planner',
+    description: 'Map a target and the hours it may take.',
+    href: availableTools.find((t) => /goal/i.test(t.slug))?.href ?? '/calculators',
+    icon: 'target' as const,
+  },
+  {
+    name: 'Profit Calculator',
+    description: 'Subtract costs to see what you keep.',
+    href: availableTools.find((t) => /profit/i.test(t.slug))?.href ?? '/calculators',
+    icon: 'chart' as const,
+  },
+];
 ---
 
 <BaseLayout
@@ -20,71 +51,202 @@ const primaryCategory = categoryList[0];
   path="/"
   schema={[organizationSchema(), websiteSchema()]}
 >
-  <section class="border-b border-border bg-gradient-to-b from-brand-soft/70 via-surface to-surface">
-    <div class="container-site section-space">
-      <p class="text-sm font-semibold uppercase tracking-wide text-brand">{SITE_NAME}</p>
-      <h1 class="mt-3 max-w-3xl font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
-        {SITE_NAME}
-      </h1>
-      <p class="mt-4 max-w-2xl text-lg text-ink-muted">{SITE_TAGLINE}</p>
-      <p class="mt-3 max-w-2xl text-base text-ink-subtle">
-        Demo homepage for the reusable SEO site starter. Replace branding, categories, and seed content for your niche.
-      </p>
-      <div class="mt-8 flex flex-wrap gap-3">
-        {
-          primaryCategory && (
-            <a href={primaryCategory.href} class="btn-primary">
-              Browse {primaryCategory.label.toLowerCase()}
-            </a>
-          )
-        }
-        <a href="/calculators" class="btn-secondary">Try a calculator</a>
+  {/*
+    Hero — photo in FRONT with curved right edge; full blush column BEHIND on the right
+    (no white corners; pink does not clip over the photo)
+  */}
+  <section class="hero-bleed overflow-hidden bg-blush">
+    <div class="hero-composition relative grid items-stretch lg:grid-cols-2">
+      <div class="hero-composition__media relative z-20 min-h-[260px] sm:min-h-[320px] lg:min-h-[min(72vh,560px)]">
+        <img
+          src="/images/homepage/hero-mom-working.webp"
+          alt="A smiling mom works on a laptop at the kitchen table while her young daughter draws beside her."
+          width="1024"
+          height="768"
+          class="absolute inset-0 h-full w-full object-cover object-[center_38%]"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+      <div class="hero-composition__copy relative z-10 flex flex-col justify-center bg-blush px-6 py-12 sm:px-10 sm:py-14 lg:py-16">
+        <div class="hero-composition__copy-inner relative w-full max-w-md">
+          <p class="font-display text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-accent">
+            Practical ideas for real life
+          </p>
+          <h1 class="mt-3 font-body text-[1.85rem] font-semibold leading-snug tracking-tight text-brand sm:text-[2.35rem]">
+            Real ways for moms to{' '}
+            <span class="phrase-underline">earn extra</span>
+            {' '}income.
+          </h1>
+          <p class="mt-5 font-body text-base leading-relaxed text-ink-muted sm:text-lg">
+            Step-by-step guides, side hustle ideas and home business tips to help you make more money around
+            your family&rsquo;s schedule.
+          </p>
+          <a href={primaryCategory.href} class="btn-primary mt-7 inline-flex">
+            Explore {primaryCategory.label} →
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="container-site section-space">
-    <h2 class="section-heading">Categories</h2>
-    <p class="section-lede">Neutral demo hubs. Redefine these in <code>src/config/categories.ts</code>.</p>
-    <div class="mt-8 grid gap-4 sm:grid-cols-3">
-      {
-        categoryList.map((category) => (
-          <a href={category.href} class="card-surface block no-underline transition hover:border-brand/40">
-            <h3 class="font-display text-lg font-semibold text-ink">{category.label}</h3>
-            <p class="mt-2 text-sm text-ink-muted">{category.description}</p>
-          </a>
-        ))
-      }
-    </div>
-  </section>
-
-  <section class="border-y border-border bg-sand/60">
-    <div class="container-site section-space">
-      <h2 class="section-heading">Sample articles</h2>
-      <p class="section-lede">
-        Three published demo articles prove routing, hubs, search, and sitemap. Remove them before real launch.
-      </p>
-      {
-        featured.length > 0 ? (
-          <div class="mt-8 grid gap-4 sm:grid-cols-3">
-            {featured.map((article) => <ArticleCard article={article} />)}
+  {
+    hasLatest && (
+      <section class="container-site section-space" aria-labelledby="latest-heading">
+        <SectionHeading id="latest-heading" align="left">Latest from {SITE_NAME}</SectionHeading>
+        <div class="mt-10 grid gap-10 lg:grid-cols-[1.35fr_auto_1fr] lg:gap-0">
+          <div class="lg:pr-10">
+            {featuredStory && <ArticleSquare article={featuredStory} size="featured" />}
           </div>
-        ) : (
-          <p class="mt-8 text-ink-muted">No published sample articles yet.</p>
-        )
-      }
+          {sideList.length > 0 && (
+            <>
+              <div class="hidden w-px bg-border lg:block" aria-hidden="true"></div>
+              <div class="space-y-6 lg:pl-10">
+                {sideList.map((article) => (
+                  <ArticleSquare article={article} size="thumb" />
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    hasGuides && (
+      <section class="container-site section-space pt-2 sm:pt-4" aria-labelledby="guides-heading">
+        <SectionHeading id="guides-heading" align="center">Don&rsquo;t miss these guides</SectionHeading>
+        <div class="mt-8 grid gap-6 sm:grid-cols-3 sm:gap-8">
+          {guideCards.map((article) => (
+            <ArticleSquare article={article} size="guide" />
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {/* Calculators — mockup: heading + three icon tools */}
+  <section class="bg-blush" aria-labelledby="tools-heading">
+    <div class="container-site section-space">
+      <div class="text-center">
+        <h2
+          id="tools-heading"
+          class="font-body text-[1.65rem] font-semibold tracking-tight text-brand sm:text-[2.05rem]"
+        >
+          Make the numbers{' '}
+          <span class="phrase-underline">work for you</span>.
+        </h2>
+        <p class="mx-auto mt-4 max-w-xl font-body text-base leading-relaxed text-ink-muted sm:text-lg">
+          Simple calculators to plan income, costs, and goals — no account required.
+        </p>
+      </div>
+      <ul class="mx-auto mt-10 grid max-w-4xl gap-8 sm:grid-cols-3">
+        {
+          calculatorStrip.map((tool) => (
+            <li class="text-center">
+              <a href={tool.href} class="group inline-flex flex-col items-center no-underline hover:no-underline">
+                <span
+                  class="inline-flex h-14 w-14 items-center justify-center text-brand transition group-hover:text-brand-dark"
+                  aria-hidden="true"
+                >
+                  {tool.icon === 'calculator' && (
+                    <svg class="h-10 w-10" viewBox="0 0 48 48" fill="none">
+                      <rect x="10" y="6" width="28" height="36" rx="4" stroke="currentColor" stroke-width="2.25" />
+                      <path d="M16 14h16M16 22h4M22 22h4M28 22h4M16 28h4M22 28h4M28 28h4M16 34h4M22 34h4M28 34h4" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" />
+                    </svg>
+                  )}
+                  {tool.icon === 'target' && (
+                    <svg class="h-10 w-10" viewBox="0 0 48 48" fill="none">
+                      <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2.25" />
+                      <circle cx="24" cy="24" r="9" stroke="currentColor" stroke-width="2.25" />
+                      <circle cx="24" cy="24" r="3" fill="currentColor" />
+                    </svg>
+                  )}
+                  {tool.icon === 'chart' && (
+                    <svg class="h-10 w-10" viewBox="0 0 48 48" fill="none">
+                      <path d="M10 36V20M20 36V12M30 36V24M40 36V16" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" />
+                      <path d="M8 38h32" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" />
+                    </svg>
+                  )}
+                </span>
+                <span class="mt-3 font-body text-base font-semibold text-brand group-hover:underline sm:text-lg">
+                  {tool.name}
+                </span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </section>
 
-  <section class="container-site section-space">
-    <h2 class="section-heading">Tools</h2>
-    <p class="section-lede">
-      {availableTools.length > 0
-        ? 'One demo calculator ships with the starter architecture.'
-        : 'No tools available yet.'}
-    </p>
-    <div class="mt-8 grid gap-4 sm:grid-cols-2">
-      {tools.slice(0, 2).map((tool) => <ToolCard tool={tool} />)}
-    </div>
+  {/* Browse by topic — mockup: horizontal rows */}
+  <section class="container-site section-space" aria-labelledby="topics-heading">
+    <SectionHeading id="topics-heading" align="left">Browse by topic</SectionHeading>
+    <ul class="mt-10 space-y-3">
+      {
+        ARTICLE_CATEGORIES.map((slug) => {
+          const meta = CATEGORIES[slug];
+          return (
+            <li>
+              <a
+                href={meta.href}
+                class="flex items-center gap-4 border border-border bg-surface px-4 py-3 no-underline transition hover:border-brand/35 hover:bg-sand/60 sm:px-5 sm:py-4"
+              >
+                <CategoryNavIcon category={slug} class="h-12 w-12 shrink-0" />
+                <span class="flex-1 font-body text-lg font-semibold text-brand">{meta.label}</span>
+                <span class="text-xl text-brand" aria-hidden="true">›</span>
+              </a>
+            </li>
+          );
+        })
+      }
+    </ul>
   </section>
 </BaseLayout>
+
+<style>
+  .phrase-underline {
+    position: relative;
+    display: inline-block;
+    white-space: nowrap;
+    padding-bottom: 0.08em;
+  }
+
+  .phrase-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -0.05em;
+    height: 0.28em;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 100% 100%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 10' fill='none' preserveAspectRatio='none'%3E%3Cpath d='M2 3 Q110 9.5 218 3' stroke='%23B96C87' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  /*
+   * Photo sits above blush. Soft curve is on the photo’s right edge.
+   * Right column is solid blush to the viewport edge (no white corners).
+   */
+  .hero-composition__media {
+    overflow: hidden;
+  }
+
+  @media (min-width: 1024px) {
+    .hero-composition__media {
+      margin-right: -3.5rem;
+      border-top-right-radius: 50% 100%;
+      border-bottom-right-radius: 50% 100%;
+    }
+
+    .hero-composition__copy {
+      padding-left: calc(3.5rem + 1.5rem);
+      padding-right: max(2rem, calc((100vw - 1120px) / 2 + 2rem));
+    }
+  }
+</style>

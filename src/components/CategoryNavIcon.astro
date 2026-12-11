@@ -1,0 +1,45 @@
+---
+import type { ArticleCategory } from '../config/categories';
+
+interface Props {
+  category: ArticleCategory;
+  class?: string;
+}
+
+const { category, class: className = 'h-12 w-12' } = Astro.props;
+
+const icons: Record<ArticleCategory, { src: string; alt: string }> = {
+  'side-hustles': {
+    src: '/images/brand/nav/nav-side-hustles.webp',
+    alt: '',
+  },
+  'make-money-online': {
+    src: '/images/brand/nav/nav-make-money-online.webp',
+    alt: '',
+  },
+  'sell-from-home': {
+    src: '/images/brand/nav/nav-sell-from-home.webp',
+    alt: '',
+  },
+  'home-businesses': {
+    src: '/images/brand/nav/nav-home-businesses.webp',
+    alt: '',
+  },
+  platforms: {
+    src: '/images/brand/nav/nav-platforms.webp',
+    alt: '',
+  },
+};
+
+const icon = icons[category];
+---
+
+<img
+  src={icon.src}
+  alt={icon.alt}
+  width="192"
+  height="192"
+  class:list={['object-contain', className]}
+  decoding="async"
+  aria-hidden="true"
+/>

@@ -1,6 +1,4 @@
 ---
-import { SITE_NAME } from '../config/site';
-
 interface Props {
   class?: string;
 }
@@ -8,6 +6,17 @@ interface Props {
 const { class: className = '' } = Astro.props;
 ---
 
-<a href="/" class:list={['font-display text-lg font-semibold tracking-tight text-ink no-underline hover:no-underline', className]}>
-  {SITE_NAME}
+<a
+  href="/"
+  class:list={['inline-flex shrink-0 items-center no-underline hover:no-underline', className]}
+  aria-label="Mom's Next Dollar home"
+>
+  <img
+    src="/images/brand/moms-next-dollar-wordmark.webp"
+    alt="Mom's Next Dollar"
+    width="308"
+    height="138"
+    class="h-auto w-[256px] max-w-full object-contain object-left sm:w-[282px] lg:w-[308px]"
+    decoding="async"
+  />
 </a>

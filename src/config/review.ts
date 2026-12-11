@@ -1,6 +1,6 @@
 /**
- * Generic review / risk taxonomy for article callouts.
- * Redesign values and copy for each niche — do not reuse domain-specific safety models.
+ * Review / risk taxonomy for article callouts.
+ * Tuned for income, side-hustle, and small-business guidance for moms.
  */
 export const REVIEW_LEVELS = ['none', 'general', 'caution', 'professional'] as const;
 
@@ -13,15 +13,15 @@ export const REVIEW_COPY: Record<
   none: null,
   general: {
     title: 'General note',
-    body: 'This page is informational. Confirm details against primary sources for your situation before acting.',
+    body: 'This page is informational. Earnings, fees, and requirements can change. Confirm details with the platform or primary source for your situation before you commit time or money.',
   },
   caution: {
     title: 'Use caution',
-    body: 'This topic can have meaningful downsides if handled incorrectly. Prefer conservative steps and verify with authoritative guidance for your niche.',
+    body: 'This topic can involve real costs, platform risks, or income variability. Prefer conservative assumptions, read fee schedules carefully, and avoid treating any example earnings as a promise.',
   },
   professional: {
     title: 'Professional help recommended',
-    body: 'This topic typically requires a qualified professional. Do not treat this page as a substitute for licensed advice or hands-on expertise.',
+    body: 'Tax, licensing, employment classification, and legal setup questions often need a qualified professional. This page is not personalized tax, legal, or financial advice.',
   },
 };
 
