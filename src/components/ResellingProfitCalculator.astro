@@ -1,0 +1,101 @@
+---
+---
+
+<section class="calculator-panel" data-reselling-profit data-calculator="reselling-profit" aria-labelledby="reselling-calculator-heading">
+  <h2 id="reselling-calculator-heading" class="font-display text-xl font-semibold text-ink">Estimate resale profit</h2>
+  <p class="mt-2 font-body text-sm leading-relaxed text-ink-muted">
+    Results are estimates before taxes. Enter the fees that apply to your sale. This tool does not assume a marketplace rate.
+  </p>
+  <form class="mt-6 grid gap-4 sm:grid-cols-2" novalidate>
+    <label class="calculator-field">
+      <span>Selling price</span>
+      <input id="sellingPrice" name="sellingPrice" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Acquisition cost</span>
+      <input id="acquisitionCost" name="acquisitionCost" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Shipping costs you pay</span>
+      <input id="shippingCosts" name="shippingCosts" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Buyer-paid shipping</span>
+      <input id="buyerPaidShipping" name="buyerPaidShipping" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Packaging costs</span>
+      <input id="packagingCosts" name="packagingCosts" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Percentage platform fees</span>
+      <input id="percentagePlatformFees" name="percentagePlatformFees" type="text" inputmode="decimal" autocomplete="off" aria-describedby="percentage-fee-help" />
+      <span id="percentage-fee-help" class="font-body text-xs font-normal leading-relaxed text-ink-muted">
+        Applied to revenue, which is the selling price plus buyer-paid shipping.
+      </span>
+    </label>
+    <label class="calculator-field">
+      <span>Fixed transaction fees</span>
+      <input id="fixedTransactionFees" name="fixedTransactionFees" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <div class="flex flex-wrap gap-3 sm:col-span-2">
+      <button type="submit" class="btn-primary">Calculate</button>
+      <button type="reset" class="btn-secondary">Reset</button>
+    </div>
+  </form>
+  <div class="calculator-errors mt-4" data-errors hidden role="alert"></div>
+  <div class="calculator-results mt-6" data-results hidden aria-live="polite" aria-atomic="true"></div>
+</section>
+
+<script>
+  import { calculateResellingProfit } from '../utils/reselling-profit';
+  import { bindCalculatorForm, formatMoney, formatNumber } from '../utils/calculator-form';
+
+  const root = document.querySelector('[data-reselling-profit]');
+  if (root instanceof HTMLElement) {
+    bindCalculatorForm({
+      root,
+      fields: [
+        'sellingPrice',
+        'acquisitionCost',
+        'shippingCosts',
+        'buyerPaidShipping',
+        'packagingCosts',
+        'percentagePlatformFees',
+        'fixedTransactionFees',
+      ],
+      calculate: (values) => {
+        const outcome = calculateResellingProfit({
+          sellingPrice: values.sellingPrice,
+          acquisitionCost: values.acquisitionCost,
+          shippingCosts: values.shippingCosts,
+          buyerPaidShipping: values.buyerPaidShipping,
+          packagingCosts: values.packagingCosts,
+          percentagePlatformFees: values.percentagePlatformFees,
+          fixedTransactionFees: values.fixedTransactionFees,
+        });
+        if (!outcome.ok) return outcome;
+        const result = outcome.result;
+        const margin =
+          result.profitMargin === null ? 'Not available when revenue is zero' : `${formatNumber(result.profitMargin)}%`;
+        const lossNote = result.loss
+          ? '<p class="mt-3 font-body text-sm text-warning">Profit is negative, so this estimate is a loss before taxes.</p>'
+          : '';
+        return {
+          ok: true,
+          html: `
+            <p class="font-display text-sm font-semibold uppercase tracking-wide text-brand">Estimate before taxes</p>
+            <dl class="mt-4 grid gap-3 sm:grid-cols-2">
+              <div><dt>Revenue</dt><dd>${formatMoney(result.revenue)}</dd></div>
+              <div><dt>Percentage fee amount</dt><dd>${formatMoney(result.percentageFeeAmount)}</dd></div>
+              <div><dt>Total expenses</dt><dd>${formatMoney(result.totalExpenses)}</dd></div>
+              <div><dt>Profit before taxes</dt><dd>${formatMoney(result.profit)}</dd></div>
+              <div><dt>Profit margin</dt><dd>${margin}</dd></div>
+            </dl>
+            ${lossNote}
+          `,
+        };
+      },
+    });
+  }
+</script>

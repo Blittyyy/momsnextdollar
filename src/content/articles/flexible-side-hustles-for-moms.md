@@ -138,7 +138,7 @@ Marketplace fees reduce what you keep. Unpaid time reduces what an hour is actua
 
 Side income can also create tax and licensing questions. The IRS generally requires self-employment tax when net earnings from self-employment are $400 or more. Individuals generally must make estimated tax payments if they expect to owe $1,000 or more when the return is filed, though exceptions apply. License and permit needs depend on the activity and the place, including some work done at home. Those rules are specific to your situation, so use official agency pages and a qualified professional when the answer affects whether you should start.
 
-For a monthly target built from fees, hours, and cash left after costs, see [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom). The [Side Hustles](/side-hustles) hub lists the related guides, and the [calculators](/calculators) page is the place for planning tools as they ship. Until a calculator is live, a notebook with hours, fees, and net cash is enough for a first test.
+For a monthly target built from fees, hours, and cash left after costs, see [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom). The [Side Hustles](/side-hustles) hub lists the related guides. To estimate income from hours and a rate, use the [side hustle income calculator](/calculators/side-hustle-income). The [calculators](/calculators) page lists the planning tools. A notebook with hours, fees, and net cash is still useful beside those estimates.
 
 ## When a flexible idea is the wrong fit
 

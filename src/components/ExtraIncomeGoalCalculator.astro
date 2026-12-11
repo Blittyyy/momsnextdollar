@@ -1,0 +1,72 @@
+---
+---
+
+<section class="calculator-panel" data-extra-income-goal data-calculator="extra-income-goal" aria-labelledby="goal-calculator-heading">
+  <h2 id="goal-calculator-heading" class="font-display text-xl font-semibold text-ink">Estimate the hours a goal needs</h2>
+  <p class="mt-2 font-body text-sm leading-relaxed text-ink-muted">
+    Results are estimates before taxes. Required revenue covers the monthly profit target plus the monthly expenses you enter.
+  </p>
+  <form class="mt-6 grid gap-4 sm:grid-cols-2" novalidate>
+    <label class="calculator-field">
+      <span>Monthly profit target</span>
+      <input id="monthlyProfitTarget" name="monthlyProfitTarget" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Hourly earnings</span>
+      <input id="hourlyEarnings" name="hourlyEarnings" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Monthly expenses</span>
+      <input id="goalMonthlyExpenses" name="monthlyExpenses" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Billable time percentage</span>
+      <input id="goalBillableTimePercentage" name="billableTimePercentage" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <div class="flex flex-wrap gap-3 sm:col-span-2">
+      <button type="submit" class="btn-primary">Calculate</button>
+      <button type="reset" class="btn-secondary">Reset</button>
+    </div>
+  </form>
+  <div class="calculator-errors mt-4" data-errors hidden role="alert"></div>
+  <div class="calculator-results mt-6" data-results hidden aria-live="polite" aria-atomic="true"></div>
+</section>
+
+<script>
+  import { calculateExtraIncomeGoal } from '../utils/extra-income-goal';
+  import { bindCalculatorForm, formatMoney, formatNumber } from '../utils/calculator-form';
+
+  const root = document.querySelector('[data-extra-income-goal]');
+  if (root instanceof HTMLElement) {
+    bindCalculatorForm({
+      root,
+      fields: ['monthlyProfitTarget', 'hourlyEarnings', 'monthlyExpenses', 'billableTimePercentage'],
+      calculate: (values) => {
+        const outcome = calculateExtraIncomeGoal({
+          monthlyProfitTarget: values.monthlyProfitTarget,
+          hourlyEarnings: values.hourlyEarnings,
+          monthlyExpenses: values.monthlyExpenses,
+          billableTimePercentage: values.billableTimePercentage,
+        });
+        if (!outcome.ok) return outcome;
+        const result = outcome.result;
+        const weekNote = result.exceedsWeek
+          ? '<p class="mt-3 font-body text-sm text-warning">The estimated working hours are more than the 168 hours in a week.</p>'
+          : '';
+        return {
+          ok: true,
+          html: `
+            <p class="font-display text-sm font-semibold uppercase tracking-wide text-brand">Estimate before taxes</p>
+            <dl class="mt-4 grid gap-3 sm:grid-cols-2">
+              <div><dt>Required monthly revenue</dt><dd>${formatMoney(result.requiredMonthlyRevenue)}</dd></div>
+              <div><dt>Paid hours per month</dt><dd>${formatNumber(result.paidHoursPerMonth)}</dd></div>
+              <div><dt>Paid hours per week</dt><dd>${formatNumber(result.paidHoursPerWeek)}</dd></div>
+              <div><dt>Total working hours per week</dt><dd>${formatNumber(result.totalWorkingHoursPerWeek)}</dd></div>
+            </dl>
+            ${weekNote}
+          `,
+        };
+      },
+    });
+  }
+</script>

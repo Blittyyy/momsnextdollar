@@ -20,8 +20,32 @@ export const CALCULATORS_HUB = {
   lede: 'Practical calculators for income, costs, and goals. New tools appear here when formulas are accurate, sourced, and useful.',
 } as const;
 
-/** Empty until niche calculators ship. Hub self-marks noindex when nothing is available. */
-export const tools: ToolDefinition[] = [];
+export const tools: ToolDefinition[] = [
+  {
+    slug: 'side-hustle-income',
+    name: 'Side Hustle Income Calculator',
+    description:
+      'Estimate weekly, monthly, and annual gross income and profit before taxes from hours, rate, billable time, and expenses.',
+    href: '/calculators/side-hustle-income',
+    status: 'available',
+  },
+  {
+    slug: 'extra-income-goal',
+    name: 'Extra Income Goal Calculator',
+    description:
+      'Estimate the monthly revenue, paid hours, and weekly working hours needed for a profit target before taxes.',
+    href: '/calculators/extra-income-goal',
+    status: 'available',
+  },
+  {
+    slug: 'reselling-profit',
+    name: 'Reselling Profit Calculator',
+    description:
+      'Estimate revenue, expenses, profit, and margin for one resale before taxes, using the fees you enter.',
+    href: '/calculators/reselling-profit',
+    status: 'available',
+  },
+];
 
 export function getAvailableTools(): ToolDefinition[] {
   return tools.filter((tool) => tool.status === 'available');

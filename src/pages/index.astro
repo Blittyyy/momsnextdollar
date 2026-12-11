@@ -31,21 +31,21 @@ const hasGuides = guideCards.length > 0;
 /** Homepage calculator strip — matches mockup; links to live tools when available. */
 const calculatorStrip = [
   {
-    name: 'Income Calculator',
+    name: 'Side Hustle Income Calculator',
     description: 'Estimate what a hustle could add each month.',
-    href: availableTools.find((t) => /income/i.test(t.slug) && !/goal|profit/i.test(t.slug))?.href ?? '/calculators',
+    href: availableTools.find((tool) => tool.slug === 'side-hustle-income')?.href ?? '/calculators',
     icon: 'calculator' as const,
   },
   {
-    name: 'Income Goal Planner',
+    name: 'Extra Income Goal Calculator',
     description: 'Map a target and the hours it may take.',
-    href: availableTools.find((t) => /goal/i.test(t.slug))?.href ?? '/calculators',
+    href: availableTools.find((tool) => tool.slug === 'extra-income-goal')?.href ?? '/calculators',
     icon: 'target' as const,
   },
   {
-    name: 'Profit Calculator',
+    name: 'Reselling Profit Calculator',
     description: 'Subtract costs to see what you keep.',
-    href: availableTools.find((t) => /profit/i.test(t.slug))?.href ?? '/calculators',
+    href: availableTools.find((tool) => tool.slug === 'reselling-profit')?.href ?? '/calculators',
     icon: 'chart' as const,
   },
 ];
@@ -192,6 +192,9 @@ const calculatorStrip = [
           ))
         }
       </ul>
+      <p class="mt-8 text-center">
+        <a href="/calculators" class="font-body text-base font-semibold text-brand">View all calculators</a>
+      </p>
     </div>
   </section>
 

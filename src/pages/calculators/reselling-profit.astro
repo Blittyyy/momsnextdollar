@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ArticleFaq from '../../components/ArticleFaq.astro';
+import ResellingProfitCalculator from '../../components/ResellingProfitCalculator.astro';
+import { webApplicationSchema, breadcrumbSchema } from '../../utils/schema';
+
+const path = '/calculators/reselling-profit';
+const title = 'Reselling Profit Calculator';
+const description =
+  'Estimate revenue, expenses, profit, and profit margin for one resale before taxes, using the price, costs, and fees you enter.';
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Calculators', href: '/calculators' },
+  { label: title },
+];
+const faq = [
+  {
+    question: 'Does this calculator use a marketplace’s current fee schedule?',
+    answer:
+      'No. Percentage platform fees and fixed transaction fees are entered by you. Check the current fee page for the platform you use, because published rates change.',
+  },
+  {
+    question: 'What counts as revenue?',
+    answer:
+      'Revenue is the selling price plus buyer-paid shipping. Shipping you pay, packaging, acquisition cost, and fees are expenses.',
+  },
+  {
+    question: 'How is the percentage fee calculated?',
+    answer:
+      'The percentage is applied to revenue, meaning the selling price plus buyer-paid shipping. If a platform calculates its fee on a different amount, adjust the percentage or the fixed fee so the entered costs match that sale.',
+  },
+  {
+    question: 'What happens when costs are higher than revenue?',
+    answer:
+      'Profit can be negative. The calculator labels that result as a loss before taxes. Profit margin is not available when revenue is zero.',
+  },
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  schema={[
+    webApplicationSchema({ name: title, description, path, applicationCategory: 'FinanceApplication' }),
+    breadcrumbSchema(crumbs),
+  ]}
+>
+  <div class="container-site section-space">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="section-heading">{title}</h1>
+      <p class="section-lede">
+        Estimate what one resale keeps before taxes after acquisition, shipping, packaging, and the fees you enter.
+      </p>
+    </header>
+
+    <div class="mt-10 max-w-3xl">
+      <ResellingProfitCalculator />
+    </div>
+
+    <div class="prose-article mt-12 max-w-3xl">
+      <h2>How the estimate works</h2>
+      <p>
+        Revenue is the selling price plus any shipping the buyer pays. Percentage platform fees are applied to that full revenue amount, so buyer-paid shipping is included in the fee base. A 10 percent fee is 10 percent of selling price plus buyer-paid shipping, not 10 percent of the selling price alone. Fixed transaction fees are added as a dollar amount and are not part of that percentage.
+      </p>
+      <p>
+        Total expenses include acquisition cost, shipping you pay, packaging, the percentage fee amount, and fixed transaction fees. Profit is revenue minus those expenses. Profit margin is profit divided by revenue.
+      </p>
+
+      <h2>Formulas</h2>
+      <ul>
+        <li>Revenue = selling price + buyer-paid shipping</li>
+        <li>Percentage fee amount = revenue × percentage platform fees ÷ 100</li>
+        <li>Total expenses = acquisition cost + shipping costs + packaging costs + percentage fee amount + fixed transaction fees</li>
+        <li>Profit before taxes = revenue − total expenses</li>
+        <li>Profit margin = profit ÷ revenue × 100, when revenue is greater than zero</li>
+      </ul>
+
+      <h2>Practical example</h2>
+      <p>
+        These figures are a planning illustration, not a marketplace fee schedule. Suppose the selling price is $30, acquisition cost is $8, shipping you pay is $4, buyer-paid shipping is $5, packaging is $1.50, the percentage fee you enter is 10 percent, and fixed transaction fees are $0.30.
+      </p>
+      <p>
+        Revenue is $30 plus $5 buyer-paid shipping, or $35. The 10 percent fee is calculated on that $35, so the percentage fee amount is $3.50. Total expenses are $17.30. Profit before taxes is $17.70, and the profit margin is about 50.57 percent.
+      </p>
+
+      <h2>Limitations</h2>
+      <ul>
+        <li>The result covers one sale. It does not estimate monthly volume, unsold listings, or returns.</li>
+        <li>It does not calculate income tax, self-employment tax, or sales tax.</li>
+        <li>It does not assume a platform rate. An incorrect fee entry produces an incorrect profit.</li>
+        <li>Buyer-paid shipping is counted as revenue even when most of it is later spent on postage you pay.</li>
+      </ul>
+
+      <h2>Related planning tools and guides</h2>
+      <p>
+        To turn sale profit into a monthly picture, use the <a href="/calculators/side-hustle-income">side hustle income calculator</a>. To estimate hours for a monthly target, use the <a href="/calculators/extra-income-goal">extra income goal calculator</a>.
+      </p>
+      <p>
+        For a low-cash first sale, read <a href="/side-hustles/side-hustles-for-moms-with-no-money">side hustles for moms with little or no startup money</a>. For product math toward a monthly target, read <a href="/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom">how to make an extra $500 a month as a mom</a>. For fee checks before you pay to start, read <a href="/side-hustles/side-hustle-scams">side hustle scams</a>.
+      </p>
+    </div>
+
+    <div class="max-w-3xl">
+      <ArticleFaq items={faq} />
+    </div>
+  </div>
+</BaseLayout>

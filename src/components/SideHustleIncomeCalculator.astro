@@ -1,0 +1,75 @@
+---
+---
+
+<section class="calculator-panel" data-side-hustle-income data-calculator="side-hustle-income" aria-labelledby="income-calculator-heading">
+  <h2 id="income-calculator-heading" class="font-display text-xl font-semibold text-ink">Estimate income and profit</h2>
+  <p class="mt-2 font-body text-sm leading-relaxed text-ink-muted">
+    Results are estimates before taxes. They use the hours, rate, billable share, and monthly expenses you enter.
+  </p>
+  <form class="mt-6 grid gap-4 sm:grid-cols-2" novalidate>
+    <label class="calculator-field">
+      <span>Weekly available hours</span>
+      <input id="weeklyAvailableHours" name="weeklyAvailableHours" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Hourly rate</span>
+      <input id="hourlyRate" name="hourlyRate" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Billable time percentage</span>
+      <input id="billableTimePercentage" name="billableTimePercentage" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <label class="calculator-field">
+      <span>Monthly expenses</span>
+      <input id="monthlyExpenses" name="monthlyExpenses" type="text" inputmode="decimal" autocomplete="off" />
+    </label>
+    <div class="flex flex-wrap gap-3 sm:col-span-2">
+      <button type="submit" class="btn-primary">Calculate</button>
+      <button type="reset" class="btn-secondary">Reset</button>
+    </div>
+  </form>
+  <div class="calculator-errors mt-4" data-errors hidden role="alert"></div>
+  <div class="calculator-results mt-6" data-results hidden aria-live="polite" aria-atomic="true"></div>
+</section>
+
+<script>
+  import { calculateSideHustleIncome } from '../utils/side-hustle-income';
+  import { bindCalculatorForm, formatMoney, formatNumber } from '../utils/calculator-form';
+
+  const root = document.querySelector('[data-side-hustle-income]');
+  if (root instanceof HTMLElement) {
+    bindCalculatorForm({
+      root,
+      fields: ['weeklyAvailableHours', 'hourlyRate', 'billableTimePercentage', 'monthlyExpenses'],
+      calculate: (values) => {
+        const outcome = calculateSideHustleIncome({
+          weeklyAvailableHours: values.weeklyAvailableHours,
+          hourlyRate: values.hourlyRate,
+          billableTimePercentage: values.billableTimePercentage,
+          monthlyExpenses: values.monthlyExpenses,
+        });
+        if (!outcome.ok) return outcome;
+        const result = outcome.result;
+        const lossNote = result.monthlyLoss
+          ? '<p class="mt-3 font-body text-sm text-warning">Monthly profit is negative, so this estimate is a loss before taxes.</p>'
+          : '';
+        return {
+          ok: true,
+          html: `
+            <p class="font-display text-sm font-semibold uppercase tracking-wide text-brand">Estimate before taxes</p>
+            <dl class="mt-4 grid gap-3 sm:grid-cols-2">
+              <div><dt>Billable hours per week</dt><dd>${formatNumber(result.billableHoursPerWeek)}</dd></div>
+              <div><dt>Weekly gross income</dt><dd>${formatMoney(result.weeklyGrossIncome)}</dd></div>
+              <div><dt>Monthly gross income</dt><dd>${formatMoney(result.monthlyGrossIncome)}</dd></div>
+              <div><dt>Annual gross income</dt><dd>${formatMoney(result.annualGrossIncome)}</dd></div>
+              <div><dt>Weekly profit before taxes</dt><dd>${formatMoney(result.weeklyProfit)}</dd></div>
+              <div><dt>Monthly profit before taxes</dt><dd>${formatMoney(result.monthlyProfit)}</dd></div>
+              <div><dt>Annual profit before taxes</dt><dd>${formatMoney(result.annualProfit)}</dd></div>
+            </dl>
+            ${lossNote}
+          `,
+        };
+      },
+    });
+  }
+</script>

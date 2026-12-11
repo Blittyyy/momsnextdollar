@@ -8,7 +8,7 @@ const { class: className = '' } = Astro.props;
 
 <a
   href="/"
-  class:list={['inline-flex shrink-0 items-center no-underline hover:no-underline', className]}
+  class:list={['inline-flex min-w-0 max-w-full shrink items-center no-underline hover:no-underline', className]}
   aria-label="Mom's Next Dollar home"
 >
   <img
@@ -16,7 +16,7 @@ const { class: className = '' } = Astro.props;
     alt="Mom's Next Dollar"
     width="308"
     height="138"
-    class="h-auto w-[256px] max-w-full object-contain object-left sm:w-[282px] lg:w-[308px]"
+    class="h-auto w-[256px] min-w-0 max-w-full object-contain object-left sm:w-[282px] lg:w-[308px]"
     decoding="async"
   />
 </a>

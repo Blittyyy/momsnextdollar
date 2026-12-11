@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ArticleFaq from '../../components/ArticleFaq.astro';
+import ExtraIncomeGoalCalculator from '../../components/ExtraIncomeGoalCalculator.astro';
+import { webApplicationSchema, breadcrumbSchema } from '../../utils/schema';
+
+const path = '/calculators/extra-income-goal';
+const title = 'Extra Income Goal Calculator';
+const description =
+  'Estimate the monthly revenue, paid hours, and weekly working hours needed for an extra income goal before taxes.';
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Calculators', href: '/calculators' },
+  { label: title },
+];
+const faq = [
+  {
+    question: 'Is the monthly profit target an after-tax amount?',
+    answer:
+      'No. The target is treated as profit before taxes. If you need a spendable amount after taxes, the target you enter has to be higher than the cash you want left.',
+  },
+  {
+    question: 'Why is required monthly revenue higher than the profit target?',
+    answer:
+      'Required monthly revenue adds monthly expenses to the profit target, because those costs have to be covered before the target remains.',
+  },
+  {
+    question: 'What if hourly earnings or billable time is zero?',
+    answer:
+      'If the goal still needs revenue, a zero hourly rate or a zero billable share cannot produce the hours. The calculator shows an error instead of an impossible result.',
+  },
+  {
+    question: 'Does the result include unpaid search time?',
+    answer:
+      'Unpaid time is represented by the billable time percentage. A lower percentage increases total working hours per week for the same paid hours.',
+  },
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  schema={[
+    webApplicationSchema({ name: title, description, path, applicationCategory: 'FinanceApplication' }),
+    breadcrumbSchema(crumbs),
+  ]}
+>
+  <div class="container-site section-space">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="section-heading">{title}</h1>
+      <p class="section-lede">
+        Work backward from a monthly profit target to the revenue and hours it would take before taxes.
+      </p>
+    </header>
+
+    <div class="mt-10 max-w-3xl">
+      <ExtraIncomeGoalCalculator />
+    </div>
+
+    <div class="prose-article mt-12 max-w-3xl">
+      <h2>How the estimate works</h2>
+      <p>
+        The monthly profit target is the amount you want left after the monthly expenses you enter, before taxes. Required monthly revenue is that target plus those expenses.
+      </p>
+      <p>
+        Paid hours are the revenue divided by hourly earnings. A month is treated as 52 weeks divided by 12. Total working hours add the unpaid share implied by the billable time percentage. A billable share of 0 percent is not divided into those hours. If the goal still needs revenue, the calculator shows an error. If the target and monthly expenses are both zero, required hours stay at zero.
+      </p>
+
+      <h2>Formulas</h2>
+      <ul>
+        <li>Required monthly revenue = monthly profit target + monthly expenses</li>
+        <li>Paid hours per month = required monthly revenue ÷ hourly earnings</li>
+        <li>Paid hours per week = paid hours per month ÷ (52 ÷ 12)</li>
+        <li>Total working hours per week = paid hours per week ÷ (billable time percentage ÷ 100)</li>
+      </ul>
+
+      <h2>Practical example</h2>
+      <p>
+        These figures are a planning illustration, not a promised result. Suppose the monthly profit target is $500, hourly earnings are $25, monthly expenses are $50, and 80 percent of working time is billable.
+      </p>
+      <p>
+        Required monthly revenue is $550. Paid hours per month are 22. Paid hours per week are about 5.08. Total working hours per week are about 6.35.
+      </p>
+
+      <h2>Limitations</h2>
+      <ul>
+        <li>The estimate assumes the hourly earnings and billable share stay available. Demand, fees, and interruptions can change both.</li>
+        <li>It does not calculate taxes, and it does not decide whether the required hours fit a household schedule.</li>
+        <li>If the estimated working hours exceed 168, the result is shown with a note that the week cannot hold that much time.</li>
+        <li>Zero profit and zero expenses produce zero required hours. They do not describe a paying method.</li>
+        <li>A billable time percentage of 0 cannot produce working hours when revenue is required. The calculator returns an error instead of dividing by zero.</li>
+      </ul>
+
+      <h2>Related planning tools and guides</h2>
+      <p>
+        To estimate income from hours you already have, use the <a href="/calculators/side-hustle-income">side hustle income calculator</a>. To check one sale after costs, use the <a href="/calculators/reselling-profit">reselling profit calculator</a>.
+      </p>
+      <p>
+        For a monthly planning example, read <a href="/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom">how to make an extra $500 a month as a mom</a>. For a low-cash start, read <a href="/side-hustles/side-hustles-for-moms-with-no-money">side hustles for moms with little or no startup money</a>. For comparing methods by time, read <a href="/side-hustles/flexible-side-hustles-for-moms">flexible side hustles for moms</a>.
+      </p>
+    </div>
+
+    <div class="max-w-3xl">
+      <ArticleFaq items={faq} />
+    </div>
+  </div>
+</BaseLayout>

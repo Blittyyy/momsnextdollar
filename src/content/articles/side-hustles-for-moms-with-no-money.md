@@ -120,7 +120,7 @@ Set a spending cap of zero new purchases if that is the real constraint. Use sup
 
 Skip inventory purchases until items you already own have sold or you have a paid order that covers the materials. Skip subscriptions, templates sold as necessary, and equipment upgrades. A phone camera and a free listing are enough to learn whether the item or the offer gets interest.
 
-Track cash in and cash out in a simple list: date, what sold or what task you did, fees, supplies, and what remained. That list shows whether the test is actually low cost.
+Track cash in and cash out in a simple list: date, what sold or what task you did, fees, supplies, and what remained. That list shows whether the test is actually low cost. For one sale, the [reselling profit calculator](/calculators/reselling-profit) can subtract the costs and fees you enter.
 
 ## Red flags when money is tight
 

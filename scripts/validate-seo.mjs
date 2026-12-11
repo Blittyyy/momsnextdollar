@@ -145,6 +145,18 @@ if (!hasAvailableTool && sitemapPaths.has('/calculators')) {
 if (hasAvailableTool && !sitemapPaths.has('/calculators')) {
   errors.push('Calculators hub with available tools missing from sitemap');
 }
+if (hasAvailableTool) {
+  const toolHrefs = [...toolsFile.matchAll(/href:\s*['"](\/calculators\/[^'"]+)['"]/g)].map((m) => m[1]);
+  const availableBlocks = toolsFile.split(/\{\s*slug:/).slice(1);
+  for (const block of availableBlocks) {
+    if (!/status:\s*['"]available['"]/.test(block)) continue;
+    const href = block.match(/href:\s*['"]([^'"]+)['"]/)?.[1];
+    if (href && !sitemapPaths.has(href)) {
+      errors.push(`Available calculator missing from sitemap: ${href}`);
+    }
+  }
+  void toolHrefs;
+}
 
 const searchIndexPath = path.join(dist, 'search-index.json');
 let searchHrefs = new Set();

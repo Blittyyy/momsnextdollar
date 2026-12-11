@@ -113,7 +113,7 @@ On a day with no usable window, skip the work. Catch-up that steals bedtime or l
 
 Nap-time work still creates messages, packing, and customer questions later. Check those at a set time, such as after bedtime, so the short block does not turn into an all-day obligation.
 
-Count the hours honestly, including the setup and the later messages. If the work regularly spills past the window you chose, the task is too large for nap time, even if the idea itself is sound.
+Count the hours honestly, including the setup and the later messages. If the work regularly spills past the window you chose, the task is too large for nap time, even if the idea itself is sound. The [side hustle income calculator](/calculators/side-hustle-income) can turn those counted hours into a before-tax estimate.
 
 For a broader way to match options to time and cost, see [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). If you are testing whether short blocks can support a monthly target, use [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom) and count the hours you actually get. Fee schedules and payout timing change, so confirm them on the platform before you rely on a listing or a client project for a bill.
 
