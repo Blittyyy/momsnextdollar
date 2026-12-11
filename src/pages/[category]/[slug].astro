@@ -3,10 +3,20 @@ import { render } from 'astro:content';
 import ArticleLayout from '../../layouts/ArticleLayout.astro';
 import { ARTICLE_CATEGORIES, type ArticleCategory } from '../../config/categories';
 import { getIndexableArticles } from '../../utils/articles';
+import { getDraftPreviewArticles, isDraftPreviewEnabled } from '../../utils/preview';
 
 export async function getStaticPaths() {
   const articles = await getIndexableArticles();
-  return articles
+  const previewArticles = isDraftPreviewEnabled() ? await getDraftPreviewArticles() : [];
+  const seen = new Set(articles.map((article) => `${article.data.category}/${article.data.slug}`));
+  const routable = [
+    ...articles,
+    ...previewArticles.filter(
+      (article) => !seen.has(`${article.data.category}/${article.data.slug}`),
+    ),
+  ];
+
+  return routable
     .filter((article) => ARTICLE_CATEGORIES.includes(article.data.category))
     .map((article) => ({
       params: {

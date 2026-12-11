@@ -15,6 +15,7 @@ import {
   articlePath,
   categoryMeta,
   formatArticleDate,
+  getAllArticles,
   getFeaturedArticles,
   getIndexableArticles,
   getRelatedArticles,
@@ -22,6 +23,7 @@ import {
   getValidFaq,
   type ArticleEntry,
 } from '../utils/articles';
+import { getDraftPreviewArticles, isDraftPreviewEnabled } from '../utils/preview';
 import { articleSchema, breadcrumbSchema } from '../utils/schema';
 import { absoluteUrl } from '../utils/seo';
 
@@ -35,7 +37,8 @@ const path = articlePath(article);
 const pageUrl = absoluteUrl(path);
 const crumbs = articleBreadcrumbs(article);
 const category = categoryMeta[article.data.category];
-const related = await getRelatedArticles(article);
+const previewingDraft = isDraftPreviewEnabled() && (article.data.draft || article.data.noindex);
+const related = await getRelatedArticles(article, { includeDrafts: previewingDraft });
 const faq = getValidFaq(article);
 const review = getReviewCallout(article.data.reviewLevel);
 const noindex = article.data.draft || article.data.noindex;
@@ -43,10 +46,18 @@ const ogImage = article.data.featuredImage
   ? absoluteUrl(article.data.featuredImage)
   : undefined;
 
-const featured = (await getFeaturedArticles(4)).filter((entry) => entry.id !== article.id).slice(0, 3);
-const popular = (await getIndexableArticles())
-  .filter((entry) => entry.id !== article.id)
-  .slice(0, 5);
+const previewPool = previewingDraft
+  ? (await getDraftPreviewArticles()).filter((entry) => entry.id !== article.id)
+  : [];
+const featured = previewingDraft
+  ? previewPool.slice(0, 3)
+  : (await getFeaturedArticles(4)).filter((entry) => entry.id !== article.id).slice(0, 3);
+const popular = previewingDraft
+  ? previewPool.slice(0, 5)
+  : (await getIndexableArticles())
+      .filter((entry) => entry.id !== article.id)
+      .slice(0, 5);
+const previewLinks = previewingDraft ? await getAllArticles({ includeDrafts: true, includeNoindex: true }) : [];
 ---
 
 <BaseLayout
@@ -59,6 +70,19 @@ const popular = (await getIndexableArticles())
   schema={[articleSchema(article), breadcrumbSchema(crumbs)]}
 >
   <div class="container-site section-space">
+    {
+      previewingDraft && (
+        <p class="mb-6 border border-border bg-blush px-4 py-3 text-sm text-ink" role="status">
+          Draft preview for local review. This article stays unpublished.
+          {previewLinks.length > 0 && (
+            <>
+              {' '}
+              <a href="/" class="font-medium text-brand">Back to the homepage preview</a>
+            </>
+          )}
+        </p>
+      )
+    }
     <div class="lg:grid lg:grid-cols-[minmax(0,740px)_290px] lg:items-start lg:justify-between lg:gap-12 xl:gap-14">
       <article class="min-w-0">
         <Breadcrumbs items={crumbs} />

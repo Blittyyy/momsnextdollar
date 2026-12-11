@@ -22,6 +22,7 @@ const { articles, heading = 'Related articles' } = Astro.props;
             <a href={articlePath(article)} class="font-display font-semibold text-brand no-underline hover:underline">
               {article.data.title}
             </a>
+            <p class="mt-1 text-sm text-ink-muted">{article.data.author}</p>
             <p class="mt-1 font-body text-sm leading-relaxed text-ink-muted">{article.data.description}</p>
           </li>
         ))}

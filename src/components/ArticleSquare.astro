@@ -7,9 +7,10 @@ interface Props {
   article?: ArticleEntry;
   /** Visual size: featured (large), guide (compact landscape), thumb (16:9 landscape row). */
   size?: 'featured' | 'guide' | 'thumb';
+  showAuthor?: boolean;
 }
 
-const { article, size = 'guide' } = Astro.props;
+const { article, size = 'guide', showAuthor = false } = Astro.props;
 const href = article ? articlePath(article) : undefined;
 const category = article ? categoryMeta[article.data.category] : null;
 const hasImage = Boolean(article?.data.featuredImage && article?.data.featuredImageAlt);
@@ -61,8 +62,16 @@ const mediaClass =
             {article.data.title}
           </a>
         </h3>
-        {size === 'featured' && (
-          <p class="mt-2 font-body text-base leading-relaxed text-ink-muted line-clamp-3">
+        {showAuthor && (
+          <p class="mt-1 text-sm text-ink-muted">{article.data.author}</p>
+        )}
+        {(size === 'featured' || showAuthor) && (
+          <p
+            class:list={[
+              'mt-2 font-body leading-relaxed text-ink-muted',
+              size === 'featured' ? 'text-base line-clamp-3' : 'text-sm line-clamp-2',
+            ]}
+          >
             {article.data.summary ?? article.data.description}
           </p>
         )}

@@ -12,8 +12,10 @@ tags:
   - monthly income goal
   - side hustle planning
   - fees and expenses
-draft: true
-noindex: true
+featuredImage: /images/articles/extra-500-a-month.webp
+featuredImageAlt: An open notebook shows a monthly plan with a $500 income goal beside a calculator, a pen, and a mug of tea.
+draft: false
+noindex: false
 featured: false
 affiliateDisclosure: false
 reviewLevel: professional
@@ -28,6 +30,16 @@ sources:
     publisher: "Internal Revenue Service"
     accessed: "2026-12-10"
     note: "Self-employment tax rate is 15.3 percent. It generally applies when net earnings from self-employment are $400 or more. The employer-equivalent portion may be deductible for income tax."
+  - title: "Topic no. 554, Self-employment tax"
+    url: "https://www.irs.gov/taxtopics/tc554"
+    publisher: "Internal Revenue Service"
+    accessed: "2026-12-10"
+    note: "Generally, the amount subject to self-employment tax is 92.35 percent of net earnings from self-employment."
+  - title: "2026 Schedule SE (Form 1040)"
+    url: "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf"
+    publisher: "Internal Revenue Service"
+    accessed: "2026-12-10"
+    note: "Schedule SE multiplies net profit by 92.35 percent before applying the self-employment tax calculation."
   - title: "Estimated taxes"
     url: "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
     publisher: "Internal Revenue Service"
@@ -101,7 +113,7 @@ If the same closet produces sales under $15, the fee is a flat $2.95. A $12 sale
 
 Hours are the other constraint. Suppose photographing, measuring, listing, answering messages, and packing take about 30 minutes per sold item, and some listed items never sell. That 30 minutes is an assumption for planning, not a measured average. Twenty-five sold items at 30 minutes is about 12.5 hours, plus time on unsold listings. If unpaid listing time doubles the work, the month is closer to 25 hours for the same illustration.
 
-Resale of items you already own can fund part of a $500 month. It fades when the sellable pile is gone. Buying inventory changes the math, because the purchase price comes out before the $500 exists.
+Resale of items you already own can fund part of a $500 month. It fades when the sellable pile is gone. Buying inventory changes the math, because the purchase price comes out before the $500 exists. A first test that avoids new spending is covered in [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money).
 
 ## Scenario 2: service work billed by the hour or the project
 
@@ -111,7 +123,7 @@ To keep $500 after a 10 percent fee, you would need about $556 in billings, beca
 
 Direct clients, paid without a marketplace fee, change the billing target to $500 for the same contribution, before any payment-processing cost you absorb. Finding those clients still takes unpaid time.
 
-A lower net rate needs more hours. If you keep $15 an hour after fees, $500 needs about 34 paid hours, plus the unpaid search. That can still fit a month of protected evenings. It is a poor fit if the only open time is a short, interrupted window.
+A lower net rate needs more hours. If you keep $15 an hour after fees, $500 needs about 34 paid hours, plus the unpaid search. That can still fit a month of protected evenings. It is a poor fit if the only open time is a short, interrupted window such as [nap time](/side-hustles/side-hustles-you-can-do-during-nap-time).
 
 Do not treat $28 or $15 as typical pay for any occupation. Set your own rate from the time a task actually takes, the fee, and the lowest amount that makes the hours worthwhile.
 
@@ -137,9 +149,9 @@ If contribution after those lines is far below the payout, the price, the fee, o
 
 ## Taxes sit after the business costs
 
-Self-employment tax is separate from income tax. The IRS sets the self-employment tax rate at 15.3 percent, and it generally applies when net earnings from self-employment are $400 or more. On $500 of net earnings, 15.3 percent is $76.50, before any income-tax effect of the deduction for the employer-equivalent portion. That illustration covers Social Security and Medicare tax only. Income tax depends on the rest of the household return.
+Self-employment tax is separate from income tax. The IRS sets the self-employment tax rate at 15.3 percent, and it generally applies when net earnings from self-employment are $400 or more. Schedule SE generally treats 92.35 percent of net profit as the amount subject to that tax. If net profit were $500, 92.35 percent is $461.75, and 15.3 percent of that amount is about $70.65, before any income-tax effect of the deduction for the employer-equivalent portion. That illustration covers Social Security and Medicare tax only, and it is not a calculation for your return. Income tax depends on the rest of the household return.
 
-Estimated tax payments generally apply if you expect to owe $1,000 or more when the return is filed. If you also receive wages, you may be able to ask an employer to withhold more instead. A missing Form 1099-K does not by itself decide whether income is reportable. Keep your own totals.
+Individuals generally must make estimated tax payments if they expect to owe $1,000 or more when the return is filed. Exceptions apply, including rules tied to prior-year tax liability. If you also receive wages, you may be able to ask an employer to withhold more instead. A missing Form 1099-K does not by itself decide whether income is reportable. Keep your own totals.
 
 This is general information, not a tax calculation for your household. A qualified tax professional can apply filing status, deductions, and state rules.
 
@@ -158,10 +170,10 @@ Licenses and permits, if they apply, are another possible cost. The SBA notes th
 
 If the first month produces a smaller contribution, use that real number as the next target. A partial result still shows the hours and costs. It is more useful than increasing inventory or ad spend to chase the original figure.
 
-You can sketch the same numbers later on the [calculators](/calculators) page, and you can compare method types in [Side Hustles](/side-hustles). Until your own records exist, treat $500 as a question to test, not as income you already have.
+You can sketch the same numbers later on the [calculators](/calculators) page, and you can compare method types in [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). Until your own records exist, treat $500 as a question to test, not as income you already have.
 
 ## When to pause the goal
 
-Pause if the hours required would regularly cut into sleep, childcare coverage, or a job you need to keep. Pause if the method needs cash you cannot replace if sales are slow. And pause if an offer claims you can reach the amount quickly by paying for a kit, a course, or access to tasks.
+Pause if the hours required would regularly cut into sleep, childcare coverage, or a job you need to keep. Pause if the method needs cash you cannot replace if sales are slow. And pause if an offer claims you can reach the amount quickly by paying for a kit, a course, or access to tasks. Check that kind of offer against [side hustle scam warning signs](/side-hustles/side-hustle-scams).
 
 A steady extra amount comes from a method whose net result you can see in your own notes. Build that record for one month before you raise the target or add a second offer.

@@ -12,9 +12,11 @@ tags:
   - flexible work
   - part-time income
   - startup costs
-draft: true
-noindex: true
-featured: false
+featuredImage: /images/articles/flexible-side-hustles-for-moms.webp
+featuredImageAlt: A woman writes in a notebook at a wooden table beside an open laptop, a ceramic mug, and a phone.
+draft: false
+noindex: false
+featured: true
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
@@ -69,7 +71,7 @@ faq:
   - question: "Do I need to register a business before I try a side hustle?"
     answer: "Requirements depend on what you do and where you live. The U.S. Small Business Administration notes that licenses, permits, and zoning can apply to home-based work, and local rules vary. Check your city, county, and state requirements before you take paid work that needs a license."
   - question: "Will I owe tax on side hustle income?"
-    answer: "Income from self-employment is generally taxable. The IRS says self-employment tax applies when net earnings from self-employment are $400 or more, and estimated payments may be needed if you expect to owe $1,000 or more. A tax professional can apply those rules to your household."
+    answer: "Income from self-employment is generally taxable. The IRS says self-employment tax applies when net earnings from self-employment are $400 or more, and individuals generally must make estimated tax payments if they expect to owe $1,000 or more when the return is filed. Exceptions apply. A tax professional can apply those rules to your household."
 ---
 
 A flexible side hustle is paid work you can fit around caregiving, a job, or both, without treating every free hour as available. The useful question is less “what can moms do?” and more “what can I start with the time, money, and interruption pattern I already have?”
@@ -94,7 +96,7 @@ The groups below describe the shape of the work. They are not rankings, and none
 
 ### Short, interruptible blocks and little upfront cash
 
-Selling items you already own fits here when the work can stop between photos, listings, and messages. On Poshmark in the U.S., listing is free, and the seller fee comes out of a completed sale: $2.95 on sales under $15, and 20 percent of the listing price on sales of $15 or more. You still spend time measuring, photographing, answering questions, and packing. Unsold items stay unsold, so closet space and patience are part of the cost.
+Selling items you already own fits here when the work can stop between photos, listings, and messages. On Poshmark in the U.S., listing is free, and the seller fee comes out of a completed sale: $2.95 on sales under $15, and 20 percent of the listing price on sales of $15 or more. You still spend time measuring, photographing, answering questions, and packing. Unsold items stay unsold, so closet space and patience are part of the cost. If the usable window is a nap, see [side hustles you can do during nap time](/side-hustles/side-hustles-you-can-do-during-nap-time). If new spending has to stay near zero, see [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money).
 
 Light admin for your own household records, such as organizing receipts you already have, is preparation rather than income. Paid bookkeeping for someone else is different work. It usually needs accuracy, confidentiality, and a client who expects a finished file by a date.
 
@@ -128,18 +130,18 @@ Pick one option and run it as a two-week test.
 4. Do the smallest version: a few listings, one sample, or one local conversation.
 5. After two weeks, compare hours spent with money received after fees and direct costs.
 
-Keep the option only if the hours fit and the next sale looks possible without buying a course, a starter kit, or a large inventory. If someone asks you to pay for training or access before you can earn, stop and check the offer against scam warning signs. A real gig should pay you for work. The FTC has warned that fake side gigs often ask for money up front.
+Keep the option only if the hours fit and the next sale looks possible without buying a course, a starter kit, or a large inventory. If someone asks you to pay for training or access before you can earn, stop and check the offer against [side hustle scam warning signs](/side-hustles/side-hustle-scams). A real gig should pay you for work. The FTC has warned that fake side gigs often ask for money up front.
 
 ## Costs that are easy to miss
 
 Marketplace fees reduce what you keep. Unpaid time reduces what an hour is actually worth. Supplies bought “just in case” can sit unused. If paid childcare is the only way to free the hours, that cost belongs in the same calculation as fees and materials.
 
-Side income can also create tax and licensing questions. The IRS generally requires self-employment tax when net earnings from self-employment are $400 or more, and estimated tax payments may apply if you expect to owe $1,000 or more for the year. License and permit needs depend on the activity and the place, including some work done at home. Those rules are specific to your situation, so use official agency pages and a qualified professional when the answer affects whether you should start.
+Side income can also create tax and licensing questions. The IRS generally requires self-employment tax when net earnings from self-employment are $400 or more. Individuals generally must make estimated tax payments if they expect to owe $1,000 or more when the return is filed, though exceptions apply. License and permit needs depend on the activity and the place, including some work done at home. Those rules are specific to your situation, so use official agency pages and a qualified professional when the answer affects whether you should start.
 
-Browse the [Side Hustles](/side-hustles) hub for related guides as they are published, and use the [calculators](/calculators) page when you want a place to sketch income goals later. Until a calculator is live, a notebook with hours, fees, and net cash is enough for a first test.
+For a monthly target built from fees, hours, and cash left after costs, see [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom). The [Side Hustles](/side-hustles) hub lists the related guides, and the [calculators](/calculators) page is the place for planning tools as they ship. Until a calculator is live, a notebook with hours, fees, and net cash is enough for a first test.
 
 ## When a flexible idea is the wrong fit
 
 Skip, or postpone, an option that needs daily availability you do not have, cash you cannot spare, or credentials you do not hold. Tutoring a subject you have never studied, selling food without checking local rules, or joining a program that pays mainly for recruiting other people are poor matches for a first side income.
 
-A workable choice is usually smaller than the idea that first caught your attention. One offer, a clear hour cap, and a honest look at costs will tell you more than a long list of possibilities.
+A workable choice is usually smaller than the idea that first caught your attention. One offer, a clear hour cap, and an honest look at costs will tell you more than a long list of possibilities.

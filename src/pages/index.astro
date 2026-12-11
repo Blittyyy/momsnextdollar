@@ -6,16 +6,22 @@ import SectionHeading from '../components/SectionHeading.astro';
 import { SITE_DESCRIPTION, SITE_NAME } from '../config/site';
 import { ARTICLE_CATEGORIES, CATEGORIES } from '../config/categories';
 import { getFeaturedArticles, getIndexableArticles } from '../utils/articles';
+import { getDraftPreviewArticles, isDraftPreviewEnabled } from '../utils/preview';
 import { organizationSchema, websiteSchema } from '../utils/schema';
 import { getAvailableTools } from '../data/tools';
 
-const allArticles = await getIndexableArticles();
-const featuredPool = await getFeaturedArticles(1);
+const draftPreviewArticles = isDraftPreviewEnabled() ? await getDraftPreviewArticles() : [];
+const showingDraftPreview = draftPreviewArticles.length > 0;
+const allArticles = showingDraftPreview ? draftPreviewArticles : await getIndexableArticles();
+const featuredPool = showingDraftPreview ? draftPreviewArticles.slice(0, 1) : await getFeaturedArticles(1);
 const featuredStory = featuredPool[0] ?? allArticles[0];
 const sideList = allArticles
   .filter((article) => !featuredStory || article.id !== featuredStory.id)
   .slice(0, 3);
-const guideCards = allArticles.slice(0, 3);
+const latestIds = new Set(
+  [featuredStory, ...sideList].filter((article) => article !== undefined).map((article) => article.id),
+);
+const guideCards = allArticles.filter((article) => !latestIds.has(article.id)).slice(0, 3);
 const availableTools = getAvailableTools();
 const primaryCategory = CATEGORIES['side-hustles'];
 
@@ -95,16 +101,23 @@ const calculatorStrip = [
     hasLatest && (
       <section class="container-site section-space" aria-labelledby="latest-heading">
         <SectionHeading id="latest-heading" align="left">Latest from {SITE_NAME}</SectionHeading>
+        {showingDraftPreview && (
+          <p class="mt-4 border border-border bg-blush px-4 py-3 text-sm text-ink" role="status">
+            Development preview of unpublished drafts. These articles stay off the public site.
+          </p>
+        )}
         <div class="mt-10 grid gap-10 lg:grid-cols-[1.35fr_auto_1fr] lg:gap-0">
           <div class="lg:pr-10">
-            {featuredStory && <ArticleSquare article={featuredStory} size="featured" />}
+            {featuredStory && (
+              <ArticleSquare article={featuredStory} size="featured" showAuthor={showingDraftPreview} />
+            )}
           </div>
           {sideList.length > 0 && (
             <>
               <div class="hidden w-px bg-border lg:block" aria-hidden="true"></div>
               <div class="space-y-6 lg:pl-10">
                 {sideList.map((article) => (
-                  <ArticleSquare article={article} size="thumb" />
+                  <ArticleSquare article={article} size="thumb" showAuthor={showingDraftPreview} />
                 ))}
               </div>
             </>
@@ -120,7 +133,7 @@ const calculatorStrip = [
         <SectionHeading id="guides-heading" align="center">Don&rsquo;t miss these guides</SectionHeading>
         <div class="mt-8 grid gap-6 sm:grid-cols-3 sm:gap-8">
           {guideCards.map((article) => (
-            <ArticleSquare article={article} size="guide" />
+            <ArticleSquare article={article} size="guide" showAuthor={showingDraftPreview} />
           ))}
         </div>
       </section>

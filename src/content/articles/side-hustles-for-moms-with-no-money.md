@@ -12,8 +12,10 @@ tags:
   - low startup cost
   - selling from home
   - freelance work
-draft: true
-noindex: true
+featuredImage: /images/articles/side-hustles-for-moms-with-no-money.webp
+featuredImageAlt: A woman photographs a cream sweater with dark stripes laid on a rug, with folded clothes in a clear bin nearby.
+draft: false
+noindex: false
 featured: false
 affiliateDisclosure: false
 reviewLevel: caution
@@ -96,7 +98,7 @@ Clothes that no longer fit, duplicate kitchen tools, books, and outgrown gear ca
 
 Poshmark provides a prepaid shipping label for the sale, which removes one upfront postage purchase. You still need a way to print the label or use a print option the platform supports, and you need packaging. Reuse a clean mailer or box you already have when the platform allows it. Confirm current shipping rules before you promise a drop-off.
 
-This path turns unused items into cash. It slows down when the sellable pile is gone. It is a starting test, and it is a limited source if you do not plan to buy more inventory.
+This path turns unused items into cash. It slows down when the sellable pile is gone. It is a starting test, and it is a limited source if you do not plan to buy more inventory. If the only open time is a short household window, [nap time side hustles](/side-hustles/side-hustles-you-can-do-during-nap-time) covers which listing steps can pause.
 
 ### Offer a skill without buying a course
 
@@ -124,13 +126,13 @@ Track cash in and cash out in a simple list: date, what sold or what task you di
 
 When cash is short, offers that promise fast income can feel urgent. The FTC advises caution around side gigs that promise big money for little effort, pressure you to accept immediately, or demand payment up front. It also says honest employers never ask you to pay to get a job, including for starter kits, training, or certifications.
 
-Walk away from anyone who asks you to buy inventory from them, pay for a “certification” before you can work, or deposit a check and send part of the money back. Those patterns put scarce cash at risk.
+Walk away from anyone who asks you to buy inventory from them, pay for a “certification” before you can work, or deposit a check and send part of the money back. Those patterns put scarce cash at risk. The fuller checklist is in [side hustle scams](/side-hustles/side-hustle-scams).
 
 ## Taxes and local rules still apply
 
 Low startup cost does not remove tax or licensing questions. The IRS generally applies self-employment tax when net earnings from self-employment are $400 or more. Keep the records from your first sales so the numbers are available later. If the work becomes more than an occasional sale, check whether a local license applies before you expand.
 
-For related idea lists and planning notes, see [Side Hustles](/side-hustles) and [Sell From Home](/sell-from-home). Confirm every fee on the platform’s current page, because published rates can change.
+For a comparison by time and cost, see [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). For selling workflows, see [Sell From Home](/sell-from-home). If you later want to test a monthly target, [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom) starts from cash left after fees. Confirm every fee on the platform’s current page, because published rates can change.
 
 ## A first week that stays inside the budget
 

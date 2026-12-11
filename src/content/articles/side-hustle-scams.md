@@ -12,8 +12,10 @@ tags:
   - job scams
   - work from home
   - FTC
-draft: true
-noindex: true
+featuredImage: /images/articles/side-hustle-scams.webp
+featuredImageAlt: A woman sitting on a couch looks closely at her phone, with a notebook and a mug on the table in front of her.
+draft: false
+noindex: false
 featured: false
 affiliateDisclosure: false
 reviewLevel: caution
@@ -42,7 +44,12 @@ sources:
     url: "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2024/12/paying-get-paid-gamified-job-scams-drive-record-losses"
     publisher: "Federal Trade Commission"
     accessed: "2026-12-10"
-    note: "FTC data spotlight dated December 2024 on task scams, including unexpected messages, product boosting or app optimization language, and deposits often requested in cryptocurrency."
+    note: "FTC data spotlight dated December 12, 2024 on task scams, including unexpected messages, product boosting or app optimization language, and deposits often requested in cryptocurrency."
+  - title: "Mystery shop 'til you drop? Not so fast"
+    url: "https://consumer.ftc.gov/consumer-alerts/2019/07/mystery-shop-til-you-drop-not-so-fast"
+    publisher: "Federal Trade Commission"
+    accessed: "2026-12-10"
+    note: "Honest companies pay you to work, rather than charge you. A request to deposit a check and send money back is a fake check scam."
   - title: "Report fraud"
     url: "https://reportfraud.ftc.gov/"
     publisher: "Federal Trade Commission"
@@ -87,15 +94,11 @@ A December 2024 FTC data spotlight described the same pattern: simple repetitive
 
 ## Patterns that show up as work-from-home jobs
 
-News coverage of the FTC’s June 2025 warning, matching the agency’s description of work-from-home scams, has outlined several recurring setups. Use them as patterns to recognize, and confirm any current offer against the FTC’s own pages.
+The February 2026 side hustle alert names reshipping packages and data entry as examples of at-home gigs that scammers offer when there is no actual job. Treat an unexpected request to receive packages and send them on as a reason to stop and check the offer.
 
-In a reshipping setup, the supposed job includes receiving packages at home, discarding receipts, and sending the goods to a new address. The products may have been bought with stolen cards. A promised check may never arrive.
+The June 2025 work-from-home alert describes a fake-check setup: a check arrives, and you are told to send part of the money onward or buy gift cards. If the check is fake, the bank can require repayment of the amount.
 
-In a merchandise-resale setup, the worker is told they can buy luxury goods below the suggested retail price and resell them at a profit. The package may never arrive, or it may contain junk.
-
-In a virtual personal assistant setup, a check arrives with instructions to deposit it and keep part as pay. If the check is fake, the financial institution may require repayment of the full amount.
-
-Mystery-shopping offers and job-placement exams can follow the same idea: a fee, a check, or a request to send money before any honest work exists. An actual employer will not ask you to pay for certifications, deposit a check, or send money back.
+Mystery-shopping offers can follow the same idea. The FTC says honest companies pay you to work, rather than charge you, and that a request to deposit a check and send money back is a fake check scam. Job-placement requests that charge a fee before any honest work exists follow the same payment warning. An actual employer will not ask you to pay for certifications, deposit a check, or send money back.
 
 ## What to do before you accept
 
@@ -125,4 +128,4 @@ Before you reply to a gig message, ask whether you started the search yourself, 
 
 Legitimate flexible work can still be uneven, and fees on real platforms are separate from scam demands. A real marketplace fee is published on the company’s own site and is tied to a sale or a completed payment. A scam fee is the price of being allowed to start, or the price of withdrawing money the app only appears to hold.
 
-For other guides on choosing work that fits your time and budget, see [Side Hustles](/side-hustles). If an offer cannot survive a pause, a search, and a conversation with someone you trust, leave it alone.
+For choosing work that fits your time and budget, see [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). If cash is tight, [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money) covers why a first test should not start with a paid kit. If an offer cannot survive a pause, a search, and a conversation with someone you trust, leave it alone.

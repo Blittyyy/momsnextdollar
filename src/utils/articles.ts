@@ -52,10 +52,15 @@ export async function getFeaturedArticles(limit = 6): Promise<ArticleEntry[]> {
   return pool.slice(0, limit);
 }
 
-export async function getRelatedArticles(article: ArticleEntry): Promise<ArticleEntry[]> {
+export async function getRelatedArticles(
+  article: ArticleEntry,
+  options: { includeDrafts?: boolean } = {},
+): Promise<ArticleEntry[]> {
   if (article.data.relatedArticles.length === 0) return [];
 
-  const all = await getIndexableArticles();
+  const all = options.includeDrafts
+    ? await getAllArticles({ includeDrafts: true, includeNoindex: true })
+    : await getIndexableArticles();
   const bySlug = new Map(all.map((entry) => [entry.data.slug, entry]));
 
   return article.data.relatedArticles
