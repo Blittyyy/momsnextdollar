@@ -12,17 +12,17 @@ tags:
   - interruptible work
   - short time blocks
 featuredImage: /images/articles/nap-time-side-hustles.webp
-featuredImageAlt: A wooden desk holds a baby monitor, an open laptop, a notebook, packing boxes, a folded sweater, and a mug near a sunny window.
+featuredImageAlt: A quiet white desk holds an open laptop, a mug, a phone, and an open notebook with handwritten notes.
 draft: false
 noindex: false
 featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-to-take-product-photos-at-home
+  - how-to-ship-items-sold-from-home
   - flexible-side-hustles-for-moms
   - side-hustles-for-moms-with-no-money
-  - how-to-make-an-extra-500-a-month-as-a-mom
-  - side-hustle-scams
 sources:
   - title: "Guide to Poshmark"
     url: "https://poshmark.com/posh_guide/get_started_on_poshmark"
@@ -69,7 +69,7 @@ Work that fails those tests can still be legitimate. It simply belongs in a long
 
 These are shapes of work, not promises of pay. Each one still needs a buyer, a platform account in good standing, and time outside the nap for anything that cannot wait.
 
-**Photograph and list a few items.** If you already have clothes, books, or household goods to sell, nap time can cover sorting one small pile, taking photos in daylight near a window, and writing measurements. Save drafts if the listing is unfinished. Listing can be free, and marketplace fees often come out only when an item sells. For a low-cash start, see [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money). Packing and the post-office drop usually need a separate trip, so leave those for a time when you can leave the house.
+**Photograph and list a few items.** If you already have clothes, books, or household goods to sell, nap time can cover sorting one small pile, taking photos in daylight near a window, and writing measurements. Save drafts if the listing is unfinished. Listing can be free, and marketplace fees often come out only when an item sells. For a low-cash start, see [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money). For a repeatable home photo setup, see [product photos at home](/sell-from-home/how-to-take-product-photos-at-home). Packing and the post-office drop usually need a separate trip, so leave those for a time when you can leave the house; [packing and shipping from home](/sell-from-home/how-to-ship-items-sold-from-home) covers that later step.
 
 **Write or edit something that can stay unfinished.** Product descriptions, a client draft, captions, or a worksheet can stop mid-paragraph. Keep the file name and the next sentence obvious so the following session does not start with rereading everything. Freelance marketplaces may charge a fee on what you earn, and proposals take time that may not lead to a job. Do that searching in a block you can spare, and do the paid draft in the short window once the scope is clear.
 

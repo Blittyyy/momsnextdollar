@@ -13,7 +13,7 @@ tags:
   - work from home
   - FTC
 featuredImage: /images/articles/side-hustle-scams.webp
-featuredImageAlt: A woman sitting on a couch looks closely at her phone, with a notebook and a mug on the table in front of her.
+featuredImageAlt: A phone in a blue case rests on a wooden table and displays a fraud alert message.
 draft: false
 noindex: false
 featured: false

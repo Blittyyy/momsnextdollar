@@ -13,17 +13,17 @@ tags:
   - side hustle planning
   - fees and expenses
 featuredImage: /images/articles/extra-500-a-month.webp
-featuredImageAlt: An open notebook shows a monthly plan with a $500 income goal beside a calculator, a pen, and a mug of tea.
+featuredImageAlt: A person uses a calculator and reviews figures in a notebook beside a laptop, a phone, and a mug.
 draft: false
 noindex: false
 featured: false
 affiliateDisclosure: false
 reviewLevel: professional
 relatedArticles:
+  - how-to-price-handmade-items
+  - how-to-sell-printable-digital-downloads
   - flexible-side-hustles-for-moms
-  - side-hustles-you-can-do-during-nap-time
   - side-hustles-for-moms-with-no-money
-  - side-hustle-scams
 sources:
   - title: "Self-employment tax (Social Security and Medicare taxes)"
     url: "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
@@ -137,7 +137,7 @@ Contribution before materials is about $24 minus $1.95 minus $1.15 minus $0.20, 
 
 If materials cost $14 instead of $8, contribution falls to about $6.70, and the same $500 would take about 75 sales. Price from costs upward. A price chosen only because similar items look inexpensive can make the monthly target require more orders than you can make.
 
-Hours include making, photographing, listing, packing, and customer messages. If one item takes 40 minutes across those steps, 40 sales are about 27 hours, plus time on items that do not sell. Adjust the minutes to your own timed test of three items.
+Hours include making, photographing, listing, packing, and customer messages. If one item takes 40 minutes across those steps, 40 sales are about 27 hours, plus time on items that do not sell. Adjust the minutes to your own timed test of three items. For a fee-aware price that separates labor pay from profit, see [how to price handmade items](/sell-from-home/how-to-price-handmade-items). For a file-based product with no shipping, see [selling printable digital downloads](/make-money-online/how-to-sell-printable-digital-downloads).
 
 ## Expenses to subtract every month
 

@@ -13,7 +13,7 @@ tags:
   - part-time income
   - startup costs
 featuredImage: /images/articles/flexible-side-hustles-for-moms.webp
-featuredImageAlt: A woman writes in a notebook at a wooden table beside an open laptop, a ceramic mug, and a phone.
+featuredImageAlt: A smiling woman works on a laptop at a kitchen table while a young girl draws beside her.
 draft: false
 noindex: false
 featured: true
@@ -22,8 +22,8 @@ reviewLevel: caution
 relatedArticles:
   - side-hustles-you-can-do-during-nap-time
   - side-hustles-for-moms-with-no-money
+  - how-to-price-handmade-items
   - how-to-make-an-extra-500-a-month-as-a-mom
-  - side-hustle-scams
 sources:
   - title: "Self-employment tax (Social Security and Medicare taxes)"
     url: "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
@@ -112,7 +112,7 @@ Live tutoring can pay for focused time, and it asks for a quiet slot that will n
 
 Handmade or resale goods can become a small selling routine, with costs that show up before profit. Etsy charges $0.20 to list an item, and listings expire after four months unless renewed. When an item sells, the transaction fee is 6.5 percent of the displayed price plus shipping and gift wrapping. For U.S. bank accounts, Etsy Payments processing is 3 percent plus $0.25. A shop set-up fee may also apply, depending on what Etsy shows during onboarding.
 
-Materials, packaging, and postage sit on top of those fees. A product that looks inexpensive to make can still lose money if the selling price was set before fees and shipping were counted. Read the current fee pages before you price a batch, because marketplace rates change.
+Materials, packaging, and postage sit on top of those fees. A product that looks inexpensive to make can still lose money if the selling price was set before fees and shipping were counted. Read the current fee pages before you price a batch, because marketplace rates change. [How to price handmade items](/sell-from-home/how-to-price-handmade-items) walks through materials, labor, overhead, packaging, and fees, and keeps pay for making time separate from profit.
 
 ### Local work tied to a place and a clock
 

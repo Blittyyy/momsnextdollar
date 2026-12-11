@@ -101,3 +101,13 @@ Always set width and height on `<img>` to reduce CLS. Featured figure: 1200×800
 ## Homepage / brand images
 
 Separate from article featured images (e.g. hero/trust assets under `public/images/`). Treat as brand design, not editorial article media.
+
+Homepage hero convention:
+
+| Setting | Value |
+|---------|-------|
+| Directory | `public/images/homepage/` |
+| Responsive widths | 640, 960, 1440, 1920 WebP |
+| Markup | `srcset` + `sizes`; keep layout crop with `object-cover` |
+| Processing | Resize only — no sharpening, filters, or artificial grain |
+| License notes | `public/images/homepage/IMAGE-LICENSE.md` |

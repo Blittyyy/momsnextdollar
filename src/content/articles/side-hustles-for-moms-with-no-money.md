@@ -13,16 +13,16 @@ tags:
   - selling from home
   - freelance work
 featuredImage: /images/articles/side-hustles-for-moms-with-no-money.webp
-featuredImageAlt: A woman photographs a cream sweater with dark stripes laid on a rug, with folded clothes in a clear bin nearby.
+featuredImageAlt: A woman sits at a white table with a laptop, with clothes hanging on a rack and a ring light nearby.
 draft: false
 noindex: false
 featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-to-sell-used-baby-clothes-from-home
+  - how-to-take-product-photos-at-home
   - flexible-side-hustles-for-moms
-  - side-hustles-you-can-do-during-nap-time
-  - how-to-make-an-extra-500-a-month-as-a-mom
   - side-hustle-scams
 sources:
   - title: "Guide to Poshmark"
@@ -94,7 +94,7 @@ If a path requires a fee you cannot cover from cash you can spare, choose a diff
 
 ### Sell a few things you already own
 
-Clothes that no longer fit, duplicate kitchen tools, books, and outgrown gear can be listed without buying inventory. Photograph them with a phone, describe condition honestly, and price with the marketplace fee in mind so a low sale does not leave you with almost nothing after the fee.
+Clothes that no longer fit, duplicate kitchen tools, books, and outgrown gear can be listed without buying inventory. Photograph them with a phone, describe condition honestly, and price with the marketplace fee in mind so a low sale does not leave you with almost nothing after the fee. For outgrown children's clothing, [selling used baby clothes from home](/sell-from-home/how-to-sell-used-baby-clothes-from-home) covers sorting ordinary garments from recalled or unsafe products.
 
 Poshmark provides a prepaid shipping label for the sale, which removes one upfront postage purchase. You still need a way to print the label or use a print option the platform supports, and you need packaging. Reuse a clean mailer or box you already have when the platform allows it. Confirm current shipping rules before you promise a drop-off.
 
@@ -118,7 +118,7 @@ Do not pay to be listed in a directory, and do not send money to unlock clients.
 
 Set a spending cap of zero new purchases if that is the real constraint. Use supplies already in the house. If a sale requires one missing item, such as a mailer, buy only what that order needs.
 
-Skip inventory purchases until items you already own have sold or you have a paid order that covers the materials. Skip subscriptions, templates sold as necessary, and equipment upgrades. A phone camera and a free listing are enough to learn whether the item or the offer gets interest.
+Skip inventory purchases until items you already own have sold or you have a paid order that covers the materials. Skip subscriptions, templates sold as necessary, and equipment upgrades. A phone camera and a free listing are enough to learn whether the item or the offer gets interest. [Product photos at home](/sell-from-home/how-to-take-product-photos-at-home) covers a simple window-light setup, and [packing and shipping from home](/sell-from-home/how-to-ship-items-sold-from-home) covers packing without relying on changing postage prices.
 
 Track cash in and cash out in a simple list: date, what sold or what task you did, fees, supplies, and what remained. That list shows whether the test is actually low cost. For one sale, the [reselling profit calculator](/calculators/reselling-profit) can subtract the costs and fees you enter.
 
