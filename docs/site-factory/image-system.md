@@ -107,7 +107,7 @@ Homepage hero convention:
 | Setting | Value |
 |---------|-------|
 | Directory | `public/images/homepage/` |
-| Responsive widths | 640, 960, 1440, 1920 WebP |
-| Markup | `srcset` + `sizes`; keep layout crop with `object-cover` |
-| Processing | Resize only — no sharpening, filters, or artificial grain |
+| Responsive widths | 640, 960, 1440, 1920, 2400 WebP (never upscale past source) |
+| Markup | `srcset` + `sizes` (`50vw` desktop / `100vw` mobile; browser applies DPR) |
+| Processing | Resize only — WebP quality 92; no sharpening, filters, or artificial grain |
 | License notes | `public/images/homepage/IMAGE-LICENSE.md` |

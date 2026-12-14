@@ -66,12 +66,12 @@ const calculatorStrip = [
       <div class="hero-composition__media relative z-20 min-h-[260px] sm:min-h-[320px] lg:min-h-[min(72vh,560px)]">
         <img
           src="/images/homepage/hero-mom-working-960.webp"
-          srcset="/images/homepage/hero-mom-working-640.webp 640w, /images/homepage/hero-mom-working-960.webp 960w, /images/homepage/hero-mom-working-1440.webp 1440w, /images/homepage/hero-mom-working-1920.webp 1920w"
-          sizes="(min-width: 1024px) 50vw, 100vw"
-          alt="A mom works on a laptop and phone at a kitchen table while her two young children eat breakfast nearby."
+          srcset="/images/homepage/hero-mom-working-640.webp 640w, /images/homepage/hero-mom-working-960.webp 960w, /images/homepage/hero-mom-working-1440.webp 1440w, /images/homepage/hero-mom-working-1920.webp 1920w, /images/homepage/hero-mom-working-2400.webp 2400w"
+          sizes="(min-width: 1024px) 55vw, 100vw"
+          alt="A mom works on a laptop at a kitchen table while one child eats breakfast and another looks at the screen."
           width="960"
-          height="639"
-          class="absolute inset-0 h-full w-full object-cover object-[68%_42%] sm:object-[62%_40%] lg:object-[58%_42%]"
+          height="640"
+          class="absolute inset-0 h-full w-full object-cover object-[58%_55%] sm:object-[56%_52%] lg:object-[60%_50%]"
           loading="eager"
           fetchpriority="high"
           decoding="async"
@@ -230,20 +230,21 @@ const calculatorStrip = [
     position: relative;
     display: inline-block;
     white-space: nowrap;
-    padding-bottom: 0.08em;
+    padding-bottom: 0.18em;
   }
 
+  /* Soft editorial mark — one gentle arc, clear of the baseline */
   .phrase-underline::after {
     content: '';
     position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -0.05em;
-    height: 0.28em;
+    left: 0.02em;
+    right: 0.02em;
+    bottom: 0;
+    height: 0.22em;
     background-repeat: no-repeat;
     background-position: center bottom;
     background-size: 100% 100%;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 10' fill='none' preserveAspectRatio='none'%3E%3Cpath d='M2 3 Q110 9.5 218 3' stroke='%23B96C87' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 12' fill='none' preserveAspectRatio='none'%3E%3Cpath d='M4 4.5 C70 10.5, 170 10.5, 236 4.5' stroke='%23763B59' stroke-opacity='0.45' stroke-width='2.25' stroke-linecap='round'/%3E%3C/svg%3E");
     pointer-events: none;
   }
 

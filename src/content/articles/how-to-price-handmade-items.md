@@ -24,6 +24,8 @@ relatedArticles:
   - how-to-ship-items-sold-from-home
   - how-to-make-an-extra-500-a-month-as-a-mom
   - flexible-side-hustles-for-moms
+  - how-to-start-a-home-bakery-cottage-food-laws
+  - how-to-start-a-home-alterations-business
 sources:
   - title: "Bulletin #3000, Home-Based Business Fact Sheets Series: Basic Pricing Strategies for Small Businesses"
     url: "https://extension.umaine.edu/publications/3000e/"

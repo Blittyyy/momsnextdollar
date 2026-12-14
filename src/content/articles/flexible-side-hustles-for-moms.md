@@ -24,6 +24,8 @@ relatedArticles:
   - side-hustles-for-moms-with-no-money
   - how-to-price-handmade-items
   - how-to-make-an-extra-500-a-month-as-a-mom
+  - how-to-start-a-pet-sitting-business-from-home
+  - how-to-start-a-home-bakery-cottage-food-laws
 sources:
   - title: "Self-employment tax (Social Security and Medicare taxes)"
     url: "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
@@ -116,7 +118,7 @@ Materials, packaging, and postage sit on top of those fees. A product that looks
 
 ### Local work tied to a place and a clock
 
-Pet sitting, occasional childcare for another family, errand help, and weekend market selling can use skills you already have. They also depend on transportation, local rules, and someone else’s schedule. Childcare and pet care may require checks, insurance, or a license where you live. Confirm that before you advertise.
+Pet sitting, occasional childcare for another family, errand help, and weekend market selling can use skills you already have. They also depend on transportation, local rules, and someone else’s schedule. Childcare and pet care may require checks, insurance, or a license where you live. Confirm that before you advertise. [How to start a pet sitting business from home](/home-businesses/how-to-start-a-pet-sitting-business-from-home) covers visit care versus boarding, insurance questions, and booking the first clients.
 
 Market selling adds booth fees, inventory, weather, and a block of hours you cannot leave early without packing up. It can suit a household that already has weekend coverage. It is a harder fit when coverage is uncertain.
 
@@ -142,6 +144,6 @@ For a monthly target built from fees, hours, and cash left after costs, see [how
 
 ## When a flexible idea is the wrong fit
 
-Skip, or postpone, an option that needs daily availability you do not have, cash you cannot spare, or credentials you do not hold. Tutoring a subject you have never studied, selling food without checking local rules, or joining a program that pays mainly for recruiting other people are poor matches for a first side income.
+Skip, or postpone, an option that needs daily availability you do not have, cash you cannot spare, or credentials you do not hold. Tutoring a subject you have never studied, selling food without checking local rules, or joining a program that pays mainly for recruiting other people are poor matches for a first side income. For home baking, [cottage food bakery rules](/home-businesses/how-to-start-a-home-bakery-cottage-food-laws) explain why those rules differ by state.
 
 A workable choice is usually smaller than the idea that first caught your attention. One offer, a clear hour cap, and an honest look at costs will tell you more than a long list of possibilities.

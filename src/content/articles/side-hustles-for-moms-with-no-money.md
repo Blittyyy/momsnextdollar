@@ -24,6 +24,8 @@ relatedArticles:
   - how-to-take-product-photos-at-home
   - flexible-side-hustles-for-moms
   - side-hustle-scams
+  - how-to-start-a-home-alterations-business
+  - how-to-start-a-pet-sitting-business-from-home
 sources:
   - title: "Guide to Poshmark"
     url: "https://poshmark.com/posh_guide/get_started_on_poshmark"
@@ -102,7 +104,7 @@ This path turns unused items into cash. It slows down when the sellable pile is 
 
 ### Offer a skill without buying a course
 
-Proofreading a flyer, formatting a resume, organizing a spreadsheet, mending a hem, or watching a neighbor’s pet are examples of work that can begin with ability you already have. Start with a clear, small offer and a price that covers your time. Ask for the job details in writing.
+Proofreading a flyer, formatting a resume, organizing a spreadsheet, mending a hem, or watching a neighbor’s pet are examples of work that can begin with ability you already have. Start with a clear, small offer and a price that covers your time. Ask for the job details in writing. For hemming as a real service, see [home alterations](/home-businesses/how-to-start-a-home-alterations-business). For paid pet visits, see [pet sitting from home](/home-businesses/how-to-start-a-pet-sitting-business-from-home).
 
 You do not need a polished brand kit to test whether anyone nearby will pay. You do need to avoid work that requires a license you do not hold, and you should check local rules before offering childcare, food, or other regulated services. The SBA notes that license and permit needs depend on the activity and the location, and fees vary.
 
