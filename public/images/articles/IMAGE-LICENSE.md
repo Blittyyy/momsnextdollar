@@ -32,4 +32,14 @@ All delivery files are 1200×800 WebP at quality 92, resized with cover crop fro
 | `how-to-become-a-freelance-proofreader.webp` | Andy Barbour | [Pexels 6684373](https://www.pexels.com/photo/a-person-marking-a-test-paper-6684373/) | 6720×4480 | Pexels License |
 | `how-to-start-a-resume-writing-side-hustle.webp` | Walls.io | [Pexels 15635234](https://www.pexels.com/photo/open-daily-planner-with-pen-15635234/) | 6000×4000 | Pexels License |
 
+## Family circumstances cluster (processed 2026-12-14)
+
+| Delivery file | Photographer | Source | Original dimensions | License |
+|---------------|--------------|--------|---------------------|---------|
+| `side-hustles-for-single-moms.webp` | Jep Gambardella | [Pexels 6212560](https://www.pexels.com/photo/a-mother-using-a-laptop-in-a-kitchen-6212560/) | 6000×3998 | Pexels License |
+| `side-hustles-for-moms-who-work-full-time.webp` | MART PRODUCTION | [Pexels 7605984](https://www.pexels.com/photo/man-people-woman-coffee-7605984/) | 5995×3997 | Pexels License |
+| `ways-to-make-money-while-kids-at-school.webp` | Oliver Hung | [Pexels 30281236](https://www.pexels.com/photo/empty-classroom-with-sunlit-desks-30281236/) | 3613×2825 | Pexels License |
+| `side-hustles-after-kids-go-to-bed.webp` | Ron Lach | [Pexels 7983362](https://www.pexels.com/photo/a-woman-sitting-at-the-table-with-a-laptop-and-documents-7983362/) | 6720×4480 | Pexels License |
+| `how-to-keep-track-of-side-hustle-income-and-expenses.webp` | kaboompics | [Pexels 7680736](https://www.pexels.com/photo/person-holding-receipts-and-using-a-calculator-7680736/) | 6720×4480 | Pexels License |
+
 Pexels License allows free commercial use; attribution is appreciated but not required. Keep download records with the project owner. Do not republish original source files in the repo.

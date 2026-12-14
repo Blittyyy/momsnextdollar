@@ -26,6 +26,8 @@ relatedArticles:
   - how-does-prolific-work
   - flexible-side-hustles-for-moms
   - side-hustles-for-moms-with-no-money
+  - ways-to-make-money-while-kids-at-school
+  - side-hustles-after-kids-go-to-bed
 sources:
   - title: "Guide to Poshmark"
     url: "https://poshmark.com/posh_guide/get_started_on_poshmark"
@@ -66,7 +68,7 @@ A task belongs in this window when four things are true.
 
 You can start it in a minute or two, because the materials, logins, and next step are already decided. You can stop in the middle and leave a draft, a half-packed order, or a note about where you left off. Nobody is waiting on a call, a delivery arrival, or a reply within minutes. And the work can happen somewhere you can still hear or check on a sleeping child.
 
-Work that fails those tests can still be legitimate. It simply belongs in a longer, more protected block, such as an evening after bedtime or a morning with another adult at home.
+Work that fails those tests can still be legitimate. It simply belongs in a longer, more protected block, such as [after the kids go to bed](/side-hustles/side-hustles-after-kids-go-to-bed) or [school-hour daytime](/side-hustles/ways-to-make-money-while-kids-at-school) when that calendar is available.
 
 ## Tasks that can pause
 

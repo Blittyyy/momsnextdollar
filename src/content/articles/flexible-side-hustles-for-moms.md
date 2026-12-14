@@ -22,6 +22,11 @@ reviewLevel: caution
 relatedArticles:
   - side-hustles-you-can-do-during-nap-time
   - side-hustles-for-moms-with-no-money
+  - side-hustles-for-single-moms
+  - side-hustles-for-moms-who-work-full-time
+  - ways-to-make-money-while-kids-at-school
+  - side-hustles-after-kids-go-to-bed
+  - how-to-keep-track-of-side-hustle-income-and-expenses
   - how-to-price-handmade-items
   - how-to-make-an-extra-500-a-month-as-a-mom
   - how-to-start-a-pet-sitting-business-from-home
@@ -143,7 +148,7 @@ Marketplace fees reduce what you keep. Unpaid time reduces what an hour is actua
 
 Side income can also create tax and licensing questions. The IRS generally requires self-employment tax when net earnings from self-employment are $400 or more. Individuals generally must make estimated tax payments if they expect to owe $1,000 or more when the return is filed, though exceptions apply. License and permit needs depend on the activity and the place, including some work done at home. Those rules are specific to your situation, so use official agency pages and a qualified professional when the answer affects whether you should start.
 
-For a monthly target built from fees, hours, and cash left after costs, see [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom). The [Side Hustles](/side-hustles) hub lists the related guides. To estimate income from hours and a rate, use the [side hustle income calculator](/calculators/side-hustle-income). The [calculators](/calculators) page lists the planning tools. A notebook with hours, fees, and net cash is still useful beside those estimates.
+Match the same ideas to a specific life stage with [side hustles for single moms](/side-hustles/side-hustles-for-single-moms), [moms who work full-time](/side-hustles/side-hustles-for-moms-who-work-full-time), [school-hour income](/side-hustles/ways-to-make-money-while-kids-at-school), or [after bedtime](/side-hustles/side-hustles-after-kids-go-to-bed). For a monthly target built from fees, hours, and cash left after costs, see [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom). Keep the numbers straight with [income and expense tracking](/side-hustles/how-to-keep-track-of-side-hustle-income-and-expenses). The [Side Hustles](/side-hustles) hub lists the related guides. To estimate income from hours and a rate, use the [side hustle income calculator](/calculators/side-hustle-income).
 
 ## When a flexible idea is the wrong fit
 

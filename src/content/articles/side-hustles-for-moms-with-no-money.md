@@ -26,6 +26,8 @@ relatedArticles:
   - how-to-sell-used-baby-clothes-from-home
   - how-to-take-product-photos-at-home
   - flexible-side-hustles-for-moms
+  - side-hustles-for-single-moms
+  - how-to-keep-track-of-side-hustle-income-and-expenses
   - side-hustle-scams
   - how-to-start-a-home-alterations-business
   - how-to-start-a-pet-sitting-business-from-home
@@ -135,9 +137,9 @@ Walk away from anyone who asks you to buy inventory from them, pay for a “cert
 
 ## Taxes and local rules still apply
 
-Low startup cost does not remove tax or licensing questions. The IRS generally applies self-employment tax when net earnings from self-employment are $400 or more. Keep the records from your first sales so the numbers are available later. If the work becomes more than an occasional sale, check whether a local license applies before you expand.
+Low startup cost does not remove tax or licensing questions. The IRS generally applies self-employment tax when net earnings from self-employment are $400 or more. Keep the records from your first sales so the numbers are available later—[how to keep track of side hustle income and expenses](/side-hustles/how-to-keep-track-of-side-hustle-income-and-expenses) shows a simple log. If the work becomes more than an occasional sale, check whether a local license applies before you expand.
 
-For a comparison by time and cost, see [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). For selling workflows, see [Sell From Home](/sell-from-home). If you later want to test a monthly target, [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom) starts from cash left after fees. Confirm every fee on the platform’s current page, because published rates can change.
+For a comparison by time and cost, see [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). Sole caregivers watching every dollar can also use [side hustles for single moms](/side-hustles/side-hustles-for-single-moms). For selling workflows, see [Sell From Home](/sell-from-home). If you later want to test a monthly target, [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom) starts from cash left after fees. Confirm every fee on the platform’s current page, because published rates can change.
 
 ## A first week that stays inside the budget
 
