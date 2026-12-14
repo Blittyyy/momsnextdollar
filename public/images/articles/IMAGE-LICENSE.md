@@ -22,4 +22,14 @@ All delivery files are 1200×800 WebP at quality 92, resized with cover crop fro
 | `how-to-start-selling-on-poshmark.webp` | Ron Lach | [Pexels 10330179](https://www.pexels.com/photo/cloths-hanging-in-wardrobe-10330179/) | 6240×4160 | Pexels License |
 | `how-to-open-an-etsy-shop.webp` | KoolShooters | [Pexels 9736320](https://www.pexels.com/photo/couple-creative-rustic-lighting-9736320/) | 4480×6720 | Pexels License |
 
+## Make Money Online cluster (processed 2026-12-14)
+
+| Delivery file | Photographer | Source | Original dimensions | License |
+|---------------|--------------|--------|---------------------|---------|
+| `how-to-become-a-virtual-assistant.webp` | Leeloo The First | [Pexels 5408684](https://www.pexels.com/photo/a-person-writing-on-a-desk-calendar-5408684/) | 6016×4016 | Pexels License |
+| `how-to-start-freelance-writing-online.webp` | cottonbro studio | [Pexels 5052845](https://www.pexels.com/photo/person-holding-white-pen-and-white-paper-5052845/) | 6240×4160 | Pexels License |
+| `how-to-start-online-tutoring-from-home.webp` | 晓鸟 蓝 | [Pexels 36159720](https://www.pexels.com/photo/empty-classroom-with-blackboard-and-desks-36159720/) | 6048×4032 | Pexels License |
+| `how-to-become-a-freelance-proofreader.webp` | Andy Barbour | [Pexels 6684373](https://www.pexels.com/photo/a-person-marking-a-test-paper-6684373/) | 6720×4480 | Pexels License |
+| `how-to-start-a-resume-writing-side-hustle.webp` | Walls.io | [Pexels 15635234](https://www.pexels.com/photo/open-daily-planner-with-pen-15635234/) | 6000×4000 | Pexels License |
+
 Pexels License allows free commercial use; attribution is appreciated but not required. Keep download records with the project owner. Do not republish original source files in the repo.
