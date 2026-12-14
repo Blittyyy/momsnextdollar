@@ -21,6 +21,9 @@ reviewLevel: caution
 relatedArticles:
   - how-to-take-product-photos-at-home
   - how-to-ship-items-sold-from-home
+  - how-to-start-selling-on-poshmark
+  - how-to-make-money-with-usertesting
+  - how-does-prolific-work
   - flexible-side-hustles-for-moms
   - side-hustles-for-moms-with-no-money
 sources:
@@ -69,7 +72,7 @@ Work that fails those tests can still be legitimate. It simply belongs in a long
 
 These are shapes of work, not promises of pay. Each one still needs a buyer, a platform account in good standing, and time outside the nap for anything that cannot wait.
 
-**Photograph and list a few items.** If you already have clothes, books, or household goods to sell, nap time can cover sorting one small pile, taking photos in daylight near a window, and writing measurements. Save drafts if the listing is unfinished. Listing can be free, and marketplace fees often come out only when an item sells. For a low-cash start, see [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money). For a repeatable home photo setup, see [product photos at home](/sell-from-home/how-to-take-product-photos-at-home). Packing and the post-office drop usually need a separate trip, so leave those for a time when you can leave the house; [packing and shipping from home](/sell-from-home/how-to-ship-items-sold-from-home) covers that later step.
+**Photograph and list a few items.** If you already have clothes, books, or household goods to sell, nap time can cover sorting one small pile, taking photos in daylight near a window, and writing measurements. Save drafts if the listing is unfinished. Listing can be free, and marketplace fees often come out only when an item sells. [How to start selling on Poshmark](/platforms/how-to-start-selling-on-poshmark) explains one app’s fees and prepaid label. For a low-cash start, see [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money). For a repeatable home photo setup, see [product photos at home](/sell-from-home/how-to-take-product-photos-at-home). Packing and the post-office drop usually need a separate trip, so leave those for a time when you can leave the house; [packing and shipping from home](/sell-from-home/how-to-ship-items-sold-from-home) covers that later step.
 
 **Write or edit something that can stay unfinished.** Product descriptions, a client draft, captions, or a worksheet can stop mid-paragraph. Keep the file name and the next sentence obvious so the following session does not start with rereading everything. Freelance marketplaces may charge a fee on what you earn, and proposals take time that may not lead to a job. Do that searching in a block you can spare, and do the paid draft in the short window once the scope is clear.
 
@@ -81,7 +84,7 @@ These are shapes of work, not promises of pay. Each one still needs a buyer, a p
 
 ## Tasks that fight a short block
 
-Live tutoring, coaching calls, customer-support shifts, and rideshare or delivery windows all assume you will be present until the task ends. A child waking up is a normal interruption, and those jobs treat it as a missed obligation.
+Live tutoring, coaching calls, customer-support shifts, and rideshare or delivery windows all assume you will be present until the task ends. A child waking up is a normal interruption, and those jobs treat it as a missed obligation. Recorded usability tests and timed research studies usually need the same kind of uninterrupted block once you start; see [UserTesting](/platforms/how-to-make-money-with-usertesting) and [Prolific](/platforms/how-does-prolific-work) for those platform rules rather than forcing them into a nap.
 
 Same-day custom orders with a tight cutoff are also a poor fit. So is any task that asks you to stay in a chat and respond immediately.
 

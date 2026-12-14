@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: professional
 relatedArticles:
+  - how-to-become-a-pet-sitter-on-rover
   - how-to-start-a-professional-organizing-business
   - how-to-start-a-wash-and-fold-laundry-business-from-home
   - how-to-start-a-home-bakery-cottage-food-laws
@@ -89,7 +90,7 @@ Ongoing costs include gas, phone, insurance, supplies, background-check fees som
 
 1. Offer paid meet-and-greets to five neighbors or coworkers who already travel. Charge for the meet-and-greet or credit it only after a booked sit.
 2. Ask one veterinarian clinic or groomer whether you may leave cards — bring proof of insurance if they ask.
-3. Join a neighborhood app and post a clear service area, visit lengths, and that you are insured, without inventing testimonials.
+3. Join a neighborhood app and post a clear service area, visit lengths, and that you are insured, without inventing testimonials. If you prefer a marketplace profile with platform fees and approval steps, see [how to become a pet sitter on Rover](/platforms/how-to-become-a-pet-sitter-on-rover).
 4. Start with daytime drop-ins before overnight sits so you learn medication and door routines with lower overnight risk.
 5. After each successful sit, ask for a written review and one referral. Do not move conversations off a safe channel when payment details get strange; the [side hustle scam guide](/side-hustles/side-hustle-scams) covers common payment red flags.
 

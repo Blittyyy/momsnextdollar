@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: professional
 relatedArticles:
+  - how-to-start-selling-on-poshmark
   - how-to-take-product-photos-at-home
   - how-to-ship-items-sold-from-home
   - side-hustles-for-moms-with-no-money
@@ -91,7 +92,7 @@ Include the brand, the size printed on the tag, the garment type, and the condit
 
 For a bundle, state the size, the number of pieces, and the brands if they help a buyer decide. Photograph the whole group laid out, then a few pieces and the tags.
 
-Price from recent sold listings for similar items, not from the original retail price or from what other sellers are asking. Used clothing often sells below what it cost new. Check the marketplace's current fee page before you choose a price, because a low sale can leave little after the fee, the mailer, and postage. The [reselling profit calculator](/calculators/reselling-profit) can subtract the costs and fees you enter for one sale.
+Price from recent sold listings for similar items, not from the original retail price or from what other sellers are asking. Used clothing often sells below what it cost new. Check the marketplace's current fee page before you choose a price, because a low sale can leave little after the fee, the mailer, and postage. For closet selling fees and payouts on one common app, see [how to start selling on Poshmark](/platforms/how-to-start-selling-on-poshmark). The [reselling profit calculator](/calculators/reselling-profit) can subtract the costs and fees you enter for one sale.
 
 ## Choose a selling method that fits the items
 

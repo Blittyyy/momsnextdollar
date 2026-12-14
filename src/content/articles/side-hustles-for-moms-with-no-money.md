@@ -20,6 +20,9 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-to-start-selling-on-poshmark
+  - how-to-make-money-with-usertesting
+  - how-does-prolific-work
   - how-to-sell-used-baby-clothes-from-home
   - how-to-take-product-photos-at-home
   - flexible-side-hustles-for-moms
@@ -98,7 +101,7 @@ If a path requires a fee you cannot cover from cash you can spare, choose a diff
 
 Clothes that no longer fit, duplicate kitchen tools, books, and outgrown gear can be listed without buying inventory. Photograph them with a phone, describe condition honestly, and price with the marketplace fee in mind so a low sale does not leave you with almost nothing after the fee. For outgrown children's clothing, [selling used baby clothes from home](/sell-from-home/how-to-sell-used-baby-clothes-from-home) covers sorting ordinary garments from recalled or unsafe products.
 
-Poshmark provides a prepaid shipping label for the sale, which removes one upfront postage purchase. You still need a way to print the label or use a print option the platform supports, and you need packaging. Reuse a clean mailer or box you already have when the platform allows it. Confirm current shipping rules before you promise a drop-off.
+Poshmark provides a prepaid shipping label for the sale, which removes one upfront postage purchase. You still need a way to print the label or use a print option the platform supports, and you need packaging. Reuse a clean mailer or box you already have when the platform allows it. Confirm current shipping rules before you promise a drop-off. Platform signup, fee tiers, and payout options are covered in [how to start selling on Poshmark](/platforms/how-to-start-selling-on-poshmark).
 
 This path turns unused items into cash. It slows down when the sellable pile is gone. It is a starting test, and it is a limited source if you do not plan to buy more inventory. If the only open time is a short household window, [nap time side hustles](/side-hustles/side-hustles-you-can-do-during-nap-time) covers which listing steps can pause.
 
@@ -108,7 +111,7 @@ Proofreading a flyer, formatting a resume, organizing a spreadsheet, mending a h
 
 You do not need a polished brand kit to test whether anyone nearby will pay. You do need to avoid work that requires a license you do not hold, and you should check local rules before offering childcare, food, or other regulated services. The SBA notes that license and permit needs depend on the activity and the location, and fees vary.
 
-Freelance platforms can introduce you to clients you do not already know. They also take time before anyone hires you, and fees reduce the payout. If you use one, stay on the free plan until paid work exists, and skip paid boosts during the test.
+Freelance platforms can introduce you to clients you do not already know. They also take time before anyone hires you, and fees reduce the payout. If you use one, stay on the free plan until paid work exists, and skip paid boosts during the test. For paid feedback or research studies that use a device you already own, compare [UserTesting for beginners](/platforms/how-to-make-money-with-usertesting) and [how Prolific works](/platforms/how-does-prolific-work)—both still need quiet time for a live session or study, and neither guarantees daily work.
 
 ### Use free local channels first
 

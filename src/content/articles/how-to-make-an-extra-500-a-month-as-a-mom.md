@@ -22,6 +22,9 @@ reviewLevel: professional
 relatedArticles:
   - how-to-price-handmade-items
   - how-to-sell-printable-digital-downloads
+  - how-to-make-money-with-usertesting
+  - how-does-prolific-work
+  - how-to-start-selling-on-poshmark
   - flexible-side-hustles-for-moms
   - side-hustles-for-moms-with-no-money
 sources:
@@ -170,7 +173,7 @@ Licenses and permits, if they apply, are another possible cost. The SBA notes th
 
 If the first month produces a smaller contribution, use that real number as the next target. A partial result still shows the hours and costs. It is more useful than increasing inventory or ad spend to chase the original figure.
 
-You can test the same target with the [extra income goal calculator](/calculators/extra-income-goal), compare hours and rate with the [side hustle income calculator](/calculators/side-hustle-income), and check one product sale with the [reselling profit calculator](/calculators/reselling-profit). You can also compare method types in [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). Until your own records exist, treat $500 as a question to test, not as income you already have.
+You can test the same target with the [extra income goal calculator](/calculators/extra-income-goal), compare hours and rate with the [side hustle income calculator](/calculators/side-hustle-income), and check one product sale with the [reselling profit calculator](/calculators/reselling-profit). You can also compare method types in [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). Platform how-tos for [UserTesting](/platforms/how-to-make-money-with-usertesting), [Prolific](/platforms/how-does-prolific-work), and [Poshmark](/platforms/how-to-start-selling-on-poshmark) explain fees and limits without treating any app as a guaranteed path to $500. Until your own records exist, treat $500 as a question to test, not as income you already have.
 
 ## When to pause the goal
 

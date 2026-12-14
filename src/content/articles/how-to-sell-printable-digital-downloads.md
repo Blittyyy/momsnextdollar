@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: professional
 relatedArticles:
+  - how-to-open-an-etsy-shop
   - how-to-price-handmade-items
   - how-to-make-an-extra-500-a-month-as-a-mom
   - flexible-side-hustles-for-moms
@@ -108,6 +109,6 @@ Sales vary with the usefulness of the file, the listing, and the place you sell.
 
 Income from selling goods and services is taxable and should be reported. Keep records of sales, fees, and design costs. This is general information, not tax advice.
 
-If design work can be prepared in short sessions, [nap time side hustles](/side-hustles/side-hustles-you-can-do-during-nap-time) covers tasks that can pause. [Side hustles with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money) is relevant if the first test uses software and a device you already have.
+If you still need to open the shop itself, [how to open an Etsy shop](/platforms/how-to-open-an-etsy-shop) covers eligibility, the conditional set-up fee, and Etsy Payments—not the printable workflow on this page. If design work can be prepared in short sessions, [nap time side hustles](/side-hustles/side-hustles-you-can-do-during-nap-time) covers tasks that can pause. [Side hustles with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money) is relevant if the first test uses software and a device you already have.
 
 A printable download can be a practical product when the design is original, the file prints cleanly, and the license is clear. Treat each sale as income after fees, not as proof that the file will keep selling on its own.

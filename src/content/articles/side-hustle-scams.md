@@ -20,6 +20,8 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-to-make-money-with-usertesting
+  - how-does-prolific-work
   - flexible-side-hustles-for-moms
   - side-hustles-you-can-do-during-nap-time
   - side-hustles-for-moms-with-no-money
@@ -126,6 +128,6 @@ Report the scam to the FTC at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/
 
 Before you reply to a gig message, ask whether you started the search yourself, whether anyone wants payment before you can earn, whether the pay is described as large for very little work, and whether you are being rushed. One “yes” on payment, a fake check, or a deposit to unlock earnings is enough to stop.
 
-Legitimate flexible work can still be uneven, and fees on real platforms are separate from scam demands. A real marketplace fee is published on the company’s own site and is tied to a sale or a completed payment. A scam fee is the price of being allowed to start, or the price of withdrawing money the app only appears to hold. After an offer checks out, the [reselling profit calculator](/calculators/reselling-profit) can estimate what a real sale keeps after the fees you enter.
+Legitimate flexible work can still be uneven, and fees on real platforms are separate from scam demands. A real marketplace fee is published on the company’s own site and is tied to a sale or a completed payment. A scam fee is the price of being allowed to start, or the price of withdrawing money the app only appears to hold. After an offer checks out against official Help pages—such as [UserTesting](/platforms/how-to-make-money-with-usertesting) or [Prolific](/platforms/how-does-prolific-work)—the [reselling profit calculator](/calculators/reselling-profit) can estimate what a real sale keeps after the fees you enter.
 
 For choosing work that fits your time and budget, see [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms). If cash is tight, [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money) covers why a first test should not start with a paid kit. If an offer cannot survive a pause, a search, and a conversation with someone you trust, leave it alone.

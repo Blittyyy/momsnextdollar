@@ -25,6 +25,9 @@ relatedArticles:
   - how-to-price-handmade-items
   - how-to-make-an-extra-500-a-month-as-a-mom
   - how-to-start-a-pet-sitting-business-from-home
+  - how-to-become-a-pet-sitter-on-rover
+  - how-to-start-selling-on-poshmark
+  - how-to-open-an-etsy-shop
   - how-to-start-a-home-bakery-cottage-food-laws
 sources:
   - title: "Self-employment tax (Social Security and Medicare taxes)"
@@ -98,7 +101,7 @@ The groups below describe the shape of the work. They are not rankings, and none
 
 ### Short, interruptible blocks and little upfront cash
 
-Selling items you already own fits here when the work can stop between photos, listings, and messages. On Poshmark in the U.S., listing is free, and the seller fee comes out of a completed sale: $2.95 on sales under $15, and 20 percent of the listing price on sales of $15 or more. You still spend time measuring, photographing, answering questions, and packing. Unsold items stay unsold, so closet space and patience are part of the cost. If the usable window is a nap, see [side hustles you can do during nap time](/side-hustles/side-hustles-you-can-do-during-nap-time). If new spending has to stay near zero, see [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money).
+Selling items you already own fits here when the work can stop between photos, listings, and messages. On Poshmark in the U.S., listing is free, and the seller fee comes out of a completed sale: $2.95 on sales under $15, and 20 percent of the listing price on sales of $15 or more. You still spend time measuring, photographing, answering questions, and packing. Unsold items stay unsold, so closet space and patience are part of the cost. See [how to start selling on Poshmark](/platforms/how-to-start-selling-on-poshmark) for verification and payout details. If the usable window is a nap, see [side hustles you can do during nap time](/side-hustles/side-hustles-you-can-do-during-nap-time). If new spending has to stay near zero, see [side hustles for moms with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money).
 
 Light admin for your own household records, such as organizing receipts you already have, is preparation rather than income. Paid bookkeeping for someone else is different work. It usually needs accuracy, confidentiality, and a client who expects a finished file by a date.
 
@@ -112,13 +115,13 @@ Live tutoring can pay for focused time, and it asks for a quiet slot that will n
 
 ### Product work with materials and fees
 
-Handmade or resale goods can become a small selling routine, with costs that show up before profit. Etsy charges $0.20 to list an item, and listings expire after four months unless renewed. When an item sells, the transaction fee is 6.5 percent of the displayed price plus shipping and gift wrapping. For U.S. bank accounts, Etsy Payments processing is 3 percent plus $0.25. A shop set-up fee may also apply, depending on what Etsy shows during onboarding.
+Handmade or resale goods can become a small selling routine, with costs that show up before profit. Etsy charges $0.20 to list an item, and listings expire after four months unless renewed. When an item sells, the transaction fee is 6.5 percent of the displayed price plus shipping and gift wrapping. For U.S. bank accounts, Etsy Payments processing is 3 percent plus $0.25. A shop set-up fee may also apply, depending on what Etsy shows during onboarding. [How to open an Etsy shop](/platforms/how-to-open-an-etsy-shop) covers eligibility, identity checks, and that conditional set-up fee.
 
 Materials, packaging, and postage sit on top of those fees. A product that looks inexpensive to make can still lose money if the selling price was set before fees and shipping were counted. Read the current fee pages before you price a batch, because marketplace rates change. [How to price handmade items](/sell-from-home/how-to-price-handmade-items) walks through materials, labor, overhead, packaging, and fees, and keeps pay for making time separate from profit.
 
 ### Local work tied to a place and a clock
 
-Pet sitting, occasional childcare for another family, errand help, and weekend market selling can use skills you already have. They also depend on transportation, local rules, and someone else’s schedule. Childcare and pet care may require checks, insurance, or a license where you live. Confirm that before you advertise. [How to start a pet sitting business from home](/home-businesses/how-to-start-a-pet-sitting-business-from-home) covers visit care versus boarding, insurance questions, and booking the first clients.
+Pet sitting, occasional childcare for another family, errand help, and weekend market selling can use skills you already have. They also depend on transportation, local rules, and someone else’s schedule. Childcare and pet care may require checks, insurance, or a license where you live. Confirm that before you advertise. [How to start a pet sitting business from home](/home-businesses/how-to-start-a-pet-sitting-business-from-home) covers visit care versus boarding, insurance questions, and booking the first clients. For marketplace signup and Rover’s standard provider fee, see [how to become a pet sitter on Rover](/platforms/how-to-become-a-pet-sitter-on-rover).
 
 Market selling adds booth fees, inventory, weather, and a block of hours you cannot leave early without packing up. It can suit a household that already has weekend coverage. It is a harder fit when coverage is uncertain.
 
