@@ -4,7 +4,7 @@
  */
 export const SITE_NAME = "Mom's Next Dollar";
 export const SITE_TAGLINE = 'Real ways for moms to earn extra income.';
-export const SITE_URL = 'https://momsnextdollar.com';
+export const SITE_URL = 'https://www.momsnextdollar.com';
 export const SITE_DESCRIPTION =
   'Researched, practical guidance for moms seeking legitimate, flexible ways to earn extra income through side hustles, online work, selling from home, and small home businesses.';
 

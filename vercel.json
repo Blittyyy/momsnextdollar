@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "momsnextdollar.vercel.app" }],
+      "destination": "https://www.momsnextdollar.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "momsnextdollar.com" }],
+      "destination": "https://www.momsnextdollar.com/:path*",
+      "permanent": true
+    }
+  ]
+}

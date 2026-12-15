@@ -46,7 +46,7 @@ User-agent: *
 Allow: /
 Disallow: /*?q=
 
-Sitemap: https://momsnextdollar.com/sitemap-index.xml
+Sitemap: https://www.momsnextdollar.com/sitemap-index.xml
 ```
 
 ---

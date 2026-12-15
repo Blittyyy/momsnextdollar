@@ -2,7 +2,7 @@
 
 SEO content site for moms seeking legitimate, flexible ways to earn extra income. Built on the Astro SEO site starter architecture documented in `docs/site-factory/`.
 
-**Site:** https://momsnextdollar.com  
+**Site:** https://www.momsnextdollar.com  
 **Tagline:** Real ways for moms to earn extra income.
 
 ## Quick start
@@ -76,7 +76,8 @@ npm run validate
 
 1. Import the repo in Vercel (Astro preset) or another static host.
 2. Confirm production domain matches `SITE_URL` in `src/config/site.ts`.
-3. Deploy, verify Search Console, submit `https://momsnextdollar.com/sitemap-index.xml`.
+3. Deploy, verify Search Console, submit `https://www.momsnextdollar.com/sitemap-index.xml`.
+4. Confirm `momsnextdollar.vercel.app` redirects to the www primary (see `vercel.json`).
 
 Vercel Analytics is wired in `BaseLayout.astro`. Document changes in Privacy if analytics setup changes.
 

@@ -9,7 +9,7 @@ Filled brief for **Mom's Next Dollar**.
 | Field | Value |
 |-------|-------|
 | Site name `[SITE_NAME]` | Mom's Next Dollar |
-| Domain `[DOMAIN]` | https://momsnextdollar.com |
+| Domain `[DOMAIN]` | https://www.momsnextdollar.com |
 | Tagline | Real ways for moms to earn extra income. |
 | One-sentence positioning | Researched, practical guidance for moms seeking legitimate, flexible ways to earn extra income. |
 
