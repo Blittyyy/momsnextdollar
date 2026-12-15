@@ -52,4 +52,14 @@ All delivery files are 1200×800 WebP at quality 92, resized with cover crop fro
 | `how-much-to-charge-for-professional-organizing.webp` | kaboompics | [Pexels 8545830](https://www.pexels.com/photo/a-woman-in-pink-blouse-checking-the-books-on-the-white-shelf-8545830/) | 4480×6720 | Pexels License |
 | `how-much-to-charge-for-pet-sitting.webp` | Lucie Liz | [Pexels 20092332](https://www.pexels.com/photo/woman-sitting-with-dog-at-home-office-20092332/) | 5500×3357 | Pexels License |
 
+## Sell-from-home ops cluster (processed 2026-12-14)
+
+| Delivery file | Photographer | Source | Original dimensions | License |
+|---------------|--------------|--------|---------------------|---------|
+| `where-to-sell-used-childrens-toys.webp` | cottonbro studio | [Pexels 3661454](https://www.pexels.com/photo/children-sitting-down-on-the-floor-playing-with-lego-blocks-3661454/) | 6000×4000 | Pexels License |
+| `how-to-sell-at-your-first-craft-fair.webp` | Anderson Martins | [Pexels 34690217](https://www.pexels.com/photo/craft-market-stall-with-handmade-dolls-and-textiles-34690217/) | 4160×6240 | Pexels License |
+| `how-to-package-digital-downloads-for-customers.webp` | kaboompics | [Pexels 5238252](https://www.pexels.com/photo/hand-inserting-wooden-usb-flash-drive-in-a-laptop-5238252/) | 6720×4480 | Pexels License |
+| `how-much-to-charge-for-clothing-alterations.webp` | Pavel Danilyuk | [Pexels 6461195](https://www.pexels.com/photo/a-woman-standing-in-front-of-the-sewing-machines-6461195/) | 5429×3624 | Pexels License |
+| `how-to-sell-at-a-kids-consignment-sale.webp` | Sarah Chai | [Pexels 7282421](https://www.pexels.com/photo/woman-folding-baby-clothes-near-laptop-7282421/) | 6000×4000 | Pexels License |
+
 Pexels License allows free commercial use; attribution is appreciated but not required. Keep download records with the project owner. Do not republish original source files in the repo.

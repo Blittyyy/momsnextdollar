@@ -24,6 +24,8 @@ relatedArticles:
   - how-to-start-selling-on-poshmark
   - how-to-price-handmade-items
   - how-to-sell-printable-digital-downloads
+  - how-to-package-digital-downloads-for-customers
+  - how-to-sell-at-your-first-craft-fair
   - how-to-take-product-photos-at-home
   - how-to-ship-items-sold-from-home
 sources:
@@ -91,7 +93,7 @@ Deposit minimums and deposit fees apply in some Etsy Payments countries; U.S. se
 
 **Can pause:** drafting titles and tags, editing photos, updating inventory counts. Photo setup tips sit in [product photos at home](/sell-from-home/how-to-take-product-photos-at-home).
 
-**Needs protected time:** making physical products with tools you cannot leave running, packing orders to ship-by dates, and post-office runs. Shipping steps are covered in [packing and shipping from home](/sell-from-home/how-to-ship-items-sold-from-home). Digital files still need support time even without postage; see [selling printable digital downloads](/make-money-online/how-to-sell-printable-digital-downloads) rather than restating file rules here.
+**Needs protected time:** making physical products with tools you cannot leave running, packing orders to ship-by dates, and post-office runs. Shipping steps are covered in [packing and shipping from home](/sell-from-home/how-to-ship-items-sold-from-home). Digital files still need support time even without postage; see [selling printable digital downloads](/make-money-online/how-to-sell-printable-digital-downloads) and [how to package digital downloads for customers](/make-money-online/how-to-package-digital-downloads-for-customers) rather than restating file rules here.
 
 Etsy is a weak fit if you only have unpredictable five-minute windows and also promise custom work with same-day deadlines.
 

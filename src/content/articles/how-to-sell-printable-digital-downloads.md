@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: professional
 relatedArticles:
+  - how-to-package-digital-downloads-for-customers
   - how-to-open-an-etsy-shop
   - how-to-price-handmade-items
   - how-to-make-an-extra-500-a-month-as-a-mom
@@ -81,7 +82,7 @@ Avoid characters, logos, and brand artwork you do not have permission to use. A 
 
 Use a format buyers can open without special software when possible. PDF is a common choice for a fixed layout. PNG or JPG can work for a single image. A ZIP file can hold several pages if the listing explains what is inside.
 
-On Etsy, an instant download can include up to five files, and each file can be up to 20 MB. Digital listings there cannot use variations, so different sizes need clearly named files or separate listings. Check the current limits of the platform you use.
+On Etsy, an instant download can include up to five files, and each file can be up to 20 MB. Digital listings there cannot use variations, so different sizes need clearly named files or separate listings. Check the current limits of the platform you use. For folder structure, file naming, Start Here instructions, and ZIP troubleshooting, see [how to package digital downloads for customers](/make-money-online/how-to-package-digital-downloads-for-customers).
 
 Include the page size, such as US Letter or A4, and say whether the file is editable. State that the purchase is a digital file and that nothing physical will be shipped.
 

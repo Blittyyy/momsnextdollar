@@ -20,6 +20,8 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: professional
 relatedArticles:
+  - where-to-sell-used-childrens-toys
+  - how-to-sell-at-a-kids-consignment-sale
   - how-to-start-selling-on-poshmark
   - how-to-take-product-photos-at-home
   - how-to-ship-items-sold-from-home
@@ -98,7 +100,7 @@ Price from recent sold listings for similar items, not from the original retail 
 
 Local pickup can suit a large bag of basics when shipping would cost more than the clothes are worth. Keep messages on the platform, confirm payment before handing anything over, and meet in a public place if the sale is in person. The [side hustle scam guide](/side-hustles/side-hustle-scams) covers payment requests and off-platform pressure that do not belong in a normal sale.
 
-Shipped sales need packaging, a label, and time to drop the parcel off. Platform shipping rules differ, so read the current instructions for the place you list. [How to pack and ship items sold from home](/sell-from-home/how-to-ship-items-sold-from-home) covers packing, weight, and labels without relying on postage prices that change. If you are starting with items already in the house, [side hustles with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money) covers keeping that first test small.
+Shipped sales need packaging, a label, and time to drop the parcel off. Platform shipping rules differ, so read the current instructions for the place you list. [How to pack and ship items sold from home](/sell-from-home/how-to-ship-items-sold-from-home) covers packing, weight, and labels without relying on postage prices that change. If the same clear-out includes toys or play sets, [where to sell used children’s toys](/sell-from-home/where-to-sell-used-childrens-toys) compares local pickup, Mercari, eBay, and store buyback with recall checks. For a seasonal tagged event instead of year-round listings, see [how to sell at a kids consignment sale](/sell-from-home/how-to-sell-at-a-kids-consignment-sale). If you are starting with items already in the house, [side hustles with little or no startup money](/side-hustles/side-hustles-for-moms-with-no-money) covers keeping that first test small.
 
 ## Keep records and know the limits
 

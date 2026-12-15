@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-to-sell-at-your-first-craft-fair
   - how-to-open-an-etsy-shop
   - how-to-take-product-photos-at-home
   - how-to-ship-items-sold-from-home
@@ -114,4 +115,4 @@ Shipping charged to the buyer can change the fee base. If postage you pay is hig
 
 For a monthly target built from product sales, [how to make an extra $500 a month as a mom](/side-hustles/how-to-make-an-extra-500-a-month-as-a-mom) shows how contribution per sale affects the number of orders. The [extra income goal calculator](/calculators/extra-income-goal) can estimate hours for a profit target after you know what one sale leaves. After the price is set, [product photos at home](/sell-from-home/how-to-take-product-photos-at-home) and [packing and shipping from home](/sell-from-home/how-to-ship-items-sold-from-home) cover the listing and fulfillment steps that still take time. Product work that needs materials and fees is also compared with other options in [flexible side hustles for moms](/side-hustles/flexible-side-hustles-for-moms).
 
-Handmade pricing is limited by time, unsold inventory, and fee changes. Recheck the fee page when a platform updates its rates, and reprice when material costs change. A price that covers one finished item is the starting point for deciding whether the work is worth repeating. Shop setup, identity checks, and the conditional Etsy set-up fee live in [how to open an Etsy shop](/platforms/how-to-open-an-etsy-shop), not in this pricing formula.
+Handmade pricing is limited by time, unsold inventory, and fee changes. Recheck the fee page when a platform updates its rates, and reprice when material costs change. A price that covers one finished item is the starting point for deciding whether the work is worth repeating. When you take those prices to an in-person booth, [how to sell at your first craft fair](/sell-from-home/how-to-sell-at-your-first-craft-fair) covers booth-fee break-even, payments, and permit checks. Shop setup, identity checks, and the conditional Etsy set-up fee live in [how to open an Etsy shop](/platforms/how-to-open-an-etsy-shop), not in this pricing formula.

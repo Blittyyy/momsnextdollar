@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-much-to-charge-for-clothing-alterations
   - how-to-price-handmade-items
   - how-to-start-a-wash-and-fold-laundry-business-from-home
   - how-to-start-a-professional-organizing-business
@@ -77,7 +78,7 @@ Ongoing expenses include thread, needles, machine maintenance, electricity, book
 
 ## Build a price list from timed jobs
 
-Time a pant hem, a skirt hem, and a standard zipper including pressing and tagging. Choose a target hourly return, convert each task to a menu price, and add rush fees. [How to price handmade items](/sell-from-home/how-to-price-handmade-items) walks through materials-plus-time thinking for home product work; alterations usually price by task, but the same “do not forget your hours” rule applies. The [side hustle income calculator](/calculators/side-hustle-income) and [extra income goal calculator](/calculators/extra-income-goal) help you test weekly capacity and monthly targets before taxes.
+Time a pant hem, a skirt hem, and a standard zipper including pressing and tagging. Choose a target hourly return, convert each task to a menu price, and add rush fees. For worked menu math, sourced advertised shop rates, and labor-versus-profit distinctions, see [how much to charge for clothing alterations](/home-businesses/how-much-to-charge-for-clothing-alterations). [How to price handmade items](/sell-from-home/how-to-price-handmade-items) walks through materials-plus-time thinking for home product work; alterations usually price by task, but the same “do not forget your hours” rule applies. The [side hustle income calculator](/calculators/side-hustle-income) and [extra income goal calculator](/calculators/extra-income-goal) help you test weekly capacity and monthly targets before taxes.
 
 ## How to find the first few customers
 
