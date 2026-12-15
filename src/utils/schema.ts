@@ -40,9 +40,7 @@ export function categoryHubSchema(category: ArticleCategory, path: string) {
 export function articleSchema(article: ArticleEntry) {
   const url = absoluteUrl(articlePath(article));
   const category = categoryMeta[article.data.category];
-  const image = article.data.featuredImage
-    ? absoluteUrl(article.data.featuredImage)
-    : undefined;
+  const image = absoluteUrl(`/images/og/${article.id}.jpg`);
 
   return {
     '@context': 'https://schema.org',

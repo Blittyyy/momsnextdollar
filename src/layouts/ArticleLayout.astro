@@ -42,9 +42,9 @@ const related = await getRelatedArticles(article, { includeDrafts: previewingDra
 const faq = getValidFaq(article);
 const review = getReviewCallout(article.data.reviewLevel);
 const noindex = article.data.draft || article.data.noindex;
-const ogImage = article.data.featuredImage
-  ? absoluteUrl(article.data.featuredImage)
-  : undefined;
+/** Prefer JPG OG crops (1200×630) for social network compatibility. */
+const ogImagePath = `/images/og/${article.id}.jpg`;
+const ogImage = absoluteUrl(ogImagePath);
 
 const previewPool = previewingDraft
   ? (await getDraftPreviewArticles()).filter((entry) => entry.id !== article.id)

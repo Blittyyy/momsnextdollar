@@ -92,6 +92,9 @@ Audits should produce written findings with URLs and file paths. Prefer reposito
 - Image alts
 - Form labels and error association
 - aria-live on dynamic results
+- Contrast (small/muted text), reduced-motion, touch targets, overflow across mobile widths
+
+For a full visual/a11y polish pass with Impeccable detect, Taste Skill (anti-slop lens), and Playwright screenshots, follow [`design-audit-workflow.md`](./design-audit-workflow.md).
 
 ### 9. PageSpeed testing
 

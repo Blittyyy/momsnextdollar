@@ -102,15 +102,15 @@ Franchise marketing may quote “average seller checks.” Those are **not** you
 
 ## Tagging checklist
 
-- [ ] Consignor number correct on every tag  
-- [ ] Category, size, and season match the event’s dropdowns  
-- [ ] Price in allowed increments (many JBF guides require **$0.50** steps)  
-- [ ] “Reduce” / half-price day choice set intentionally  
-- [ ] “Donate if unsold” choice matches what you want  
-- [ ] Clothing tags attached at the seam or label (not through the middle of the fabric)  
-- [ ] Shoes / sets zip-tied or bagged so pieces cannot separate  
-- [ ] Toys and puzzles **complete**; batteries tested if electronic  
-- [ ] No stains, odors, broken zippers, or missing snaps on “Sell” piles  
+- Consignor number correct on every tag  
+- Category, size, and season match the event’s dropdowns  
+- Price in allowed increments (many JBF guides require **$0.50** steps)  
+- “Reduce” / half-price day choice set intentionally  
+- “Donate if unsold” choice matches what you want  
+- Clothing tags attached at the seam or label (not through the middle of the fabric)  
+- Shoes / sets zip-tied or bagged so pieces cannot separate  
+- Toys and puzzles **complete**; batteries tested if electronic  
+- No stains, odors, broken zippers, or missing snaps on “Sell” piles  
 
 Event PDFs often summarize quality as clean, complete, current (and compliant with safety rules). When an item fails, toss or recycle—do not hope a shopper misses the flaw.
 

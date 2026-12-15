@@ -1,6 +1,6 @@
 ---
 import { buildTitle, absoluteUrl } from '../utils/seo';
-import { DEFAULT_OG_IMAGE } from '../config/site';
+import { DEFAULT_OG_IMAGE, OG_IMAGE_HEIGHT, OG_IMAGE_WIDTH, SITE_NAME } from '../config/site';
 
 interface Props {
   title: string;
@@ -37,10 +37,15 @@ const robots = noindex ? (robotsFollow ? 'noindex, follow' : 'noindex, nofollow'
 {robots && <meta name="robots" content={robots} />}
 
 <meta property="og:type" content={type} />
+<meta property="og:site_name" content={SITE_NAME} />
+<meta property="og:locale" content="en_US" />
 <meta property="og:title" content={pageTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={image} />
+<meta property="og:image:width" content={String(OG_IMAGE_WIDTH)} />
+<meta property="og:image:height" content={String(OG_IMAGE_HEIGHT)} />
+<meta property="og:image:alt" content={SITE_NAME} />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={pageTitle} />

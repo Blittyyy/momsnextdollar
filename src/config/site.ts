@@ -11,12 +11,8 @@ export const SITE_DESCRIPTION =
 /** Default byline for articles and About page. */
 export const SITE_AUTHOR = "Mom's Next Dollar Editorial Team";
 
-/**
- * Contact email — replace with a monitored inbox before launch.
- * Keep the placeholder token until a real address is ready so public pages
- * can hide it (see `isContactEmailConfigured`).
- */
-export const CONTACT_EMAIL = '[CONTACT_EMAIL_REQUIRES_REVIEW]';
+/** Monitored contact inbox shown on the Contact page (and Privacy when configured). */
+export const CONTACT_EMAIL = 'blittywb@gmail.com';
 
 /** True only when CONTACT_EMAIL is a real address (not the pre-launch token). */
 export const isContactEmailConfigured =
@@ -25,9 +21,11 @@ export const isContactEmailConfigured =
   !CONTACT_EMAIL.startsWith('[') &&
   CONTACT_EMAIL.includes('@');
 
-/** Fallback social / Open Graph image (absolute URL). */
-export const DEFAULT_OG_IMAGE_PATH = '/og-default.svg';
+/** Fallback social / Open Graph image (absolute URL). JPG for network compatibility. */
+export const DEFAULT_OG_IMAGE_PATH = '/og-default.jpg';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}${DEFAULT_OG_IMAGE_PATH}`;
+export const OG_IMAGE_WIDTH = 1200;
+export const OG_IMAGE_HEIGHT = 630;
 
 /** Organization metadata for JSON-LD (keep factual; no invented credentials). */
 export const ORGANIZATION = {

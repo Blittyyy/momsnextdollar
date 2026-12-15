@@ -49,9 +49,11 @@ Schema rule (`src/content.config.ts`): if `featuredImage` is set, `featuredImage
 
 ## Social metadata
 
-- `ArticleLayout` passes absolute featured image URL into OG/Twitter via `SeoHead`
-- BlogPosting `image` set in `articleSchema` when featured image exists
-- Fallback: `DEFAULT_OG_IMAGE` from `src/config/site.ts`
+- Prefer **1200×630 JPG** Open Graph crops for network compatibility (not WebP/SVG alone)
+- Site default: `public/og-default.jpg` (`DEFAULT_OG_IMAGE` in `src/config/site.ts`)
+- Articles: `public/images/og/{slug}.jpg` — `ArticleLayout` and `articleSchema` point here
+- Regenerate with `node scripts/generate-og-images.mjs` (cover-crops licensed featured photos / homepage hero)
+- `SeoHead` emits `og:site_name`, `og:locale`, `og:image:width` / `height` / `alt`
 
 ---
 

@@ -69,7 +69,8 @@
 
   --color-ink: #302d2e;
   --color-ink-muted: #5c5758;
-  --color-ink-subtle: #7a7476;
+  /* Dark enough for AA on sand/blush (~5:1); accent stays decorative */
+  --color-ink-subtle: #706b6d;
   --color-surface: #ffffff;
   --color-surface-raised: #ffffff;
   --color-sand: #fcf9f5;
@@ -93,6 +94,20 @@
     scroll-behavior: smooth;
   }
 
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
   body {
     @apply bg-surface text-ink font-sans antialiased;
   }
@@ -100,6 +115,11 @@
   :focus-visible {
     outline: 2px solid var(--color-brand);
     outline-offset: 2px;
+  }
+
+  ::placeholder {
+    color: var(--color-ink-muted);
+    opacity: 1;
   }
 
   a {
@@ -117,11 +137,11 @@
   }
 
   .section-heading {
-    @apply font-body text-[1.75rem] font-semibold tracking-tight text-brand sm:text-[2rem];
+    @apply font-body text-[1.75rem] font-semibold tracking-tight text-brand text-balance sm:text-[2rem];
   }
 
   .section-lede {
-    @apply mt-3 max-w-2xl font-body text-lg leading-relaxed text-ink-muted;
+    @apply mt-3 max-w-[38rem] font-body text-lg leading-relaxed text-ink-muted;
   }
 
   .prose-site {
@@ -150,11 +170,11 @@
   }
 
   .prose-article :where(h2) {
-    @apply mt-12 scroll-mt-28 font-display text-[1.5rem] font-semibold tracking-tight text-ink;
+    @apply mt-12 scroll-mt-28 font-display text-[1.5rem] font-semibold tracking-tight text-ink text-balance;
   }
 
   .prose-article :where(h3) {
-    @apply mt-8 scroll-mt-28 font-display text-[1.25rem] font-semibold text-ink;
+    @apply mt-8 scroll-mt-28 font-display text-[1.25rem] font-semibold text-ink text-balance;
   }
 
   .prose-article :where(p) {

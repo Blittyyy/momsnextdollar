@@ -83,9 +83,10 @@ Historical notes that mention TubWise describe the origin pattern. Prefer live p
 | [`calculator-system.md`](./calculator-system.md) | Tools / utilities |
 | [`image-system.md`](./image-system.md) | Featured images and social |
 | [`design-system.md`](./design-system.md) | Visual tokens |
+| [`design-audit-workflow.md`](./design-audit-workflow.md) | Impeccable + Taste + Playwright visual/a11y polish |
 | [`quality-gates.md`](./quality-gates.md) | Pre-publish / pre-launch checks |
 | [`launch-checklist.md`](./launch-checklist.md) | Phased go-live |
-| [`audit-playbook.md`](./audit-playbook.md) | Recurring audits |
+| [`audit-playbook.md`](./audit-playbook.md) | Recurring SEO/content/technical audits |
 | [`cursor-command-inventory.md`](./cursor-command-inventory.md) | Cursor workflows |
 | [`new-site-setup-template.md`](./new-site-setup-template.md) | Niche brief |
 | [`lessons-learned.md`](./lessons-learned.md) | Failure modes to avoid |

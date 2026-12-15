@@ -66,24 +66,24 @@ Online shop setup stays in [how to open an Etsy shop](/platforms/how-to-open-an-
 
 **Before you pay the booth fee**
 
-- [ ] Confirm the organizer is real (past event photos, other vendors you can message)
-- [ ] Note booth size, indoor/outdoor, tent/table provided or not, load-in time, rain policy, refund rules
-- [ ] Ask whether the fair requires a seller’s permit, insurance certificate, or fire-retardant tent tags
-- [ ] Calculate break-even (below) before you commit
+- Confirm the organizer is real (past event photos, other vendors you can message)
+- Note booth size, indoor/outdoor, tent/table provided or not, load-in time, rain policy, refund rules
+- Ask whether the fair requires a seller’s permit, insurance certificate, or fire-retardant tent tags
+- Calculate break-even (below) before you commit
 
 **Two weeks out**
 
-- [ ] Finish enough inventory for the show length (plus a few impulse items under ~$10–$15 if your margins allow)
-- [ ] Print price tags for every piece; include your name or shop name
-- [ ] Build the booth once at home; photograph the finished layout
-- [ ] Pack bags, tissue, business cards or a QR to your shop, phone charger, cash float, card reader, pens, tape, scissors, snacks, water
+- Finish enough inventory for the show length (plus a few impulse items under ~$10–$15 if your margins allow)
+- Print price tags for every piece; include your name or shop name
+- Build the booth once at home; photograph the finished layout
+- Pack bags, tissue, business cards or a QR to your shop, phone charger, cash float, card reader, pens, tape, scissors, snacks, water
 
 **Show morning**
 
-- [ ] Arrive for load-in with time to spare
-- [ ] Hang a readable banner or table sign
-- [ ] Test the card reader on Wi‑Fi or phone hotspot before doors open
-- [ ] Keep a simple tally sheet: item, price, cash vs card
+- Arrive for load-in with time to spare
+- Hang a readable banner or table sign
+- Test the card reader on Wi‑Fi or phone hotspot before doors open
+- Keep a simple tally sheet: item, price, cash vs card
 
 ## Booth-fee break-even (illustrative)
 

@@ -63,3 +63,7 @@ All delivery files are 1200×800 WebP at quality 92, resized with cover crop fro
 | `how-to-sell-at-a-kids-consignment-sale.webp` | Sarah Chai | [Pexels 7282421](https://www.pexels.com/photo/woman-folding-baby-clothes-near-laptop-7282421/) | 6000×4000 | Pexels License |
 
 Pexels License allows free commercial use; attribution is appreciated but not required. Keep download records with the project owner. Do not republish original source files in the repo.
+
+## Open Graph crops (processed 2026-12-14)
+
+Social preview JPGs are 1200�630 cover crops (quality 82) derived from the same licensed featured photographs above (and the homepage hero for `/og-default.jpg`). Files live under `public/images/og/{slug}.jpg` and `public/og-default.jpg`. Regenerated with `node scripts/generate-og-images.mjs`.
