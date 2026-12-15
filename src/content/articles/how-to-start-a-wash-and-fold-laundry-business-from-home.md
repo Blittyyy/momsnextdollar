@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-much-to-charge-for-wash-and-fold-laundry
   - how-to-start-a-pet-sitting-business-from-home
   - how-to-start-a-home-alterations-business
   - how-to-start-a-professional-organizing-business
@@ -89,7 +90,7 @@ Ongoing expenses include detergent, bags, utilities or vend fees, mileage, insur
 
 ## Pricing from timed loads
 
-Weigh a 15-pound test bag and time it from intake through delivery. Divide your target hourly return by pounds processed per hour, then add supplies and mileage. Publish a per-pound rate **and** a minimum order. Specialty items (comforters, pet bedding) need separate flat fees if you accept them at all.
+Weigh a 15-pound test bag and time it from intake through delivery. Divide your target hourly return by pounds processed per hour, then add supplies and mileage. Publish a per-pound rate **and** a minimum order. Specialty items (comforters, pet bedding) need separate flat fees if you accept them at all. For worked formulas, margin vs markup, and sourced advertised competitor menus, see [how much to charge for wash-and-fold laundry](/home-businesses/how-much-to-charge-for-wash-and-fold-laundry).
 
 Use the [side hustle income calculator](/calculators/side-hustle-income) to model weekly hours and expenses before taxes, and the [extra income goal calculator](/calculators/extra-income-goal) to see how many route hours a month match a profit target. For packing discipline when you also ship products, [how to pack and ship items sold from home](/sell-from-home/how-to-ship-items-sold-from-home) is about parcels, but the same labeling-and-separation habit prevents mixed orders.
 

@@ -42,4 +42,14 @@ All delivery files are 1200×800 WebP at quality 92, resized with cover crop fro
 | `side-hustles-after-kids-go-to-bed.webp` | Ron Lach | [Pexels 7983362](https://www.pexels.com/photo/a-woman-sitting-at-the-table-with-a-laptop-and-documents-7983362/) | 6720×4480 | Pexels License |
 | `how-to-keep-track-of-side-hustle-income-and-expenses.webp` | kaboompics | [Pexels 7680736](https://www.pexels.com/photo/person-holding-receipts-and-using-a-calculator-7680736/) | 6720×4480 | Pexels License |
 
+## Pricing & profitability cluster (processed 2026-12-14)
+
+| Delivery file | Photographer | Source | Original dimensions | License |
+|---------------|--------------|--------|---------------------|---------|
+| `how-much-to-charge-for-wash-and-fold-laundry.webp` | kaboompics | [Pexels 5717898](https://www.pexels.com/photo/a-person-in-white-long-sleeves-folding-clothes-5717898/) | 6438×4292 | Pexels License |
+| `how-much-to-charge-as-a-virtual-assistant.webp` | kaboompics | [Pexels 7679598](https://www.pexels.com/photo/a-woman-reaching-for-a-folder-above-her-desk-7679598/) | 6720×4480 | Pexels License |
+| `how-to-price-homemade-baked-goods.webp` | ROMAN ODINTSOV | [Pexels 5847092](https://www.pexels.com/photo/raw-chocolate-chip-cookies-on-a-baking-tray-5847092/) | 5616×3744 | Pexels License |
+| `how-much-to-charge-for-professional-organizing.webp` | kaboompics | [Pexels 8545830](https://www.pexels.com/photo/a-woman-in-pink-blouse-checking-the-books-on-the-white-shelf-8545830/) | 4480×6720 | Pexels License |
+| `how-much-to-charge-for-pet-sitting.webp` | Lucie Liz | [Pexels 20092332](https://www.pexels.com/photo/woman-sitting-with-dog-at-home-office-20092332/) | 5500×3357 | Pexels License |
+
 Pexels License allows free commercial use; attribution is appreciated but not required. Keep download records with the project owner. Do not republish original source files in the repo.

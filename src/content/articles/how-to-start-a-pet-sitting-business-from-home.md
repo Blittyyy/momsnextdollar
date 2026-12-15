@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: professional
 relatedArticles:
+  - how-much-to-charge-for-pet-sitting
   - how-to-become-a-pet-sitter-on-rover
   - how-to-start-a-professional-organizing-business
   - how-to-start-a-wash-and-fold-laundry-business-from-home
@@ -82,7 +83,7 @@ Choose visit care first if you want fewer facility hurdles. If you later want bo
 
 ## Pricing and ongoing expenses
 
-Price by visit length, not by “love of animals.” Time a trial route: drive, unlock, care, notes, lock up, and drive home. Add unpaid admin time for booking and client updates. The [side hustle income calculator](/calculators/side-hustle-income) and [extra income goal calculator](/calculators/extra-income-goal) help you test whether your available hours can support a monthly profit target before taxes.
+Price by visit length, not by “love of animals.” Time a trial route: drive, unlock, care, notes, lock up, and drive home. Add unpaid admin time for booking and client updates. For door-to-door formulas, Rover fee gross-up, and sourced advertised drop-in menus, see [how much to charge for pet sitting](/home-businesses/how-much-to-charge-for-pet-sitting). The [side hustle income calculator](/calculators/side-hustle-income) and [extra income goal calculator](/calculators/extra-income-goal) help you test whether your available hours can support a monthly profit target before taxes.
 
 Ongoing costs include gas, phone, insurance, supplies, background-check fees some clients request, and self-employment tax set-asides. Holiday weeks may be busy; school breaks and summer travel create demand spikes that still need backup coverage when you are sick.
 

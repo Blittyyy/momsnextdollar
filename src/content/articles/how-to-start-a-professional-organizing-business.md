@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-much-to-charge-for-professional-organizing
   - how-to-start-a-home-bakery-cottage-food-laws
   - how-to-start-a-home-alterations-business
   - how-to-start-a-pet-sitting-business-from-home
@@ -74,7 +75,7 @@ Ongoing expenses include fuel, parking, insurance, labels, website or software f
 
 ## Pricing that protects your calendar
 
-Charge for a minimum session, not for “stopping by.” Track real job time on your first three clients, including shopping runs and donation drop-offs. Convert that into an hourly target with the [side hustle income calculator](/calculators/side-hustle-income), then publish packages (for example, a three-hour closet reset) so clients know the commitment. The [extra income goal calculator](/calculators/extra-income-goal) helps you see how many paid sessions a month match a profit goal before taxes.
+Charge for a minimum session, not for “stopping by.” Track real job time on your first three clients, including shopping runs and donation drop-offs. Convert that into an hourly target with the [side hustle income calculator](/calculators/side-hustle-income), then publish packages (for example, a three-hour closet reset) so clients know the commitment. For travel-loaded formulas, margin math, and sourced advertised organizer menus, see [how much to charge for professional organizing](/home-businesses/how-much-to-charge-for-professional-organizing). The [extra income goal calculator](/calculators/extra-income-goal) helps you see how many paid sessions a month match a profit goal before taxes.
 
 ## How to find the first few customers
 

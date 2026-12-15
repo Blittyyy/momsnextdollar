@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: caution
 relatedArticles:
+  - how-much-to-charge-as-a-virtual-assistant
   - how-to-start-freelance-writing-online
   - how-to-become-a-freelance-proofreader
   - how-to-start-a-resume-writing-side-hustle
@@ -78,7 +79,7 @@ Client inboxes, calendars, and documents are private. Do **not** upload client f
 
 Price for **billable hours plus unpaid admin**. Marketplace fees shrink what you keep. On Upwork, for example, the Basic plan is listed at $0 per month and the freelancer service fee ranges from 0 to 15 percent of earnings; optional Connects and paid plans add cost. Confirm current figures on the platform’s pricing page before you quote.
 
-**Illustrative example (not a market rate or earnings promise):** you want about $30 per hour after a 10 percent platform fee and before income tax. Gross needed ≈ $30 ÷ 0.90 = $33.33 per billable hour. If unpaid pitching and admin take one hour for every three billable hours, your effective return on total time is lower—plan for that. Test targets with the [side hustle income calculator](/calculators/side-hustle-income) and [extra income goal calculator](/calculators/extra-income-goal).
+**Illustrative example (not a market rate or earnings promise):** you want about $30 per hour after a 10 percent platform fee and before income tax. Gross needed ≈ $30 ÷ 0.90 = $33.33 per billable hour. If unpaid pitching and admin take one hour for every three billable hours, your effective return on total time is lower—plan for that. For a full rate-building walkthrough—including retainers, sourced advertised VA menus, and fee gross-up math—see [how much to charge as a virtual assistant](/make-money-online/how-much-to-charge-as-a-virtual-assistant). Test targets with the [side hustle income calculator](/calculators/side-hustle-income) and [extra income goal calculator](/calculators/extra-income-goal).
 
 ## Finding the first paying client
 

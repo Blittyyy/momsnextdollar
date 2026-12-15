@@ -20,6 +20,7 @@ featured: false
 affiliateDisclosure: false
 reviewLevel: professional
 relatedArticles:
+  - how-to-price-homemade-baked-goods
   - how-to-start-a-professional-organizing-business
   - how-to-start-a-home-alterations-business
   - how-to-price-handmade-items
@@ -87,7 +88,7 @@ You may already own an oven, mixer, pans, and cooling racks. Add what your state
 
 ## Build a short menu and a price that covers time
 
-Pick two or three shelf-stable items your state allows and that you can bake consistently. Time a full batch from mise en place through packaging. Add ingredients, packaging, marketplace or booth fees, mileage if you deliver, and the hours you spent. The [side hustle income calculator](/calculators/side-hustle-income) can turn an hourly rate and weekly hours into a planning estimate before taxes. For thinking about materials-plus-time pricing in a home product business, [handmade pricing](/sell-from-home/how-to-price-handmade-items) uses a similar cost-first approach even though it is written for crafts.
+Pick two or three shelf-stable items your state allows and that you can bake consistently. Time a full batch from mise en place through packaging. Add ingredients, packaging, marketplace or booth fees, mileage if you deliver, and the hours you spent. For batch formulas, margin vs markup, and sourced cottage-bakery advertised menus, see [how to price homemade baked goods](/home-businesses/how-to-price-homemade-baked-goods). The [side hustle income calculator](/calculators/side-hustle-income) can turn an hourly rate and weekly hours into a planning estimate before taxes. For non-food crafts, [handmade pricing](/sell-from-home/how-to-price-handmade-items) uses a similar cost-first approach.
 
 Ongoing expenses usually include flour and dairy, packaging, labels, fuel for pickup or market days, booth fees, card processing, and insurance renewals. Utilities rise with oven use. Keep a simple log of batches, sales, and leftover inventory so you can see whether a flavor is worth repeating.
 
