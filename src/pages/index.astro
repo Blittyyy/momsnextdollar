@@ -28,25 +28,19 @@ const primaryCategory = CATEGORIES['side-hustles'];
 const hasLatest = Boolean(featuredStory) || sideList.length > 0;
 const hasGuides = guideCards.length > 0;
 
-/** Homepage calculator strip — matches mockup; links to live tools when available. */
+/** Homepage calculator strip — text links to live tools when available. */
 const calculatorStrip = [
   {
     name: 'Side Hustle Income Calculator',
-    description: 'Estimate what a hustle could add each month.',
     href: availableTools.find((tool) => tool.slug === 'side-hustle-income')?.href ?? '/calculators',
-    icon: 'calculator' as const,
   },
   {
     name: 'Extra Income Goal Calculator',
-    description: 'Map a target and the hours it may take.',
     href: availableTools.find((tool) => tool.slug === 'extra-income-goal')?.href ?? '/calculators',
-    icon: 'target' as const,
   },
   {
     name: 'Reselling Profit Calculator',
-    description: 'Subtract costs to see what you keep.',
     href: availableTools.find((tool) => tool.slug === 'reselling-profit')?.href ?? '/calculators',
-    icon: 'chart' as const,
   },
 ];
 ---
@@ -140,7 +134,7 @@ const calculatorStrip = [
     )
   }
 
-  {/* Calculators — mockup: heading + three icon tools */}
+  {/* Calculators — heading + three text tools */}
   <section class="bg-blush" aria-labelledby="tools-heading">
     <div class="container-site section-space">
       <div class="text-center">
@@ -154,38 +148,15 @@ const calculatorStrip = [
           Simple calculators to plan income, costs, and goals — no account required.
         </p>
       </div>
-      <ul class="mx-auto mt-10 grid max-w-4xl gap-8 sm:grid-cols-3">
+      <ul class="mx-auto mt-10 grid max-w-4xl gap-6 sm:grid-cols-3 sm:gap-8">
         {
           calculatorStrip.map((tool) => (
             <li class="text-center">
-              <a href={tool.href} class="group inline-flex flex-col items-center no-underline hover:no-underline">
-                <span
-                  class="inline-flex h-14 w-14 items-center justify-center text-brand transition group-hover:text-brand-dark"
-                  aria-hidden="true"
-                >
-                  {tool.icon === 'calculator' && (
-                    <svg class="h-10 w-10" viewBox="0 0 48 48" fill="none">
-                      <rect x="10" y="6" width="28" height="36" rx="4" stroke="currentColor" stroke-width="2.25" />
-                      <path d="M16 14h16M16 22h4M22 22h4M28 22h4M16 28h4M22 28h4M28 28h4M16 34h4M22 34h4M28 34h4" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" />
-                    </svg>
-                  )}
-                  {tool.icon === 'target' && (
-                    <svg class="h-10 w-10" viewBox="0 0 48 48" fill="none">
-                      <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2.25" />
-                      <circle cx="24" cy="24" r="9" stroke="currentColor" stroke-width="2.25" />
-                      <circle cx="24" cy="24" r="3" fill="currentColor" />
-                    </svg>
-                  )}
-                  {tool.icon === 'chart' && (
-                    <svg class="h-10 w-10" viewBox="0 0 48 48" fill="none">
-                      <path d="M10 36V20M20 36V12M30 36V24M40 36V16" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" />
-                      <path d="M8 38h32" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" />
-                    </svg>
-                  )}
-                </span>
-                <span class="mt-3 font-body text-base font-semibold text-brand group-hover:underline sm:text-lg">
-                  {tool.name}
-                </span>
+              <a
+                href={tool.href}
+                class="font-body text-base font-semibold text-brand no-underline hover:text-brand-dark sm:text-lg"
+              >
+                {tool.name}
               </a>
             </li>
           ))
